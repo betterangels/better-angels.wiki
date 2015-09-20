@@ -8,3 +8,4 @@ The Buoy project currently consists of comprehensive wireframes, an HTML demo of
 
 # How does Buoy work?
 
+## Possible Extensions for Future Versions
