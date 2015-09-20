@@ -1,5 +1,7 @@
 # What is Buoy?
 
+![](http://i.imgur.com/cADD79P.png)
+
 Buoy is an app designed to quickly connect survivors of domestic or dating violence with trusted friends, family members, advocates, and other allies in times of crisis. 
 
 Inspired by community-based emergency response technology Better Angels, development for Buoy originally began at the September 2015 [Tech for Justice](http://t.co/rNtF2gHcZj) and [NM Legal Aid](http://t.co/rNtF2gHcZj) event to develop technology-based justice tools around the issue of domestic violence. 
