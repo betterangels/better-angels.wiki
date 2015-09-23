@@ -14,5 +14,6 @@ The Buoy project currently consists of a fully functional prototype for a web-ba
 
 # Development history
 
-9.22.15 - First prototype for web-based app (Wordpress plug-in) completed.
+9.22.15 - First prototype for web-based app (Wordpress plug-in) completed.  
+
 9.20.15 - Comprehensive wireframes, an HTML demo of projected UX flow, and preliminary code for a web-based app wins Buoy first place at TechForJustice hackathon. 
