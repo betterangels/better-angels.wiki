@@ -24,6 +24,8 @@ Team members can now communicate with each other and coordinate about how best t
 
 # Development history
 
+9.30.15 - Complete [Buoy Walkthrough](https://github.com/meitar/better-angels/wiki/Buoy-Walkthrough) available for new users and testers.
+
 9.22.15 - First prototype for web-based app (Wordpress plug-in) completed.  
 
 9.20.15 - Comprehensive wireframes, an HTML demo of projected UX flow, and preliminary code for a web-based app wins Buoy first place at TechForJustice hackathon. 
