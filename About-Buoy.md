@@ -1,16 +1,18 @@
 # What is Buoy?
 
-![](http://i.imgur.com/cADD79P.png)
+![Buoy. Tell your friends where you are and what you need.](http://i.imgur.com/cADD79P.png)
 
 Buoy is a tool designed to quickly connect survivors of domestic or dating violence with trusted friends, family members, advocates, and other allies in times of crisis. 
 
-Inspired by community-based emergency response technology Better Angels, development for Buoy originally began at the September 2015 [Tech for Justice](http://t.co/rNtF2gHcZj) and [NM Legal Aid](http://t.co/rNtF2gHcZj) event to develop technology-based justice tools around the issue of domestic violence. 
+Inspired by community-based emergency response technology Better Angels, development for Buoy originally began at the September 2015 [Tech for Justice](http://techforjustice.org) and [NM Legal Aid](https://www.newmexicolegalaid.org/) event to develop technology-based justice tools around the issue of domestic violence. 
 
 The Buoy project currently consists of a fully functional prototype for a web app (implemented as a WordPress plug-in). The ultimate goal of the Buoy project is to develop a mobile web/native hybrid app version of the tool.
 
 # How does Buoy work?
 
-A user joins Buoy by making an account on a Wordpress site that runs the Buoy plug-in. After signing up, the user chooses the members of their Team. These are trusted friends, family members, advocates, and other allies who the user wants to alert in case of an emergency. The user can add or remove members from their Team at any time. (All Team members must also have Buoy accounts on the same server.)
+> This section provides a bird's eye explanation of how Buoy works. For the complete, step-by-step process, see [Buoy Walkthrough](https://github.com/meitar/better-angels/wiki/Buoy-Walkthrough).
+
+A user joins Buoy by making an account on a WordPress site that runs the Buoy plug-in. After signing up, the user chooses the members of their Team. These are trusted friends, family members, advocates, and other allies who the user wants to alert in case of an emergency. The user can add or remove members from their Team at any time. (All Team members must also have Buoy accounts on the same server.)
 
 To contact their Team, the user simply opens Buoy and taps the "Activate Alert" button (an image of a red and white life preserver.) Optionally, the user can also add some text about their emergency situation. Once the alert has been activated, the user is taken to a dedicated chat room unique to that particular alert. If no Team members have entered the chat room yet, the screen displays a list of hotline numbers and basic safety planning information. 
 
