@@ -41,7 +41,7 @@ Since Buoy can only send alerts to people who have active accounts on the websit
 2. Click the “My Team” link in the left-hand sidebar (it should be the one with the life preserver icon).
 3. In the “Add a team member” field, begin typing the username of the responder account you created in step 3. You should only need to begin typing the first few characters of that user’s username before the rest is completed for you. Alternatively, click inside the field once to select it, and then click inside it again to show a drop-down menu of all the available user accounts that can be added to your team.
 4. Once the account name is correctly entered, click “Save Changes” on the bottom of the page. The account you chose should appear with a checkbox under the “Remove a team member” heading.
-5. Repeat steps 3 as many times as desired to compose a team of your choosing, remembering to click “Save Changes” after each new account is added.
+5. Repeat steps 3 and 4 as many times as desired to compose a team of your choosing, remembering to click “Save Changes” after each new account is added.
 
 # STEP 5: Bookmark the “activate alert” page
 
