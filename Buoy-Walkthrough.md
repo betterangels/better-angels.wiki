@@ -40,21 +40,35 @@ Since Buoy can only send alerts to people who have active accounts on the websit
 1. Log in to the website with the user account from which you will test sending an alert. (The account you created in step 2). To log in to the system, visit the website’s homepage, find the “Login” link, and complete the form. (It should be at http://example.com/wp-login.php)
 2. Click the “My Team” link in the left-hand sidebar (it should be the one with the life preserver icon).
 3. In the “Add a team member” field, begin typing the username of the responder account you created in step 3. You should only need to begin typing the first few characters of that user’s username before the rest is completed for you. Alternatively, click inside the field once to select it, and then click inside it again to show a drop-down menu of all the available user accounts that can be added to your team.
-4. Once the account name is correctly entered, click “Save Changes” on the bottom of the page. The account you chose should appear with a checkbox under the “Remove a team member” heading.
+4. Once the account name is correctly entered, click “Save Changes” on the bottom of the page. The account you chose should appear with a checkbox under the “Remove a team member” heading and the word "pending" after it, indicating that an invitation was sent to the other account asking them to join your team.
 5. Repeat steps 3 and 4 as many times as desired to compose a team of your choosing, remembering to click “Save Changes” after each new account is added.
 
-# STEP 5: Bookmark the “activate alert” page
+# STEP 5: Accept the invitation to join the response team
 
-With a response team set up in Buoy, you are now able to create alerts that will be sent to your team. Alerts are created by pressing a single button on a specific page. This page is the same for everyone on a specific website, making it easy to bookmark. We recommend that you do indeed bookmark that page so that it is easily accessible to you when you need it.
+In order to help ensure that Buoy cannot be used to send abusive or malicious messages, team members must approve invitations to join a response team before a user can send alerts to them. Team members can also remove themselves from any team they have previously joined at any time. To accept an invitation or to modify your account's team membership, navigate to the "Team membership" page in the Buoy admin screens.
 
-**DO THIS** to bookmark the alert page:
+**DO THIS** to accept the invitation you just sent:
 
-1. Log in to the website if you have not already logged in. Be sure to check the “Remember Me” box in the login form.
+1. Open a new browser or open a new "Private Browsing" (or "Incognito") window in your current browser and log in to the Buoy-enabled website if you are not already. This simulates accessing Buoy as a different user. If you have a different device, such as a second laptop or mobile phone, you can use that, too.
+2. Check the email inbox of the invited user. A new message stating that the first user "wants you join their personal crisis response team" will include a link to the "Team membership" page. Click that link.
+3. Under the "Accept team invitations" heading, find the name of the user from which the invitation was sent and ensure a check mark appears next to their name. Then click "Save changes" at the bottom of the page. This will move their name from the "Accept team invitations" heading to the "Leave teams" headings, allowing you to remove yourself from the team you accepted in the future.
+
+This completes the confirmation step and allows for a team to be composed only of mutually verified, trusted contacts. Team members can only be invited by the person whose response team they are joining and each member must affirmatively approve the request to join a team before they receive emergency messages.
+
+# STEP 6: Bookmark the “activate alert” page
+
+With a response team set up in Buoy, you are now able to create alerts that will be sent to your team. Note that prior to having at least one person on your team, the "Activate Alert" page is inaccessible and attempting to access it redirects you to the team selection page.
+
+Alerts are created by pressing a single button on a specific page. This page is the same for everyone on a specific website, making it easy to bookmark. We recommend that you do indeed bookmark that page so that it is easily accessible to you when you need it.
+
+**DO THIS** to bookmark the alert activation page:
+
+1. Log in to the website as the first user account you created if you have not already logged in. Be sure to check the “Remember Me” box in the login form.
 2. Click on “Dashboard” from the left-hand navigation bar. A submenu will appear.
 3. Click on “Activate Alert” from the left-hand navigation bar, under the Dashboard heading.
 4. Bookmark this page. (It should be http://example.com/wp-admin/index.php?page=better-angels_activate-alert)
 
-# STEP 6: Send a test alert to your team
+# STEP 7: Send a test alert to your team
 
 In a moment of crisis, it’s important to be able to tell your friends where you and what you need. Now that you have saved the Buoy alert activation screen in a bookmark, it should be easy to get to. If you’re using a mobile phone, you can set this bookmark to be a home-screen icon so it’s as easy to open as any other app. Now you want to test the system to make sure it works for as intended.
 
@@ -65,7 +79,7 @@ In a moment of crisis, it’s important to be able to tell your friends where yo
 5. Your alert will be created and sent, and you will be redirected to another page providing “Safety Information” and additional resources. You can read this, or close the Safety Information pop-up at any time.
 6. Close the “Safety Information” pop-up, and you will find yourself already in a randomly-generated chat room unique to members of your team who respond to the alert you just sent.
 
-# STEP 7: Receive the test alert you just sent.
+# STEP 8: Receive the test alert you just sent.
 
 From the perspective of someone in crisis, the chat room is the final destination of the Buoy flow. They can await responders arriving at their physical location and/or chat with them en route inside the chat room to provide additional information about their situation. As responders respond to the alert, they will be added to the chat room, too, so that they can also coordinate with the person in crisis and/or with each other about how best to respond.
 
@@ -80,3 +94,9 @@ To see how the responder's experience looks, take the following steps. DO THIS:
 This completes the test walkthrough and set up process for using Buoy.
 
 In a “real” emergency, it is possibly more likely to press the "immediate alert” button (the big red button with the buoy/life preserver icon instead of the smaller chat bubble icon). The two buttons are the exact same, except for the fact that the smaller of the two allows entering a custom message before sending the alert.
+
+# Additional walkthroughs
+
+Buoy offers additional features intended to further enhance the privacy and safety of its users. These features are described in detail in the following additional walkthroughs:
+
+* [Fake team members](https://github.com/meitar/better-angels/wiki/Fake-team-members)
