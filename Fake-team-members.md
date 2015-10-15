@@ -12,7 +12,7 @@ At any time, you can instruct Buoy which members of your response team should re
 
 You can instruct Buoy never to send alerts to someone you add to your team in the same step as when you add them to your team.
 
-*DO THIS* to add a team member as a "fake" when you add them:
+**DO THIS** to add a team member as a "fake" when you add them:
 
 1. Log in to your Buoy-enabled website if you haven't yet done so.
 1. Go to the "My Team" page by clicking on the Buoy icon in the left-hand sidebar. (If the left-hand sidebar is not available, click the "hamburger menu" [the three lines stacked on top of each other] near the top of the screen to reveal the sidebar.)
@@ -28,7 +28,7 @@ At any time, you can set whether or not individual team members you've previousl
 
 **DO THIS** to toggle a team member's ability to receive alerts you send:
 
-1. 1. Log in to your Buoy-enabled website if you haven't yet done so.
+1. Log in to your Buoy-enabled website if you haven't yet done so.
 1. Go to the "My Team" page by clicking on the Buoy icon in the left-hand sidebar. (If the left-hand sidebar is not available, click the "hamburger menu" [the three lines stacked on top of each other] near the top of the screen to reveal the sidebar.)
 1. Under the "Remove a team member" heading, each member of your personal response team is listed near radio buttons labelled "real" and "fake." To ensure a team member receives alerts you send, click or tap "real" next to their name. To ensure a team member does *not* receive alerts you send, click or tap "fake" next to their name.
 1. Click *Save Changes* at the bottom of the page.
