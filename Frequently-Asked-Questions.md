@@ -1,8 +1,8 @@
 Some common questions people have asked us about Better Angels/Buoy and our answers to them.
 
-* [Implementation choices](#Implementation-choices)
-* [Privacy concerns](#Privacy-concerns)
-* [Concerns about misuse](#Concerns-about-misuse)
+* [Implementation choices](#implementation-choices)
+* [Privacy concerns](#privacy-concerns)
+* [Concerns about misuse](#concerns-about-misuse)
 
 # Implementation choices
 
@@ -20,14 +20,6 @@ Maybe, but remember that Buoy is intended to be a (somewhat) *decentralized* and
 
 No. Buoy never records your location or movements without your explicit permission to do so. The only time Buoy knows where you are is when you press the emergency alert button. Buoy then sends this information only to the people you added to your emergency response team. Your last known location is stored for a maximum of 2 days before being automatically deleted. Buoy immediately ceases transmitting your location the moment you close it.
 
-# Concerns about misuse
-
-## Will I start getting spam notifications if I use Buoy?
-
-No. Buoy works by enabling you to define who you trust, but not how to contact them. The people you trust must then tell Buoy how best to reach them in case of an emergency. In order for an alert to be sent, you must first invite a specific person to join your response team *and* they must confirm this invitation. We call this process "mutual-verification" because it means only the people you want to notify and who have also opted-in to receive emergency notifications from you will actually receive any messages you send.
-
-Additionally, you can tell Buoy to stop sending notifications to specific people (or to re-start sending specific people notifications) at any time even without removing them from your response team.
-
 ## Can people I didn't invite see my notifications?
 
 The short answer: No. The emergency alerts Buoy sends are cryptographic hashes (long strings of letters and numbers), not location details or readable messages. When someone on your response team receives an alert, they must first authenticate to the Buoy server before receiving any information about the alert other than the fact that you were its sender.
@@ -37,3 +29,11 @@ The longer answer: Unfortunately, Buoy is likely *not secure* against State-leve
 Buoy's ultimate privacy guarantees depend in part on the security capabilities of the organization(s) who install the Buoy software. Since Buoy is free software and can be installed and administered in a wide variety of environments, we cannot make any claims as to the security or privacy of a specific Buoy server instance.
 
 That said, Buoy closely follows the National Network to End Domestic Violence's technological safety guides and implements many recognized best practices to ensure user safety and privacy. We also encourage you to follow the directions in the [Buoy Walkthrough](https://github.com/meitar/better-angels/wiki/Buoy-Walkthrough) and our [Security advice](https://github.com/meitar/better-angels/wiki/Security-advice), along with any on-screen instructions while using Buoy to ensure you have the best and safest experience.
+
+# Concerns about misuse
+
+## Will I start getting spam notifications if I use Buoy?
+
+No. Buoy works by enabling you to define who you trust, but not how to contact them. The people you trust must then tell Buoy how best to reach them in case of an emergency. In order for an alert to be sent, you must first invite a specific person to join your response team *and* they must confirm this invitation. We call this process "mutual-verification" because it means only the people you want to notify and who have also opted-in to receive emergency notifications from you will actually receive any messages you send.
+
+Additionally, you can tell Buoy to stop sending notifications to specific people (or to re-start sending specific people notifications) at any time even without removing them from your response team.
