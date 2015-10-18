@@ -1,6 +1,6 @@
 # Welcome to the Better Angels wiki!
 
-Better Angels is a community-driven emergency dispatch and response technology. It is designed to connect people in crisis with trusted friends, family, and other nearby allies who can help.
+Better Angels is a community-driven emergency dispatch and response technology. It is designed to connect people in crisis with trusted friends, family, and other nearby allies who can help. We believe that **in situations where traditional emergency services are not available, reliable, trustworthy, or sufficient, communities can come together to aid each other** in times of need.
 
 * [About Better Angels](./About-Better-Angels)
 * [About Buoy](./About-Buoy)
