@@ -11,3 +11,7 @@ If these extra security tools are not available on your Buoy installation, consi
 Two-factor authentication is a mechanism that adds an additional password to your account on top of your existing username and password combination. This second password, however, is randomly generated each time you want to log in. Buoy admins can install one of [many WordPress plugins to enable two-factor authentication with Buoy](https://codex.wordpress.org/Two_Step_Authentication#Plugins_for_Two-Step_Authentication).
 
 TK-complete me!
+
+# Documenting evidence of a crisis situation
+
+We recommend using [CameraV](https://guardianproject.info/apps/camerav/) for gathering evidence of abuse, including for taking photographs of injuries sustained after a violent incident and for photographing abuses such as police brutality as they occur. CameraV is a free software project [available as an Android app](https://play.google.com/store/apps/details?id=org.witness.informacam.app).
