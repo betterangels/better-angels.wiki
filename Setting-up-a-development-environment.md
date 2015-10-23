@@ -1,0 +1,45 @@
+Better Angels' Buoy is written as a [WordPress](https://wordpress.org/) plugin. This guide assumes you have at least some experience [writing WordPress plugins](https://codex.wordpress.org/Writing_a_Plugin) and are comfortable using the command line. It will explain the process of setting up a local installation of WordPress so that you can commit code to the Buoy plugin.
+
+The easiest way to get started contributing code is to use the [Varying Vagrant Vagrants](https://github.com/Varying-Vagrant-Vagrants/VVV) ("VVV") project to make a local WordPress development environment. Then [fork Buoy project on GitHub](https://github.com/meitar/better-angels/fork) and `git clone` your fork into your VVV's `wordpress-default/wp-content/plugins/` directory. The following instructions describe that process in more detail:
+
+1. Start with any local operating system, such as Mac OS X, Linux, or Windows.
+1. Install [`git`](https://git-scm.com/downloads).
+1. Install [VirtualBox 4.3.x](https://www.virtualbox.org/wiki/Downloads).
+ * **Note:** Do *not* use VirtualBox 5.x, as VVV is not yet confirmed to be compatible. (If you already have VirtualBox 5.x, feel free to give it a try and [report back](https://github.com/Varying-Vagrant-Vagrants/VVV/issues/new) about whether everything works or not.)
+1. Install [Vagrant](https://www.vagrantup.com/downloads.html). 
+ * `vagrant` will now be available as a command in your terminal, try it out.
+ * **Note:** If Vagrant is already installed, use `vagrant -v` to check the version. You may want to consider upgrading if a much older version is in use.
+1. Install the [vagrant-hostsupdater](https://github.com/cogitatio/vagrant-hostsupdater) plugin with `vagrant plugin install vagrant-hostsupdater`
+    * Note: This step is not a requirement, though it does make the process of starting up a virtual machine nicer by automating the entries needed in your local machine's [`hosts` file](https://en.wikipedia.org/wiki/Hosts_%28file%29) to access the provisioned VVV domains in your browser.
+    * If you choose not to install this plugin, a manual entry should be added to your local `hosts` file that looks like this: `192.168.50.4  vvv.dev local.wordpress.dev local.wordpress-trunk.dev src.wordpress-develop.dev build.wordpress-develop.dev`
+1. Install the [vagrant-triggers](https://github.com/emyl/vagrant-triggers) plugin with `vagrant plugin install vagrant-triggers`
+    * Note: This step is not a requirement. When installed, it allows for various scripts to fire when issuing commands such as `vagrant halt` and `vagrant destroy`.
+    * By default, if vagrant-triggers is installed, a `db_backup` script will run on halt, suspend, and destroy that backs up each database to a `dbname.sql` file in the `{vvv}/database/backups/` directory. These will then be imported automatically if starting from scratch. Custom scripts can be added to override this default behavior.
+    * If vagrant-triggers is not installed, VVV will not provide automated database backups.
+1. Clone or extract the Varying Vagrant Vagrants project into a local directory
+    * `git clone git://github.com/Varying-Vagrant-Vagrants/VVV.git vagrant-local`
+    * OR download and extract the repository master [zip file](https://github.com/varying-vagrant-vagrants/vvv/archive/master.zip) to a `vagrant-local` directory on your computer.
+    * OR download and extract a [stable release](https://github.com/varying-vagrant-vagrants/vvv/releases) zip file if you'd like some extra comfort.
+1. In a command prompt, change into the new directory with `cd vagrant-local`
+1. Start the Vagrant environment with `vagrant up`
+    * Be patient as the magic happens. This could take a while on the first run as your local machine downloads the required files.
+    * Watch as the script ends, as an administrator or `su` ***password may be required*** to properly modify the hosts file on your local machine.
+1. Visit any of the following default sites in your browser:
+    * [http://local.wordpress.dev/](http://local.wordpress.dev/) for WordPress stable
+    * [http://local.wordpress-trunk.dev/](http://local.wordpress-trunk.dev/) for WordPress trunk
+    * [http://src.wordpress-develop.dev/](http://src.wordpress-develop.dev/) for trunk WordPress development files
+    * [http://build.wordpress-develop.dev/](http://build.wordpress-develop.dev/) for the version of those development files built with Grunt
+    * [http://vvv.dev/](http://vvv.dev/) for a default dashboard containing several useful tools
+1. [Create a GitHub account](https://github.com/join) if you do not already have one.
+1. [Fork the Better Angels' Buoy project on GitHub](https://github.com/meitar/better-angels/fork) to make a copy of the project in your own GitHub account.
+1. In a command prompt, change into the default WordPress's plugins directory with `cd www/wordpress-default/wp-content/plugins`
+1. Clone the Betters Angels' Buoy project into the WordPress plugins directory:
+ * `git clone git@github.com:YOUR_GITHUB_USER_NAME/better-angels.git` (replacing `YOUR_GITHUB_USER_NAME` with your GitHub account name)
+1. Log in to your local default WordPress site in your browser: http://local.wordpress.dev/wp-login.php
+ * Use the default admin user name: `admin`
+ * Use the default admin password: `password`
+1. Activate the Buoy plugin from the plugins screen: http://local.wordpress.dev/wp-admin/plugins.php
+
+You are now running an instance of Buoy in an environment local to your development machine. Edit the files in `vagrant-local/www/wordpress-default/wp-content/plugins/better-angels/` to make changes to the code base. Then `git add`, `git commit`, and `git push` those files to your fork of the Buoy project as you are comfortable.
+
+Finally, [use a GitHub Pull Request](https://help.github.com/articles/using-pull-requests/) to propose your changes for inclusion to the canonical Buoy repository for distribution to [its official WordPress Plugin Repository](https://wordpress.org/plugins/buoy/developers/).
