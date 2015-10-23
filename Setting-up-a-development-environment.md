@@ -55,3 +55,7 @@ Buoy has partial [unit test](https://en.wikipedia.org/wiki/Unit_testing) coverag
 1. Run the tests with `phpunit`
 
 Once you've completed [setting up your development environment](#your-first-buoy-dev-install), you may have an idea of what code you want to edit. If not, look through [Buoy's current issue queue](https://github.com/meitar/better-angels/issues) and pick one of the issues to work on. Each change (pull request) to Buoy should ideally be paired with a unit test to ensure that the new code works and does not introduce problems to existing code.
+
+# Emails and txt messages in your development environment
+
+Your development environment is a portable, self-contained WordPress and Buoy installation that is isolated from the rest of the Internet. Emails or SMS (txt) messages you send from code in your development environment are captured by a local instance of [MailCatcher](http://mailcatcher.me) that comes pre-configured with VVV. To view outbound messages sent from your development environment, visit http://local.wordpress.dev:1080/ in your Web browser.
