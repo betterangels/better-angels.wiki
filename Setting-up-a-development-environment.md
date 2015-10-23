@@ -2,6 +2,8 @@ Better Angels' Buoy is written as a [WordPress](https://wordpress.org/) plugin. 
 
 The easiest way to get started contributing code is to use the [Varying Vagrant Vagrants](https://github.com/Varying-Vagrant-Vagrants/VVV) ("VVV") project to make a local WordPress development environment. Then [fork Buoy project on GitHub](https://github.com/meitar/better-angels/fork) and `git clone` your fork into your VVV's `wordpress-default/wp-content/plugins/` directory. The following instructions describe that process in more detail:
 
+# Your first Buoy dev install
+
 1. Start with any local operating system, such as Mac OS X, Linux, or Windows.
 1. Install [`git`](https://git-scm.com/downloads).
 1. Install [VirtualBox 4.3.x](https://www.virtualbox.org/wiki/Downloads).
@@ -43,3 +45,13 @@ The easiest way to get started contributing code is to use the [Varying Vagrant 
 You are now running an instance of Buoy in an environment local to your development machine. Edit the files in `vagrant-local/www/wordpress-default/wp-content/plugins/better-angels/` to make changes to the code base. Then `git add`, `git commit`, and `git push` those files to your fork of the Buoy project as you are comfortable.
 
 Finally, [use a GitHub Pull Request](https://help.github.com/articles/using-pull-requests/) to propose your changes for inclusion to the canonical Buoy repository for distribution to [its official WordPress Plugin Repository](https://wordpress.org/plugins/buoy/developers/).
+
+# Running tests
+
+Buoy has partial [unit test](https://en.wikipedia.org/wiki/Unit_testing) coverage under [PHPUnit](https://phpunit.de/). The tests are stored in the `tests` directory of the Buoy plugin. To run the tests:
+
+1. Log in to your development server with `vagrant ssh`
+1. Change into the Buoy plugin directory with `cd /srv/www/wordpress-default/wp-content/plugins/better-angels`
+1. Run the tests with `phpunit`
+
+Once you've completed [setting up your development environment](your-first-buoy-dev-install), you may have an idea of what code you want to edit. If not, look through [Buoy's current issue queue](https://github.com/meitar/better-angels/issues) and pick one of the issues to work on. Each change (pull request) to Buoy should ideally be paired with a unit test to ensure that the new code works and does not introduce problems to existing code.
