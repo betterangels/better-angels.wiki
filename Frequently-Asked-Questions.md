@@ -8,7 +8,7 @@ Some common questions people have asked us about Better Angels/Buoy and our answ
 
 ## Why did you make a WordPress plug-in?
 
-Because relatively non-technical people with extremely limited financial resources can easily install, use, and deploy WordPress-based software in the real world. Further, most existing small organizations such as domestic violence shelters, legal aid service sites, and other community-run online centers already use WordPress to provide a web presence.
+Because relatively non-technical people with extremely limited financial resources can easily install, use, and deploy WordPress-based software in the real world. Further, most existing small organizations such as domestic violence shelters, legal aid service sites, and other community-run online centers already use WordPress to provide a web presence. And finally, because Web-based technology delivered to users on-demand is harder for an abuser to detect; since the app needs no installation onto a survivor's phone, there is no app for an abuser who is rifling through the installed apps on their phone to find. (See also [Privacy concerns](#privacy-concerns) for more details.)
 
 ### Won't scaling be a problem using WordPress?
 
@@ -29,6 +29,14 @@ The longer answer: Unfortunately, Buoy is likely *not secure* against State-leve
 Buoy's ultimate privacy guarantees depend in part on the security capabilities of the organization(s) who install the Buoy software. Since Buoy is free software and can be installed and administered in a wide variety of environments, we cannot make any claims as to the security or privacy of a specific Buoy server instance.
 
 That said, Buoy closely follows the [National Network to End Domestic Violence's technological safety guides](http://techsafety.org/) and implements many recognized best practices to ensure user safety and privacy. We also encourage you to follow the directions in the [Buoy Walkthrough](https://github.com/meitar/better-angels/wiki/Buoy-Walkthrough) and our [Security advice](https://github.com/meitar/better-angels/wiki/Security-advice), along with any on-screen instructions while using Buoy to ensure you have the best and safest experience.
+
+## If my abuser has access to my phone will they know I use Buoy?
+
+Buoy's design intentionally makes it difficult for people to know that you even have a Buoy account. However, no software can totally protect you from someone who has physical access to your phone and the knowledge of how to conduct forensic analysis on its contents. That said, there are numerous steps you can take to hide your use of Buoy from people who have physical access to your phone.
+
+Buoy is unique among crisis response tools of its kind because it does not require installation on your phone. While you *can* create a shortcut to your Buoy panic button screen on your home screen if you want, the same screen is always accessible to you simply by knowing its web address (URL). If you have reason to believe that someone you don't trust has physical access to your phone (and/or your phone's home screen is not protected by a strong passphrase), then we recommend not "installing" the shortcut to Buoy's panic buttons on your phone and instead memorizing the address of your Buoy provider's website.
+
+For even more thorough privacy tips, please see our [Security advice](https://github.com/meitar/better-angels/wiki/Security-advice) page.
 
 # Concerns about misuse
 
