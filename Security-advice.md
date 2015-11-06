@@ -15,3 +15,7 @@ TK-complete me!
 # Documenting evidence of a crisis situation
 
 We recommend using [CameraV](https://guardianproject.info/apps/camerav/) for gathering evidence of abuse, including for taking photographs of injuries sustained after a violent incident and for photographing abuses such as police brutality as they occur. CameraV is a free software project [available as an Android app](https://play.google.com/store/apps/details?id=org.witness.informacam.app).
+
+# Advice for Buoy administrators
+
+## Protect against eavesdropping by using a free HTTPS/TLS certificate from LetsEncrypt.org
