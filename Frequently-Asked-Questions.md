@@ -40,6 +40,20 @@ For even more thorough privacy tips, please see our [Security advice](https://gi
 
 # Concerns about misuse
 
+## What if people send alerts in situations that aren't "real" emergencies?
+
+Although Buoy is designed to be useful in even the most high-risk situations, users can use Buoy however they want. Rather than discourage this, we think Buoy can be useful even when someone may feel like their situation may not rise to the level of calling 9-1-1.
+
+For instance:
+
+* If you feel you are being followed as you walk home on campus, use Buoy. Your friends will be able to watch your location on their screens and quietly chat with you as you walk home, ensuring you reach your destination safely.
+* If you or someone you are with feels suicidal, or has a bad trip, and you don't want cops showing up to your house but need assistance, use Buoy. Responders will be notified of your physical location and will be able to coordinate a response action with you and with each-other in real time without ever notifying the authorities of the situation.
+* If you are with a group at an outing such as a hike or a large amusement park and get separated from your group, use Buoy. Each group member will be able to see one another's current location on a map, can easily coordinate where to meet up, and can even access turn-by-turn directions to one another's locations with one tap of your finger.
+
+In many of situations like these, calling 9-1-1 would actually be a crime, leaving people forced to choose between "doing nothing" and facing off with hostile cops. Using Buoy, even if it's not a "real" emergency, is clearly a better third option. That being said, nothing about Buoy stops you from using additional tools, including 9-1-1 emergency response, to respond to any given situation.
+
+In short, Buoy can be used independently from other tools, or in concert with other resources. It can be useful in extremely dangerous situations, but it can also be useful in relatively mundane cases whenever you need to coordinate with a group of people in physical space. How you use Buoy is really up to you and your community, and we think that's great.
+
 ## Will I start getting spam notifications if I use Buoy?
 
 No. Buoy works by enabling you to define who you trust, but not how to contact them. The people you trust must then tell Buoy how best to reach them in case of an emergency. In order for an alert to be sent, you must first invite a specific person to join your response team *and* they must confirm this invitation. We call this process "mutual-verification" because it means only the people you want to notify and who have also opted-in to receive emergency notifications from you will actually receive any messages you send.
