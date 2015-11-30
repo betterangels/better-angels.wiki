@@ -1,9 +1,29 @@
 # Welcome to the Better Angels wiki!
 
-Better Angels is a community-driven emergency dispatch and response technology. It is designed to connect people in crisis with trusted friends, family, and other nearby allies who can help. We believe that **in situations where traditional emergency services are not available, reliable, trustworthy, or sufficient, communities can come together to aid each other** in times of need.
+This is where the Better Angels draft documents, share knowledge, and work on expanding the reach and effectiveness of Better Angels project goals.
 
-* [About Better Angels](./About-Better-Angels)
-* [About Buoy](./About-Buoy)
+**You are welcome to contribute by editing any of these pages to make changes ranging from fixing typos to proposing new projects.**
+
+## Who are the Better Angels?
+
+The Better Angels are a team of core contributors mostly based in several of the United States and spanning numerous issue areas ranging from alternative mental health/medical response, to domestic violence survivor support, to police and prison abolitionists. Although we don’t all share the exact same politics, we’ve come together as one group because we all agree that more has to be done to support communities of people whom the current system fails, regardless of whether that failure is deliberate or not. In the spirit of [software development as direct action](https://unquietpirate.wordpress.com/2015/07/25/maximum-social-impact-minimum-lines-of-code-software-development-as-direct-action%e2%80%a8/), we set out to design and implement free software that has the maximum social impact with the minimum lines of code, as quickly as possible.
+
+Learn more about how we work, a process we call Direct Action Software Development.
+
+[![Watch a brief introduction to the concept of Direct Action Software Development](http://img.youtube.com/vi/4JtIiCfGvco/0.jpg)](http://www.youtube.com/watch?v=4JtIiCfGvco)
+
+[Learn more about the Better Angels](./About-Better-Angels).
+
+# Better Angels Projects
+
+## Buoy
+
+Buoy is a community-driven emergency dispatch and response technology. It is designed to connect people in crisis with trusted friends, family, and other nearby allies who can help. We believe that **in situations where traditional emergency services are not available, reliable, trustworthy, or sufficient, communities can come together to aid each other** in times of need.
+
+[Learn more about Buoy](./About-Buoy)
+
+# Contributing
+
 * [How can I help?](./How-to-help)
 
 ## About this wiki website
