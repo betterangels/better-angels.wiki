@@ -1,1 +1,77 @@
-Here we will put together a pitch for our crowdfunding campaign(s).
+A pitch for our crowdfunding campaign(s). As this is currently a work-in-progress, this page may contain information or suggestions from several different simultaneous campaigns. For a listing of active campaigns right now, see [Crowdsourcing campaigns](https://github.com/meitar/better-angels/wiki/Crowdsourcing-campaigns).
+
+# Vitals
+
+* Titles:
+  * Better Angels' Buoy: Empowering The People's 9-1-1
+* Taglines:
+  * A new community-driven emergency response tool powered by friendship.
+* Fundraising goals:
+  * $25,000 (or higher, see [Stretch Goals](#stretch-targets))
+* Timelines: Open-ended at first, perhaps time-limited when specific opportunities present themselves
+
+# Story
+
+## Who should use Buoy? Should it only be used in emergencies?
+
+Although Buoy is designed to be useful in even the most physically high-risk situations such as domestic or dating violence abuses, kidnapping, home invasion, and other frightening scenarios, you can use Buoy however you want. We particularly encourage you to use Buoy when you feel like your situation may not rise to the level of calling 9-1-1 or when you feel like the presence of police officers will not improve the situation.
+
+For instance:
+
+* If you feel you are being followed as you walk home on campus, use Buoy. Your friends will be able to watch your location on their screens and quietly chat with you as you walk home, ensuring you reach your destination safely.
+* If you or someone you are with feels suicidal, or is having a “bad trip,” and you don’t want cops showing up to your house but need assistance, use Buoy. Responders will be notified of your physical location and will be able to coordinate a response action with you and with each-other in real time without ever notifying the authorities of the situation.
+* If you are with a group at an outing such as a hike or a large amusement park and get separated from your group, use Buoy. Each group member will be able to see one another’s current location on a map, can easily coordinate where to meet up, and can even access turn-by-turn directions to one another’s locations with one tap of a finger.
+
+We’ve designed Buoy with people for whom “calling the cops” is not possible or safe, such as:
+
+* Undocumented immigrant and homeless populations.
+* Domestic violence victims and survivors.
+* Social justice and social change activists/political dissidents.
+* Freed prisoners.
+* Frequent targets of assault and street harassment (trans/queer people, women).
+* People suffering from a medical or mental health emergency.
+* Especially all the intersections of the above (homeless feminine queer youth of color, for instance).
+
+In other words, these are all demographics who could benefit by having “someone to call” in the event of an emergency for whom “the police” is obviously a counterproductive answer, because [when police are involved they are more likely to escalate the situation than de-escalate it](http://www.truth-out.org/news/item/32782-community-groups-work-to-provide-emergency-medical-alternatives-separate-from-police).
+
+That said, even if these descriptions don’t fit who you are, you can still use Buoy and if you do, we hope you find it useful.
+
+# Team
+
+# Stretch Goals
+
+1. TK…?
+
+# Budget
+
+TK-unfinsihed
+
+# Challenges
+
+TK-unfinsihed
+
+## How we're different from Celly/Mobilecomms/Your-favorite-project-here.
+
+* We're building a tool, not a service. That means the users are always in control—of everything.
+* We're 100% free. Always. Forever. Buoy is free software, in *every* sense of the words.
+* We're decentralized. The People are many. In the grandest tradition of the Internet, the Buoy project enables a "multi-headed hydra," the same principle that made sites like Wikileaks and collectives like Anonymous so impactful and impossible to stop.
+
+# Perks/Rewards
+
+Ideas for "perks"/"rewards" sorted by increasing "value."
+
+1. TK-more ideas?
+1. Your name will appear in the Buoy "About & Credits" screen.
+1. Your name will appear linked to a web address of your choosing in the Buoy "About & Credits" screen. 
+1. Participate in a full-day programming tutorial workshop lead by the Buoy developers. We will be running three of these full-day programming workshops, one for "beginners," one for "experienced," and one for "experts."
+1. A four-hour personal, one-on-one programming workshop with the Buoy developers tailored to your level of experience.
+
+***
+
+(This is a space meant for brainstorming. Think of this as the editor's cutting room floor.)
+
+# Scratchpad
+
+Considerations for the above pitch:
+
+* Should we mention somewhere that the crowdfunding service skims some portion of the donations off the top? (GoFundMe: 7.9%. Fundly: 7.9%.)
