@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Projects]] ▸ [[Buoy]] ▸ [[Buoy Use Cases]] ▸ *Buoy for first responders***
+> [Wiki](Home) ▸ [[Projects]] ▸ [[Buoy]] ▸ [[Buoy Use Cases]] ▸ **Buoy for first responders***
 
 Better Angels' Buoy can be used by community-based crisis response groups and their first responders to lower response times and increase the helpfulness of a response call.
 
