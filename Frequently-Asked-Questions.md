@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Frequently Asked Questions**
+
 Some common questions people have asked us about Better Angels/Buoy and our answers to them.
 
 * [Implementation choices](#implementation-choices)
@@ -28,7 +30,7 @@ The longer answer: Unfortunately, Buoy is likely *not secure* against State-leve
 
 Buoy's ultimate privacy guarantees depend in part on the security capabilities of the organization(s) who install the Buoy software. Since Buoy is free software and can be installed and administered in a wide variety of environments, we cannot make any claims as to the security or privacy of a specific Buoy server instance.
 
-That said, Buoy closely follows the [National Network to End Domestic Violence's technological safety guides](http://techsafety.org/) and implements many recognized best practices to ensure user safety and privacy. We also encourage you to follow the directions in the [Buoy Walkthrough](https://github.com/meitar/better-angels/wiki/Buoy-Walkthrough) and our [Security advice](https://github.com/meitar/better-angels/wiki/Security-advice), along with any on-screen instructions while using Buoy to ensure you have the best and safest experience.
+That said, Buoy closely follows the [National Network to End Domestic Violence's technological safety guides](http://techsafety.org/) and implements many recognized best practices to ensure user safety and privacy. We also encourage you to follow the directions in the [[Buoy Walkthrough]] and our [[Security advice]], along with any on-screen instructions while using Buoy to ensure you have the best and safest experience.
 
 ## If my abuser has access to my phone will they know I use Buoy?
 
@@ -36,7 +38,7 @@ Buoy's design intentionally makes it difficult for people to know that you even 
 
 Buoy is unique among crisis response tools of its kind because it does not require installation on your phone. While you *can* create a shortcut to your Buoy panic button screen on your home screen if you want, the same screen is always accessible to you simply by knowing its web address (URL). If you have reason to believe that someone you don't trust has physical access to your phone (and/or your phone's home screen is not protected by a strong passphrase), then we recommend not "installing" the shortcut to Buoy's panic buttons on your phone and instead memorizing the address of your Buoy provider's website. You can access this address using the web browser of *any* device, such as a friend's phone or a public computer at a library; you are not limited to using Buoy with the device on which you created an account.
 
-For even more thorough privacy tips, please see our [Security advice](https://github.com/meitar/better-angels/wiki/Security-advice) page.
+For even more thorough privacy tips, please see our [[Security advice]] page.
 
 # Concerns about misuse
 

@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ [[Projects]] ▸ [[Buoy]] ▸ **Buoy Walkthrough**
+
 This page documents the current process for configuring Buoy as a user, walking through the process of creating a personal emergency response team and sending a test alert. It provides some example URLs in various steps, but the URLs on this page are only meant as an example. Wherever you see `example.com` on this page, replace it with your own Buoy-enabled website's address.
 
 # STEP 1: Make a new user account
@@ -99,4 +101,4 @@ In a “real” emergency, it is possibly more likely to press the "immediate al
 
 Buoy offers additional features intended to further enhance the privacy and safety of its users. These features are described in detail in the following additional walkthroughs:
 
-* [Fake team members](https://github.com/meitar/better-angels/wiki/Fake-team-members)
+* [[Fake team members]]

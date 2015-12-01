@@ -1,4 +1,6 @@
-A pitch for our crowdfunding campaign(s). As this is currently a work-in-progress, this page may contain information or suggestions from several different simultaneous campaigns. For a listing of active campaigns right now, see [Crowdsourcing campaigns](https://github.com/meitar/better-angels/wiki/Crowdsourcing-campaigns).
+> [Wiki](Home) ▸ **Crowdfunding Pitch**
+
+A pitch for our crowdfunding campaign(s). As this is currently a work-in-progress, this page may contain information or suggestions from several different simultaneous campaigns. For a listing of active campaigns right now, see [[Crowdsourcing campaigns]].
 
 # Vitals
 
@@ -8,7 +10,7 @@ A pitch for our crowdfunding campaign(s). As this is currently a work-in-progres
 * Taglines:
   * A new community-driven emergency response tool powered by friendship.
 * Fundraising goals:
-  * $25,000 (or higher, see [Stretch Goals](#stretch-targets))
+  * $25,000 (or higher, see [Stretch Goals](#stretch-goals))
 * Timelines: Open-ended at first, perhaps time-limited when specific opportunities present themselves
 
 # Story

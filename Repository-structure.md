@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Repository structure**
+
 We try to maintain a repository structure that mimics [git-flow](http://nvie.com/posts/a-successful-git-branching-model/).
 
 * The `master` branch should always contain code that is "production-ready" (or as close to that as is reasonable before an official stable release is announced).

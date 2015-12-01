@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ [[Projects]] ▸ [[Buoy]] ▸ **Buoy as an alternative to polic and EMS**
+
 # Alternative to police
 
 > As we work to eliminate or radically change police institutions we must also work to support and build liberatory alternatives to the police.
