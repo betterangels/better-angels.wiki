@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Security advice**
+> [Wiki](Home) ▸ [[Projects]] ▸ [[Buoy]] ▸ **Security advice**
 
 This guide describes how to use Buoy in the safest and most secure way possible. While you don't have to follow most (or even any) recommendations in this guide for Buoy to work, the more of these guidelines you are able to follow the safer you will be whenever you use Buoy. Most of these guidelines can also be applied to other apps or websites, too, although this guide is specific to Better Angels' Buoy.
 
