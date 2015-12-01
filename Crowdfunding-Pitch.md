@@ -4,6 +4,7 @@ A pitch for our crowdfunding campaign(s). As this is currently a work-in-progres
 
 * Titles:
   * Better Angels' Buoy: Empowering The People's 9-1-1
+  * Better Angels' Buoy: Help build an anti-policing next generation crisis response system!
 * Taglines:
   * A new community-driven emergency response tool powered by friendship.
 * Fundraising goals:
