@@ -2,11 +2,17 @@
 
 Better Angels' Buoy can be used by community-based crisis response groups and their first responders to lower response times and increase the helpfulness of a response call.
 
-* Key features:
-  * [[Buoy incident group chat]]
-  * [[Buoy incident map]]
+* [Scenario: Community medical first responders medic-to-medic coordination](#scenario-community-medical-first-responders-medic-to-medic-coordination)
+* [Scenario: Anti-policing community support dispatch tool](#scenario-anti-policing-community-support-dispatch-tool)
 
 # Scenario: Community medical first responders medic-to-medic coordination
+
+* [[Personas]]:
+  * [[Persona: Alice the alternative medical first responder]]
+  * [[Persona: Carol the community resident]]
+* [Key features](Buoy Features):
+  * [[Buoy incident group chat]]
+  * [[Buoy incident map]]
 
 In a mid-sized city in Southwestern United States, a group of trained medical first responders have formed a [street medic](http://medic.wikia.com/wiki/Street_medic) collective. They join activists at protests and provide on-call emergency medical response for community members who are unwilling to call 9-1-1 emergency response for fear of police repression.
 
@@ -47,3 +53,7 @@ He sees he is the closet person to Alice's current position, and he has gause. H
 He taps Alice's icon in the map view, then taps "Directions to here," which brings up a Google Maps turn-by-turn search to her location. Google predicts David is 15 minutes by foot away from Alice. David informs the others via the chat room:
 
 > "Google thinks I'm 15min away. omw now"
+
+# Scenario: Anti-policing community support dispatch tool
+
+TK-similar to above, except this time Carol calls for help from the collective by using Buoy, itself.
