@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ [[About]] ▸ **About Buoy**
+
 # What is Buoy?
 
 ![Buoy. Tell your friends where you are and what you need.](http://i.imgur.com/cADD79P.png)
@@ -10,7 +12,7 @@ The Buoy project currently consists of a fully functional prototype for a web ap
 
 # How does Buoy work?
 
-> This section provides a bird's eye explanation of how Buoy works. For the complete, step-by-step process, see [Buoy Walkthrough](https://github.com/meitar/better-angels/wiki/Buoy-Walkthrough).
+> This section provides a bird's eye explanation of how Buoy works. For the complete, step-by-step process, see [[Buoy Walkthrough]].
 
 A user joins Buoy by making an account on a WordPress site that runs the Buoy plug-in. After signing up, the user chooses the members of their Team. These are trusted friends, family members, advocates, and other allies who the user wants to alert in case of an emergency. The user can add or remove members from their Team at any time. (All Team members must also have Buoy accounts on the same server.)
 
@@ -26,7 +28,7 @@ Team members can now communicate with each other and coordinate about how best t
 
 # Development history
 
-9.30.15 - Complete [Buoy Walkthrough](https://github.com/meitar/better-angels/wiki/Buoy-Walkthrough) available for new users and testers.
+9.30.15 - Complete [[Buoy Walkthrough]] available for new users and testers.
 
 9.22.15 - First prototype for web-based app (Wordpress plug-in) completed.  
 

@@ -1,3 +1,5 @@
+> [Wiki](Home)
+
 # Welcome to the Better Angels wiki!
 
 This is where the Better Angels draft documents, share knowledge, and work on expanding the reach and effectiveness of Better Angels project goals.
@@ -12,7 +14,7 @@ Learn more about how we work, a process we call Direct Action Software Developme
 
 [![Watch a brief introduction to the concept of Direct Action Software Development](http://img.youtube.com/vi/4JtIiCfGvco/0.jpg)](http://www.youtube.com/watch?v=4JtIiCfGvco)
 
-[Learn more about the Better Angels](./About-Better-Angels).
+[Learn more about the Better Angels](About-Better-Angels).
 
 # Better Angels Projects
 
@@ -20,23 +22,23 @@ Learn more about how we work, a process we call Direct Action Software Developme
 
 Buoy is a community-driven emergency dispatch and response technology. It is designed to connect people in crisis with trusted friends, family, and other nearby allies who can help. We believe that **in situations where traditional emergency services are not available, reliable, trustworthy, or sufficient, communities can come together to aid each other** in times of need.
 
-[Learn more about Buoy](./About-Buoy)
+[Learn more about Buoy](About-Buoy)
 
 ## Lighthouse
 
 Lighthouse will be an automatically-updated central directory of Buoy-enabled websites that offers new users a quick way to find a Buoy community site they can join.
 
-[Lighthouse is currently a Project Proposal](https://github.com/meitar/better-angels/wiki/Project-Proposal:-Lighthouse).
+[Lighthouse is currently a Project Proposal](Project-Proposal:-Lighthouse).
 
 ## Lifeboat
 
 Lifeboat will be a Buoy user account manager and multiplexer that makes it easy for a single user to maintain multiple Buoy user accounts across many different Buoy-enabled websites at once, from their Android or iOS device.
 
-[Lifeboat is currently a Project Proposal](https://github.com/meitar/better-angels/wiki/Project-Proposal:-Lifeboat).
+[Lifeboat is currently a Project Proposal](Project-Proposal:-Lifeboat).
 
 # Contributing
 
-* [How can I help?](./How-to-help)
+* [How can I help?](How-to-help)
 
 ## About this wiki website
 
