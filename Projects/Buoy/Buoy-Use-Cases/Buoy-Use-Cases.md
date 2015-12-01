@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [[Projects]] ▸ [[Buoy]] ▸ **Buoy Use Cases**
 
-Buoy can be used in a number of potential scenarios.
+Buoy can be used in a number of potential [scenarios](http://www.usabilitybok.org/scenario-of-use).
 
 * [[Buoy as an alternative to police and EMS]]
 * [[Buoy for first responders]]
