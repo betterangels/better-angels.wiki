@@ -17,6 +17,59 @@ A pitch for our crowdfunding campaign(s). As this is currently a work-in-progres
 
 # Story
 
+OUTLINE (these are just notes, all of this needs to be re-worded):
+
+INTRODUCE PROBLEM
+Everyone needs help sometimes. As children, taught to call 911 if in trouble. Now we know 911 isn't best or safest phone call to make in an emergency. 
+
+Examples: Infrastructural problems (rural areas, lack of funding, parts of town where response times are notoriously slow). Police brutality, obstructionism, unhelpfulness (maybe recent case where protesters were shot and police prevented others from calling an ambulance). Or maybe your problem simply doesn't warrant police intervention. (Examples, feeling suicidal, stranded on the side of the road, someone is downstairs making noise in your house but it might be the cat.) Populations of people who might not feel comfortable calling 911 in a crisis (list examples).
+
+INTRODUCE SOLUTION "Call a Friend, Not the Cops"
+Buoy is a new community-driven emergency response tool powered by friendship. Basic description of what Buoy does. One or two sentences about Buoy's philosophical underpinnings: Free software. Decentralization. Customizable control always in the hands of users.
+
+REQUEST FOR SUPPORT
+Buoy already exists, hackathon winner, currently being tested and implemented in several community settings, domestic violence shelters, etc. We need your help to make it better. List specific desires for improvement of tool here, and link them to monetary amounts if possible. -- Not sure how to do this part, need help. Maybe something like describing feature sets in terms of programming hours, or break down between funds for programming (translation: food and coffee) and outreach (translation: gas money and car maintenance). 
+
+# Team
+
+Short blurb about Better Angels collective. Include line about differing politics but similar commitments.
+
+# Stretch Goals
+
+1. Native shell app? (Money pays for developer time, or time for our developer to learn Android)
+2. TK - 
+
+# Budget
+
+TK-unfinished
+
+# Challenges
+
+TK-unfinsihed
+
+# Perks/Rewards
+
+Ideas for "perks"/"rewards" sorted by increasing "value."
+
+1. TK-more ideas?
+1. Your name will appear in the Buoy "About & Credits" screen.
+1. Your name will appear linked to a web address of your choosing in the Buoy "About & Credits" screen. 
+1. Participate in a full-day programming tutorial workshop lead by the Buoy developers. We will be running three of these full-day programming workshops, one for "beginners," one for "experienced," and one for "experts."
+1. A four-hour personal, one-on-one programming workshop with the Buoy developers tailored to your level of experience.
+
+***
+
+(This is a space meant for brainstorming. Think of this as the editor's cutting room floor.)
+
+# Scratchpad
+
+Considerations for the above pitch:
+
+* Should we mention somewhere that the crowdfunding service skims some portion of the donations off the top? (GoFundMe: 7.9%. Fundly: 7.9%.)
+* ^ Yes, I believe it's common for crowdfunding campaigns to include a line-item in their budget for the fees charged by the site.
+
+* Text moved from above:
+
 The Better Angels Collective are a team of core contributors mostly based in several of the United States and spanning numerous issue areas ranging from alternative mental health/medical response, to domestic violence survivor support, to police and prison abolitionists. Although we don’t all share the exact same politics, we’ve come together as one group because we all agree that more has to be done to support communities of people whom the current system fails, regardless of whether that failure is deliberate or not.
 
 Buoy is a community-based emergency response system that quickly connects users with trusted friends, family members, advocates, and other allies in times of crisis. 
@@ -45,43 +98,8 @@ In other words, these are all demographics who could benefit by having “someon
 
 That said, even if these descriptions don’t fit who you are, you can still use Buoy and if you do, we hope you find it useful.
 
-# Team
-
-# Stretch Goals
-
-1. TK…?
-
-# Budget
-
-TK-unfinsihed
-
-# Challenges
-
-TK-unfinsihed
-
 ## How we're different from Celly/Mobilecomms/Your-favorite-project-here.
 
 * We're building a tool, not a service. That means the users are always in control—of everything.
 * We're 100% free. Always. Forever. Buoy is free software, in *every* sense of the words.
 * We're decentralized. The People are many. In the grandest tradition of the Internet, the Buoy project enables a "multi-headed hydra," the same principle that made sites like Wikileaks and collectives like Anonymous so impactful and impossible to stop.
-
-# Perks/Rewards
-
-Ideas for "perks"/"rewards" sorted by increasing "value."
-
-1. TK-more ideas?
-1. Your name will appear in the Buoy "About & Credits" screen.
-1. Your name will appear linked to a web address of your choosing in the Buoy "About & Credits" screen. 
-1. Participate in a full-day programming tutorial workshop lead by the Buoy developers. We will be running three of these full-day programming workshops, one for "beginners," one for "experienced," and one for "experts."
-1. A four-hour personal, one-on-one programming workshop with the Buoy developers tailored to your level of experience.
-
-***
-
-(This is a space meant for brainstorming. Think of this as the editor's cutting room floor.)
-
-# Scratchpad
-
-Considerations for the above pitch:
-
-* Should we mention somewhere that the crowdfunding service skims some portion of the donations off the top? (GoFundMe: 7.9%. Fundly: 7.9%.)
-* ^ Yes, I believe it's common for crowdfunding campaigns to include a line-item in their budget for the fees charged by the site.
