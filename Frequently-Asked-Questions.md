@@ -2,9 +2,34 @@
 
 Some common questions people have asked us about Better Angels/Buoy and our answers to them.
 
+* [General questions](#general-questions)
 * [Implementation choices](#implementation-choices)
 * [Privacy concerns](#privacy-concerns)
 * [Concerns about misuse](#concerns-about-misuse)
+
+# General questions
+
+# Is [[Buoy]] something that can be used on a laptop?
+
+Yes. Buoy can be accessed from any device that has a web browser, including a laptop, desktop, smartphone, or tablet.
+
+# Does Buoy work on Android/iOS/Kindle/your-favorite-platform-here?
+
+Yes. Buoy is designed to work on *any* device that has a web browser.
+
+# Do I need to have my phone with me to use Buoy?
+
+No. You can access Buoy *from any device* that has a web browser, including public kiosks at libraries, computer labs, or Internet cafés.
+
+# Where do I get Buoy? I don't see it in the app store.
+
+Buoy is not an app, it is a tool that adds emergency dispatch services to websites. To use Buoy, you must have a user account on some community-run website, such as those provided by addiction recovery support groups, domestic violence shelters, local volunteer medical collectives, or similar.
+
+If you don't know of any such groups, take a look through our [[List of Buoy-enabled websites]]. Maybe there's a group near you!
+
+If not, consider starting such a group in your town. Reach out to collectives such as [Cop Watch](http://wecopwatch.org/), a local legal aid service provider, [Critical Resistance](http://criticalresistance.org/), [SMART Recovery](http://smartrecovery.org/), the [NCADV](http://www.ncadv.org/), the [Black Cross Health Collective](http://www.blackcrosscollective.org/), or other similar organizations and ask them how you can start a chapter in your neighborhood.
+
+Then get in touch with the [[Better Angels]] us and we'll help you install and set up Buoy for your community.
 
 # Implementation choices
 
