@@ -20,12 +20,22 @@ A pitch for our crowdfunding campaign(s). As this is currently a work-in-progres
 OUTLINE (these are just notes, all of this needs to be re-worded):
 
 INTRODUCE PROBLEM
-Everyone needs help sometimes. As children, taught to call 911 if in trouble. Now we know 911 isn't best or safest phone call to make in an emergency. 
 
-Examples: Infrastructural problems (rural areas, lack of funding, parts of town where response times are notoriously slow). Police brutality, obstructionism, unhelpfulness (maybe recent case where protesters were shot and police prevented others from calling an ambulance). Or maybe your problem simply doesn't warrant police intervention. (Examples, feeling suicidal, stranded on the side of the road, someone is downstairs making noise in your house but it might be the cat.) Populations of people who might not feel comfortable calling 911 in a crisis (list examples).
+Imagine walking down a street and noticing someone you don't know following you. You don't want to call 911, but you wish your friends knew where you are and what's going on.
+
+OR Imagine finding yourself on a bad date where you don't trust the person sitting across from you and don't know where this could lead. You wish your friends knew where you are and what you might need if things don't go as planned.
+
+OR Imagine getting pulled over on a street where you know your friends have been harassed previously. You wish you could let your friends know what's going on.
+
+OTHER EXAMPLES Infrastructural problems (rural areas, lack of funding, parts of town where response times are notoriously slow). Police brutality, obstructionism, unhelpfulness (maybe recent case where protesters were shot and police prevented others from calling an ambulance). Or maybe your problem simply doesn't warrant police intervention. (Examples, feeling suicidal, stranded on the side of the road, someone is downstairs making noise in your house but it might be the cat.) Populations of people who might not feel comfortable calling 911 in a crisis (list examples).
 
 INTRODUCE SOLUTION "Call a Friend, Not the Cops"
-Buoy is a new community-driven emergency response tool powered by friendship. Basic description of what Buoy does. One or two sentences about Buoy's philosophical underpinnings: Free software. Decentralization. Customizable control always in the hands of users.
+
+Everyone needs help sometimes. We know that 911 isn't the best or safest phone call to make in all or even most emergency situations. This is where Buoy comes in. 
+
+Buoy is a community-driven, decentralized, open-source tool that empowers social groups and organizations to coordinate a response when a crisis ensues. The tool can be installed by any person, organization, or social group, on a run-of-the-mill Wordpress blog. Once installed, users can sign up on the blog, and then pick or invite their trusted network of friends and family to join their response teams. When an emergency situation arises, users can alert their teams with a single button which will inform the team members of where the situation is occurring, where other team members are, and will open a simple chat room to coordinate a response. 
+
+Buoy can be used for many emergency situations. It is a secure tool that can be used by any group without any cost, and is fully customizable.
 
 REQUEST FOR SUPPORT
 Buoy already exists, hackathon winner, currently being tested and implemented in several community settings, domestic violence shelters, etc. We need your help to make it better. List specific desires for improvement of tool here, and link them to monetary amounts if possible. -- Not sure how to do this part, need help. Maybe something like describing feature sets in terms of programming hours, or break down between funds for programming (translation: food and coffee) and outreach (translation: gas money and car maintenance). 
