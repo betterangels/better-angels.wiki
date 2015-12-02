@@ -17,6 +17,10 @@ A pitch for our crowdfunding campaign(s). As this is currently a work-in-progres
 
 # Story
 
+The Better Angels Collective are a team of core contributors mostly based in several of the United States and spanning numerous issue areas ranging from alternative mental health/medical response, to domestic violence survivor support, to police and prison abolitionists. Although we don’t all share the exact same politics, we’ve come together as one group because we all agree that more has to be done to support communities of people whom the current system fails, regardless of whether that failure is deliberate or not.
+
+Buoy is a community-based emergency response system that quickly connects users with trusted friends, family members, advocates, and other allies in times of crisis. 
+
 ## Who should use Buoy? Should it only be used in emergencies?
 
 Although Buoy is designed to be useful in even the most physically high-risk situations such as domestic or dating violence abuses, kidnapping, home invasion, and other frightening scenarios, you can use Buoy however you want. We particularly encourage you to use Buoy when you feel like your situation may not rise to the level of calling 9-1-1 or when you feel like the presence of police officers will not improve the situation.
