@@ -15,34 +15,84 @@ A pitch for our crowdfunding campaign(s). As this is currently a work-in-progres
   * $25,000 (or higher, see [Stretch Goals](#stretch-goals))
 * Timelines: Open-ended at first, perhaps time-limited when specific opportunities present themselves
 
+# Outline
+
+(these are just notes, all of this needs to be re-worded)
+
+1. The problem
+1. The solution
+1. The ask (request for support)
+1. Additional details:
+ 1. The team
+ 1. Stretch goals
+ 1. etc…?
+
+
 # Story
 
-OUTLINE (these are just notes, all of this needs to be re-worded):
+## Introduce problem
 
-INTRODUCE PROBLEM
+* Imagine walking down a street and noticing someone you don't know following you. You don't want to call 911, but you wish your friends knew where you are and what's going on.
 
-Imagine walking down a street and noticing someone you don't know following you. You don't want to call 911, but you wish your friends knew where you are and what's going on.
+OR
 
-OR Imagine finding yourself on a bad date where you don't trust the person sitting across from you and don't know where this could lead. You wish your friends knew where you are and what you might need if things don't go as planned.
+* Imagine finding yourself on a bad date where you don't trust the person sitting across from you and don't know where this could lead. You wish your friends knew where you are and what you might need if things don't go as planned.
 
-OR Imagine getting pulled over on a street where you know your friends have been harassed previously. You wish you could let your friends know what's going on.
+OR
 
-OTHER EXAMPLES Infrastructural problems (rural areas, lack of funding, parts of town where response times are notoriously slow). Police brutality, obstructionism, unhelpfulness (maybe recent case where protesters were shot and police prevented others from calling an ambulance). Or maybe your problem simply doesn't warrant police intervention. (Examples, feeling suicidal, stranded on the side of the road, someone is downstairs making noise in your house but it might be the cat.) Populations of people who might not feel comfortable calling 911 in a crisis (list examples).
+* Imagine getting pulled over on a street where you know your friends have been harassed previously. You wish you could let your friends know what's going on.
 
-INTRODUCE SOLUTION "Call a Friend, Not the Cops"
+AND/OR OTHER EXAMPLES
+
+Infrastructural problems:
+
+* rural areas
+* lack of funding
+* parts of town where response times are notoriously slow
+
+Police brutality, obstructionism, unhelpfulness (maybe recent case where protesters were shot and police prevented others from calling an ambulance).
+
+Or maybe your problem simply doesn't warrant police intervention. Examples
+
+* feeling suicidal
+* stranded on the side of the road
+* someone is downstairs making noise in your house but it might be the cat.
+
+Populations of people who might not feel comfortable calling 911 in a crisis (list examples).
+
+* Undocumented immigrant and homeless populations.
+* Domestic violence victims and survivors.
+* Social justice and social change activists/political dissidents.
+* Freed prisoners.
+* Frequent targets of assault and street harassment (trans/queer people, women).
+* People suffering from a medical or mental health emergency.
+* Especially all the intersections of the above (homeless feminine queer youth of color, for instance).
+
+## The solution: "Call a Friend, Not the Cops"
 
 Everyone needs help sometimes. We know that 911 isn't the best or safest phone call to make in all or even most emergency situations. This is where Buoy comes in. 
 
-Buoy is a community-driven, decentralized, open-source tool that empowers social groups and organizations to coordinate a response when a crisis ensues. The tool can be installed by any person, organization, or social group, on a run-of-the-mill Wordpress blog. Once installed, users can sign up on the blog, and then pick or invite their trusted network of friends and family to join their response teams. When an emergency situation arises, users can alert their teams with a single button which will inform the team members of where the situation is occurring, where other team members are, and will open a simple chat room to coordinate a response. 
+Buoy is a community-driven, decentralized, open-source tool that empowers social groups and organizations to coordinate a response when a crisis ensues. The tool can be installed by any person, organization, or social group, on a run-of-the-mill WordPress blog. Once installed, users can create an account, and then pick or invite their trusted network of friends and family to join their response teams. When an emergency situation arises, users can alert their teams with a single button that informs the team members of where the emergency is happening, where other team members are, and will open a simple chat room to coordinate a response. 
 
-Buoy can be used for many emergency situations. It is a secure tool that can be used by any group without any cost, and is fully customizable.
+Buoy can be used for many emergency and non-emergency situations. It is a secure tool that can be used by any group, without any financial cost, and is highly customizable.
 
-REQUEST FOR SUPPORT
-Buoy already exists, hackathon winner, currently being tested and implemented in several community settings, domestic violence shelters, etc. We need your help to make it better. List specific desires for improvement of tool here, and link them to monetary amounts if possible. -- Not sure how to do this part, need help. Maybe something like describing feature sets in terms of programming hours, or break down between funds for programming (translation: food and coffee) and outreach (translation: gas money and car maintenance). 
+## Request for support
+
+The first version of Buoy won 1st place at the Tech For Justice hackathon in Albuquerque, New Mexico in Fall of 2015 and has already being tested and implemented in several community settings, including domestic violence shelters, addiction recovery support groups, and volunteer medical response collectives.
+
+We need your help to make it better, so Buoy can go from 1.0 to 2.0 and can be used by even more people. Some of our goals for the next version include:
+
+* A txt-based interface so people who don't have smartphones can also use it.
+* A fully translated interface so Buoy can be used by people who speak Spanish, Hindi, German, Dutch, and many other languages.
+
+> ⚠ Not sure how to do this part, need help. Maybe something like describing feature sets in terms of programming hours, or break down between funds for programming (translation: food and coffee) and outreach (translation: gas money and car maintenance).
 
 # Team
 
-Short blurb about Better Angels collective. Include line about differing politics but similar commitments.
+The Better Angels Collective is a team of core contributors mostly based in several of the United States and spanning numerous issue areas ranging from alternative mental health/medical response, to domestic violence survivor support, to police and prison abolitionists. Although we don’t all share the exact same politics, we’ve come together as one group because we all agree that more has to be done to support communities of people whom the current system fails, regardless of whether that failure is deliberate or not.
+
+> ⚠ Should we include specific names and roles of people? Something like the way the Guardian project does it? See http://guardianproject.info/home/team
+
 
 # Stretch Goals
 
@@ -80,8 +130,6 @@ Considerations for the above pitch:
 
 * Text moved from above:
 
-The Better Angels Collective are a team of core contributors mostly based in several of the United States and spanning numerous issue areas ranging from alternative mental health/medical response, to domestic violence survivor support, to police and prison abolitionists. Although we don’t all share the exact same politics, we’ve come together as one group because we all agree that more has to be done to support communities of people whom the current system fails, regardless of whether that failure is deliberate or not.
-
 Buoy is a community-based emergency response system that quickly connects users with trusted friends, family members, advocates, and other allies in times of crisis. 
 
 ## Who should use Buoy? Should it only be used in emergencies?
@@ -94,15 +142,8 @@ For instance:
 * If you or someone you are with feels suicidal, or is having a “bad trip,” and you don’t want cops showing up to your house but need assistance, use Buoy. Responders will be notified of your physical location and will be able to coordinate a response action with you and with each-other in real time without ever notifying the authorities of the situation.
 * If you are with a group at an outing such as a hike or a large amusement park and get separated from your group, use Buoy. Each group member will be able to see one another’s current location on a map, can easily coordinate where to meet up, and can even access turn-by-turn directions to one another’s locations with one tap of a finger.
 
-We’ve designed Buoy with people for whom “calling the cops” is not possible or safe, such as:
 
-* Undocumented immigrant and homeless populations.
-* Domestic violence victims and survivors.
-* Social justice and social change activists/political dissidents.
-* Freed prisoners.
-* Frequent targets of assault and street harassment (trans/queer people, women).
-* People suffering from a medical or mental health emergency.
-* Especially all the intersections of the above (homeless feminine queer youth of color, for instance).
+
 
 In other words, these are all demographics who could benefit by having “someone to call” in the event of an emergency for whom “the police” is obviously a counterproductive answer, because [when police are involved they are more likely to escalate the situation than de-escalate it](http://www.truth-out.org/news/item/32782-community-groups-work-to-provide-emergency-medical-alternatives-separate-from-police).
 
