@@ -9,19 +9,19 @@ Some common questions people have asked us about Better Angels/Buoy and our answ
 
 # General questions
 
-# Is [[Buoy]] something that can be used on a laptop?
+## Is [[Buoy]] something that can be used on a laptop?
 
 Yes. Buoy can be accessed from any device that has a web browser, including a laptop, desktop, smartphone, or tablet.
 
-# Does Buoy work on Android/iOS/Kindle/your-favorite-platform-here?
+## Does Buoy work on Android/iOS/Kindle/your-favorite-platform-here?
 
 Yes. Buoy is designed to work on *any* device that has a web browser.
 
-# Do I need to have my phone with me to use Buoy?
+## Do I need to have my phone with me to use Buoy?
 
 No. You can access Buoy *from any device* that has a web browser, including public kiosks at libraries, computer labs, or Internet cafés.
 
-# Where do I get Buoy? I don't see it in the app store.
+## Where do I get Buoy? I don't see it in the app store.
 
 Buoy is not an app, it is a tool that adds emergency dispatch services to websites. To use Buoy, you must have a user account on some community-run website, such as those provided by addiction recovery support groups, domestic violence shelters, local volunteer medical collectives, or similar.
 
