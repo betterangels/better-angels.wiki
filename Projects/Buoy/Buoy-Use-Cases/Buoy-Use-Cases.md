@@ -9,3 +9,4 @@ Buoy can be used in a number of potential [scenarios](http://www.usabilitybok.or
 * [[Buoy for domestic violence shelters]] - Use Buoy to contact professional survivor advocates.
 * [[Buoy as a safety net for protesters]] - Use Buoy during a protest or march to ask for backup from fellow activists.
 * [[Buoy as a group locator mapping app]] - Find your friends in a large park.
+* [[Buoy as a call for citizen-powered backup]] - Use Buoy when you've been pulled over by cops or are being threatened by aggressive strangers.
