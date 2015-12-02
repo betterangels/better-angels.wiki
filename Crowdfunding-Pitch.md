@@ -69,7 +69,7 @@ Populations of people who might not feel comfortable calling 911 in a crisis (li
 
 ## The solution: "Call a Friend, Not the Cops"
 
-<div style="float:right">![Screenshot of Buoy detecting location and sending alert.](https://ps.w.org/buoy/assets/screenshot-6.png?rev=1294476)</div>
+<img src="https://ps.w.org/buoy/assets/screenshot-6.png?rev=1294476" alt="Screenshot of Buoy detecting location and sending alert." align="right">
 
 Everyone needs help sometimes. We know that 911 isn't the best or safest phone call to make in all or even most emergency situations. This is where Buoy comes in. 
 
