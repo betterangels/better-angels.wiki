@@ -23,6 +23,7 @@ A pitch for our crowdfunding campaign(s). As this is currently a work-in-progres
 1. The solution
 1. The ask (request for support)
 1. Additional details:
+ 1. The project
  1. The team
  1. Stretch goals
  1. etc…?
@@ -30,17 +31,15 @@ A pitch for our crowdfunding campaign(s). As this is currently a work-in-progres
 
 # Story
 
+Buoy: A new community-driven emergency response tool powered by friendship.
+
 ## Introduce problem
 
-* Imagine walking down a street and noticing someone you don't know following you. You don't want to call 911, but you wish your friends knew where you are and what's going on.
+Imagine:
 
-OR
-
-* Imagine finding yourself on a bad date where you don't trust the person sitting across from you and don't know where this could lead. You wish your friends knew where you are and what you might need if things don't go as planned.
-
-OR
-
-* Imagine getting pulled over on a street where you know your friends have been harassed previously. You wish you could let your friends know what's going on.
+* walking down a street and noticing someone you don't know following you. You don't want to call 911, but you wish your friends knew where you are and what's going on.
+* finding yourself on a bad date where you don't trust the person sitting across from you and don't know where this could lead. You wish your friends knew where you are and what you might need if things don't go as planned.
+* getting pulled over on a street where you know your friends have been harassed previously. You wish you could let your friends know what's going on.
 
 AND/OR OTHER EXAMPLES
 
@@ -70,17 +69,25 @@ Populations of people who might not feel comfortable calling 911 in a crisis (li
 
 ## The solution: "Call a Friend, Not the Cops"
 
+<div style="float:right">![Screenshot of Buoy detecting location and sending alert.](https://ps.w.org/buoy/assets/screenshot-6.png?rev=1294476)</div>
+
 Everyone needs help sometimes. We know that 911 isn't the best or safest phone call to make in all or even most emergency situations. This is where Buoy comes in. 
 
-Buoy is a community-driven, decentralized, open-source tool that empowers social groups and organizations to coordinate a response when a crisis ensues. The tool can be installed by any person, organization, or social group, on a run-of-the-mill WordPress blog. Once installed, users can create an account, and then pick or invite their trusted network of friends and family to join their response teams. When an emergency situation arises, users can alert their teams with a single button that informs the team members of where the emergency is happening, where other team members are, and will open a simple chat room to coordinate a response. 
+Buoy is a free community-driven tool that empowers social groups and organizations of any size to coordinate a response when a crisis ensues. It can be installed by any person, organization, or social group on a run-of-the-mill WordPress blog. Once installed, users can sign up and then pick or invite their trusted network of friends and family to join their response teams. When an emergency situation arises, users can alert their teams to the situation with a single button. Buoy instantly informs team members where the situation is happening, where other team members are, and opens a private group chat room to coordinate a response.
 
-Buoy can be used for many emergency and non-emergency situations. It is a secure tool that can be used by any group, without any financial cost, and is highly customizable.
+Buoy can be used for many emergency and non-emergency situations. It is a privacy-respecting, secure tool that can be used by any group without any cost, and is fully customizable.
 
 ## Request for support
 
-The first version of Buoy won 1st place at the Tech For Justice hackathon in Albuquerque, New Mexico in Fall of 2015 and has already being tested and implemented in several community settings, including domestic violence shelters, addiction recovery support groups, and volunteer medical response collectives.
+The first version of Buoy won 1st place at the Tech For Justice hackathon in Albuquerque, New Mexico in Fall of 2015 and has already begun being tested and implemented in several community settings, including domestic violence shelters, addiction recovery support groups, and volunteer medical response collectives.
 
-We need your help to make it better, so Buoy can go from 1.0 to 2.0 and can be used by even more people. Some of our goals for the next version include:
+We need your help to make it better, so Buoy can go from 1.0 to 2.0 and can be used by even more people.
+
+We’re asking folks to pitch in and make that happen. Will you help?
+
+# The project
+
+Some of our goals for the next version include:
 
 * A txt-based interface so people who don't have smartphones can also use it.
 * A fully translated interface so Buoy can be used by people who speak Spanish, Hindi, German, Dutch, and many other languages.
@@ -93,6 +100,9 @@ The Better Angels Collective is a team of core contributors mostly based in seve
 
 > ⚠ Should we include specific names and roles of people? Something like the way the Guardian project does it? See http://guardianproject.info/home/team
 
+* team member 1
+* team member 2
+* …and you!
 
 # Stretch Goals
 
