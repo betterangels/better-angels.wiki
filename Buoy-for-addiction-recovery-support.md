@@ -47,6 +47,8 @@ In less than a minute, the chat room member count jumps from `1` to `2`. It's Ca
 
 > Hey Roy. What happened today?
 
+![Screenshot of Buoy incident chat with two participants.](https://ps.w.org/buoy/assets/screenshot-11.png?rev=1294476)
+
 Roy doesn't respond. He's not sure what to say, and maybe he didn't really expect anyone to respond. Plus, he doesn't now Carol that well. But in another minute, the chat room count jumps from `2` to `3`. This time it's George, his best bud from the support group. He sees a message from George underneath Carol's:
 
 > Bud what's up?
