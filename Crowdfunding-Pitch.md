@@ -21,19 +21,17 @@ A pitch for our crowdfunding campaign(s). As this is currently a work-in-progres
 
 1. The problem
 1. The solution
-1. The ask (request for support)
+1. The project (request for support)
 1. Additional details:
- 1. The project
  1. The team
  1. Stretch goals
  1. etc…?
 
-
 # Story
 
-Buoy: A new community-driven emergency response tool powered by friendship.
+[[Buoy]]: A new community-driven emergency response tool powered by friendship.
 
-## Introduce problem
+## The problem
 
 Imagine:
 
@@ -41,33 +39,7 @@ Imagine:
 * finding yourself on a bad date where you don't trust the person sitting across from you and don't know where this could lead. You wish your friends knew where you are and what you might need if things don't go as planned.
 * getting pulled over on a street where you know your friends have been harassed previously. You wish you could let your friends know what's going on.
 
-AND/OR OTHER EXAMPLES
-
-Infrastructural problems:
-
-* rural areas
-* lack of funding
-* parts of town where response times are notoriously slow
-
-Police brutality, obstructionism, unhelpfulness (maybe recent case where protesters were shot and police prevented others from calling an ambulance).
-
-Or maybe your problem simply doesn't warrant police intervention. Examples
-
-* feeling suicidal
-* stranded on the side of the road
-* someone is downstairs making noise in your house but it might be the cat.
-
-Populations of people who might not feel comfortable calling 911 in a crisis (list examples).
-
-* Undocumented immigrant and homeless populations.
-* Domestic violence victims and survivors.
-* Social justice and social change activists/political dissidents.
-* Freed prisoners.
-* Frequent targets of assault and street harassment (trans/queer people, women).
-* People suffering from a medical or mental health emergency.
-* Especially all the intersections of the above (homeless feminine queer youth of color, for instance).
-
-## The solution: "Call a Friend, Not the Cops"
+## The solution
 
 <img src="https://ps.w.org/buoy/assets/screenshot-6.png?rev=1294476" alt="Screenshot of Buoy detecting location and sending alert." align="right">
 
@@ -76,8 +48,6 @@ Everyone needs help sometimes. We know that 911 isn't the best or safest phone 
 Buoy is a free community-driven tool that empowers social groups and organizations of any size to coordinate a response when a crisis ensues. It can be installed by any person, organization, or social group on a run-of-the-mill WordPress blog. Once installed, users can sign up and then pick or invite their trusted network of friends and family to join their response teams. When an emergency situation arises, users can alert their teams to the situation with a single button. Buoy instantly informs team members where the situation is happening, where other team members are, and opens a private group chat room to coordinate a response.
 
 Buoy can be used for many emergency and non-emergency situations. It is a privacy-respecting, secure tool that can be used by any group without any cost, and is fully customizable.
-
-## Request for support
 
 The first version of Buoy won 1st place at the Tech For Justice hackathon in Albuquerque, New Mexico in Fall of 2015 and has already begun being tested and implemented in several community settings, including domestic violence shelters, addiction recovery support groups, and volunteer medical response collectives.
 
@@ -164,3 +134,32 @@ That said, even if these descriptions don’t fit who you are, you can still use
 * We're building a tool, not a service. That means the users are always in control—of everything.
 * We're 100% free. Always. Forever. Buoy is free software, in *every* sense of the words.
 * We're decentralized. The People are many. In the grandest tradition of the Internet, the Buoy project enables a "multi-headed hydra," the same principle that made sites like Wikileaks and collectives like Anonymous so impactful and impossible to stop.
+
+
+
+AND/OR OTHER EXAMPLES
+
+Infrastructural problems:
+
+* rural areas
+* lack of funding
+* parts of town where response times are notoriously slow
+
+Police brutality, obstructionism, unhelpfulness (maybe recent case where protesters were shot and police prevented others from calling an ambulance).
+
+Or maybe your problem simply doesn't warrant police intervention. Examples
+
+* feeling suicidal
+* stranded on the side of the road
+* someone is downstairs making noise in your house but it might be the cat.
+
+Populations of people who might not feel comfortable calling 911 in a crisis (list examples).
+
+* Undocumented immigrant and homeless populations.
+* Domestic violence victims and survivors.
+* Social justice and social change activists/political dissidents.
+* Freed prisoners.
+* Frequent targets of assault and street harassment (trans/queer people, women).
+* People suffering from a medical or mental health emergency.
+* Especially all the intersections of the above (homeless feminine queer youth of color, for instance).
+
