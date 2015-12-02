@@ -2,9 +2,10 @@
 
 Buoy can be used in a number of potential [scenarios](http://www.usabilitybok.org/scenario-of-use).
 
-* [[Buoy as an alternative to police and EMS]]
-* [[Buoy for first responders]]
-* [[Buoy as a safe call system]]
-* [[Buoy for addiction recovery support]]
-* [[Buoy for domestic violence shelters]]
-* [[Buoy as a safety net for protesters]]
+* [[Buoy as an alternative to police and EMS]] - Use Buoy to call friends, not the cops!
+* [[Buoy for first responders]] - Use Buoy for medic-to-medic coordination.
+* [[Buoy as a safe call system]] - Use Buoy to get friends to give you a safe call when you're out on a date.
+* [[Buoy for addiction recovery support]] - Use Buoy to get help from a peer support group.
+* [[Buoy for domestic violence shelters]] - Use Buoy to contact professional survivor advocates.
+* [[Buoy as a safety net for protesters]] - Use Buoy during a protest or march to ask for backup from fellow activists.
+* [[Buoy as a group locator mapping app]] - Find your friends in a large park.
