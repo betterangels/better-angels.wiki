@@ -78,3 +78,4 @@ Ideas for "perks"/"rewards" sorted by increasing "value."
 Considerations for the above pitch:
 
 * Should we mention somewhere that the crowdfunding service skims some portion of the donations off the top? (GoFundMe: 7.9%. Fundly: 7.9%.)
+* ^ Yes, I believe it's common for crowdfunding campaigns to include a line-item in their budget for the fees charged by the site.
