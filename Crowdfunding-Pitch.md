@@ -5,6 +5,7 @@ A pitch for our crowdfunding campaign(s). As this is currently a work-in-progres
 # Vitals
 
 * Titles:
+  * Buoy: Empowering Community-Based Crisis Response
   * Better Angels' Buoy: Empowering The People's 9-1-1
   * Better Angels' Buoy: Help build an anti-policing next generation crisis response system!
 * Taglines:
