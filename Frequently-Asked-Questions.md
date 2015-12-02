@@ -29,7 +29,7 @@ If you don't know of any such groups, take a look through our [[List of Buoy-ena
 
 If not, consider starting such a group in your town. Reach out to collectives such as [Cop Watch](http://wecopwatch.org/), a local legal aid service provider, [Critical Resistance](http://criticalresistance.org/), [SMART Recovery](http://smartrecovery.org/), the [NCADV](http://www.ncadv.org/), the [Black Cross Health Collective](http://www.blackcrosscollective.org/), or other similar organizations and ask them how you can start a chapter in your neighborhood.
 
-Then get in touch with the [Better Angels](About-Better-Angels) us and we'll help you install and set up Buoy for your community.
+Then get in touch with the [Better Angels](About-Better-Angels) (that's us!) and we'll help you install and set up Buoy for your community.
 
 # Implementation choices
 
