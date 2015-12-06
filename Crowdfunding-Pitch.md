@@ -45,15 +45,13 @@ Imagine:
 
 Everyone needs help sometimes. We know that 911 isn't the best or safest phone call to make in all or even most emergency situations. This is where Buoy comes in. 
 
-Buoy is a free community-driven tool that empowers social groups and organizations of any size to coordinate a response when a crisis ensues. It can be installed by any person, organization, or social group on a run-of-the-mill WordPress blog. Once installed, users can sign up and then pick or invite their trusted network of friends and family to join their response teams. When an emergency situation arises, users can alert their teams to the situation with a single button. Buoy instantly informs team members where the situation is happening, where other team members are, and opens a private group chat room to coordinate a response.
+Buoy is a new software tool designed for people in need of help. In a crisis situation, Buoy users can augment (or replace) a 911 call with a Buoy Alert, instantly notifying their personally-selected network of friends, allies, and advocates of their location and situation. Most importantly, a shared Incident Map allows these trusted *responders to coordinate with each other in real-time* to best assist the victim.
 
 Buoy can be used for many emergency and non-emergency situations. It is a privacy-respecting, secure tool that can be used by any group without any cost, and is fully customizable.
 
-The first version of Buoy won 1st place at the Tech For Justice hackathon in Albuquerque, New Mexico in Fall of 2015 and has already begun being tested and implemented in several community settings, including domestic violence shelters, addiction recovery support groups, and volunteer medical response collectives.
+The first version of Buoy won 1<sup>st</sup> place at the the Fall 2015 [Tech For Justice](http://techforjustice.org/)-sponsored competition in Albuquerque, New Mexico and is currently being tested for implementation in several community settings, including domestic violence shelters, addiction recovery support groups, and volunteer medical response collectives several US States.
 
-We need your help to make it better, so Buoy can go from 1.0 to 2.0 and can be used by even more people.
-
-We’re asking folks to pitch in and make that happen. Will you help?
+We need your help to make it better, so Buoy can go from 1.0 to 2.0 and can be used by even more people. We’re asking folks to pitch in and make that happen. Will you help?
 
 # The project
 
