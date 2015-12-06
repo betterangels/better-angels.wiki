@@ -20,8 +20,11 @@ A pitch for our crowdfunding campaign(s). As this is currently a work-in-progres
 (these are just notes, all of this needs to be re-worded)
 
 1. The problem
+ * Imagine being in a bad situation…
 1. The solution
-1. The project (request for support)
+ * Buoy helps you in those situations…
+1. Project roadmap
+ * More stuff we want Buoy to be capable of doing
 1. Additional details:
  1. The team
  1. Stretch goals
@@ -53,12 +56,14 @@ The first version of Buoy won 1<sup>st</sup> place at the the Fall 2015 [Tech Fo
 
 We need your help to make it better, so Buoy can go from 1.0 to 2.0 and can be used by even more people. We’re asking folks to pitch in and make that happen. Will you help?
 
-# The project
+# Project roadmap
 
 Some of our goals for the next version include:
 
-* A txt-based interface so people who don't have smartphones can also use it.
-* A fully translated interface so Buoy can be used by people who speak Spanish, Hindi, German, Dutch, and many other languages.
+* [A txt-based interface](https://github.com/meitar/better-angels/issues/54) so people who don't have smartphones can also use it.
+* [A fully translated interface](https://transifex.com/cyberbusking/better-angels/) so Buoy can be used by people who speak Spanish, Hindi, German, Dutch, and many other languages.
+* [The ability to stream audio and video](https://github.com/meitar/better-angels/issues/57) of an incident to responders and a Buoy server for safekeeping.
+* And [many more enhancements](https://github.com/meitar/better-angels/labels/enhancement)!
 
 > ⚠ Not sure how to do this part, need help. Maybe something like describing feature sets in terms of programming hours, or break down between funds for programming (translation: food and coffee) and outreach (translation: gas money and car maintenance).
 
