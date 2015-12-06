@@ -54,7 +54,7 @@ Buoy can be used for [many emergency and non-emergency situations](Buoy-Use-Case
 
 The first version of Buoy won 1<sup>st</sup> place at the the Fall 2015 [Tech For Justice](http://techforjustice.org/)-sponsored competition in Albuquerque, New Mexico and is currently being tested for implementation in several community settings, including [domestic violence shelters](https://drive.google.com/file/d/0B7YmNHuRadHbT05KNVBBVlk2N3c/view), [addiction recovery support groups](Buoy-for-addiction-recovery-support), and [volunteer medical response collectives](Buoy-for-first-responders) several US States.
 
-We need your help to make it better, so Buoy can go from 1.0 to 2.0 and can be used by even more people. We’re asking folks to pitch in and make that happen. Will you help?
+We need your help to make Buoy better, so it can go from 1.0 to 2.0 and can be used by even more people. We’re asking folks to pitch in and make that happen. Will you help?
 
 # Project roadmap
 
