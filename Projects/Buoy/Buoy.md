@@ -22,15 +22,13 @@ When the user activates an alert, all members of the user's Team will receive a 
 
 On the map page, Team members can choose to "Respond" to the alert. Tapping the "Respond" button makes them a "crisis responder" and takes them to the dedicated chat room unique to that alert. All other responders will also be in the chat room, as well as the user who sent the alert (who may or may not be active, depending on the nature of their emergency situation). The map of the user's location is also visible in this chat screen, and markers on the map display each responder's location relative to the location of the emergency alert signal.
 
-Crisis responders can now communicate with each other and coordinate about how best to assist the user. 
+Crisis responders can now communicate with each other and coordinate about how best to assist the user.
+
+> :information_source: For more information, see [[Buoy promotional materials]].
 
 ## Possible Extensions for Future Versions
 
 See [the `enhancement` issues](https://github.com/meitar/better-angels/labels/enhancement).
-
-# Promotional Materials
-
-* [Buoy one-sheet explainer for domestic violence shelters](https://drive.google.com/open?id=1_XSIg2o23jTACJ1LlnXBVBamq4EBdOa7l-ux4qEVw20)
 
 # Development history
 
@@ -39,4 +37,4 @@ See [the `enhancement` issues](https://github.com/meitar/better-angels/labels/en
 * 9.22.15
  * First prototype for web-based app (Wordpress plug-in) completed.  
 * 9.20.15
- * Comprehensive wireframes, an HTML demo of projected UX flow, and preliminary code for a web-based app wins Buoy first place at TechForJustice hackathon. 
+ * Comprehensive wireframes, an HTML demo of projected UX flow, and preliminary code for a web-based app wins Buoy first place at TechForJustice hackathon.
