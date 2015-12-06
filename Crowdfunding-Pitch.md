@@ -47,7 +47,7 @@ Everyone needs help sometimes. We know that 911 isn't the best or safest phone 
 
 Buoy is a new software tool designed for people in need of help. In a crisis situation, Buoy users can augment (or replace) a 911 call with a Buoy Alert, instantly notifying their personally-selected network of friends, allies, and advocates of their location and situation. Most importantly, a shared Incident Map allows these trusted *responders to coordinate with each other in real-time* to best assist the victim.
 
-Buoy can be used for many emergency and non-emergency situations. It is a privacy-respecting, secure tool that can be used by any group without any cost, and is fully customizable.
+Buoy can be used for [many emergency and non-emergency situations](Buoy-Use-Cases). It is a privacy-respecting, secure tool that can be used by groups and organizations of any size ranging from national organizations like the National Coalition Against Domestic Violence (NCADV) to local community groups, all without any cost. Buoy is free software and is fully customizable.
 
 The first version of Buoy won 1<sup>st</sup> place at the the Fall 2015 [Tech For Justice](http://techforjustice.org/)-sponsored competition in Albuquerque, New Mexico and is currently being tested for implementation in several community settings, including domestic violence shelters, addiction recovery support groups, and volunteer medical response collectives several US States.
 
