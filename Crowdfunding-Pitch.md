@@ -69,7 +69,7 @@ Some of our goals for the next version include:
 
 # Team
 
-The Better Angels Collective is a team of core contributors mostly based in several of the United States and spanning numerous issue areas ranging from alternative mental health/medical response, to domestic violence survivor support, to police and prison abolitionists. Although we don’t all share the exact same politics, we’ve come together as one group because we all agree that more has to be done to support communities of people whom the current system fails, regardless of whether that failure is deliberate or not.
+Buoy is built by the Better Angels collective, who believe that in situations where traditional emergency services are not available, reliable, trustworthy, or sufficient, communities can come together to aid each other in times of need. In the spirit of *software development as direct action*, we design, develop, and deploy [free software](https://www.gnu.org/philosophy/free-sw.html) intended to **have the maximum social impact, using the minimum lines of code, as quickly as possible.**
 
 > ⚠ Should we include specific names and roles of people? Something like the way the Guardian project does it? See http://guardianproject.info/home/team
 
