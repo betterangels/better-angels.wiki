@@ -48,7 +48,7 @@ Buoy can be used for [many emergency and non-emergency situations](Buoy-Use-Case
 
 The first version of Buoy won 1<sup>st</sup> place at the the Fall 2015 [Tech For Justice](http://techforjustice.org/)-sponsored competition in Albuquerque, New Mexico and is currently being tested for implementation in several community settings, including [domestic violence shelters](https://drive.google.com/file/d/0B7YmNHuRadHbT05KNVBBVlk2N3c/view), [addiction recovery support groups](Buoy-for-addiction-recovery-support), and [volunteer medical response collectives](Buoy-for-first-responders) in several US States.
 
-We need your help to make Buoy better, so it can go from 1.0 to 2.0 and can be used by even more people. We’re asking folks to pitch in and make that happen. Will you help?
+We need your help to make Buoy better, so it can go from "1.0" to "2.0" and can be used by even more people. We’re asking folks to pitch in and make that happen. Will you help?
 
 # Project roadmap
 
@@ -81,14 +81,6 @@ Buoy is built by the Better Angels collective, who believe that in situations wh
 We’ve made a lot of progress on Buoy through sheer dedication alone, but we want to take it further. $25,000 will allow us to pay our primary developer, who has been working full-time on Buoy for free for the past three months, as well as paying for graphic design, covering Indiegogo’s platform fees, and funding outreach efforts such as personally visiting regional domestic violence shelters, addiction recovery centers, etc. to help them integrate Buoy into their existing client support processes.
 
 TK - Add other stuff to this related to the roadmap?
-
-# Challenges
-
-TK-unfinished
-
-> ⚠ I don't think we need this section.
-
-
 
 # Other ways to help!
 
