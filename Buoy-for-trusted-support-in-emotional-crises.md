@@ -41,4 +41,4 @@ And someone does. Carol's good friend Bob receives the alert and responds:
 
 ![Screenshot of Buoy incident chat with two participants.](https://ps.w.org/buoy/assets/screenshot-11.png?rev=1294476)
 
-Carol begins chatting with Bob and tells him how she is feeling. He listens, and soon, their friend Alice joins in. Chatting helps, but Carol is still having flashes of suicidal ideation. She feels like she needs someone she trusts in the same room with her. 
+Carol begins chatting with Bob and tells him how she is feeling. He listens, and soon, their friend Alice joins in. Chatting helps, but Carol is still having flashes of suicidal ideation. She feels like she needs someone she trusts in the same room with her. Looking at the map, Bob and Alice agree Alice is closer to Carol, a ten minute walk, and Alice heads over to Carol's apartment. There, Alice and Carol talk, and Bob says goodnight through the chat. After a few hours of talking, Carol feels better, and sleepy. So Alice leaves, and Carol sleeps, a little more assured about life than she was at the start of the evening.
