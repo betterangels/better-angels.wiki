@@ -13,4 +13,8 @@ If you are in an emotional crisis and need a lifeline, Buoy can assist you in fi
   * [[Buoy incident group chat]]
   * [[Buoy incident map]]
 
+Carol has been feeling down lately. She's been feeling down for a while, actually, and was diagnosed with depression, complete with an anti-depressant prescription. Even with her medicine, however, she's still feeling down tonight, and she can't really explain why. Things seem hopeless, and so Carol begins thinking about taking her own life. These thoughts quickly spiral to ideation and planning, but for a moment, Carol catches herself and knows she could use some help before he gets further. She reaches for her smartphone and taps the "Buoy: Activate Alert" button on her home screen. 
+
+
+
 
