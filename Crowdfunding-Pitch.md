@@ -29,24 +29,18 @@ A pitch for our crowdfunding campaign(s). As this is currently a work-in-progres
  1. The team
  1. Stretch goals
  1. etc…?
+1. Other ways to help
+ 1. Donate elsewhere
+ 1. Translate Buoy into your language
+ 1. Share our story!
 
 # Story
 
-[[Buoy]]: A new community-driven emergency response tool powered by friendship.
+Imagine walking down a street and noticing someone you don't know following you. You don't want to call 911, but **you wish your friends knew where you are and what's going on.** Imagine finding yourself on a bad date and worrying where this could lead. You wish your friends knew where you are and what you might need if things don't go as planned. Imagine getting pulled over on a street where your friends have been harassed previously. You wish you could let your friends know what's going on.
 
-## The problem
-
-Imagine:
-
-* walking down a street and noticing someone you don't know following you. You don't want to call 911, but you wish your friends knew where you are and what's going on.
-* finding yourself on a bad date where you don't trust the person sitting across from you and don't know where this could lead. You wish your friends knew where you are and what you might need if things don't go as planned.
-* getting pulled over on a street where you know your friends have been harassed previously. You wish you could let your friends know what's going on.
-
-## The solution
+Everyone needs help sometimes. We know that **911 isn't the best or safest phone call to make** in all or even most emergency situations. This is where Buoy comes in.
 
 <img src="https://ps.w.org/buoy/assets/screenshot-6.png?rev=1294476" alt="Screenshot of Buoy detecting location and sending alert." align="right">
-
-Everyone needs help sometimes. We know that 911 isn't the best or safest phone call to make in all or even most emergency situations. This is where Buoy comes in. 
 
 Buoy is a new software tool designed for people in need of help. In a crisis situation, [Buoy users can augment (or replace) a 911 call with a Buoy Alert](Buoy-as-an-alternative-to-police-and-EMS), instantly notifying their personally-selected network of friends, allies, and advocates of their location and situation. Most importantly, a shared Incident Map allows these trusted *responders to coordinate with each other in real-time* to best assist the victim.
 
@@ -89,6 +83,17 @@ TK-unfinished
 # Challenges
 
 TK-unfinsihed
+
+# Other ways to help!
+
+In addition to contributing to our crowdfunding campaign, you can also:
+
+* Donate [BitCoins to 1KYJnfoTDG1izoV89cH68GX6LTrDVz24bw](bitcoin:1KYJnfoTDG1izoV89cH68GX6LTrDVz24bw?amount=1&label=Better%20Angels&message=Donation%20for%20Better%20Angels%20Buoy%20Crowdfunding%20Campaign), or via any other method listed at [our developer's Cyberbusking.org donation portal](https://maymay.net/#how-you-can-support-me).
+* [Translate Buoy from English into another language](https://transifex.com/cyberbusking/better-angels/).
+* [Find and fix bugs](https://gitub.com/meitar/better-angels/issues).
+* Share our story!
+
+Learn more about [getting involved in the Buoy project](https://github.com/meitar/better-angels#contributing).
 
 # Perks/Rewards
 
