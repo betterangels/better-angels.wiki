@@ -102,6 +102,8 @@ Ideas for "perks"/"rewards" sorted by increasing "value."
 1. Your name will appear linked to a web address of your choosing in the Buoy "About & Credits" screen. 
 1. Participate in a full-day programming tutorial workshop lead by the Buoy developers. We will be running three of these full-day programming workshops, one for "beginners," one for "experienced," and one for "experts."
 1. A four-hour personal, one-on-one programming workshop with the Buoy developers tailored to your level of experience.
+1. We will remotely assist your group or organization in setting up a Buoy instance for your clients.
+1. One of the Better Angels will visit you at your organization and work with your technical and social services staff to implement Buoy into your existing support processes. (Some travel restrictions may apply; contact us for details.)
 
 ***
 
