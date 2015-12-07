@@ -36,13 +36,13 @@ A pitch for our crowdfunding campaign(s). As this is currently a work-in-progres
 
 # Story
 
-Imagine walking down a street and noticing someone you don't know following you. You don't want to call 911, but **you wish your friends knew where you are and what's going on.** Imagine finding yourself on a bad date and worrying where this could lead. You wish your friends knew where you are and what you might need if things don't go as planned. Imagine getting pulled over on a street where your friends have been harassed previously. You wish you could let your friends know what's going on.
+You're walking down the street and notice someone following you…maybe? Maybe they're just going the same direction you are? But it's still making you nervous. You don't want to call 911, but **you want your friends to know where you are and what you need.** Imagine you're in a relationship with a partner who gets angry when he drinks. You're worried about how things are going tonight. You don't want to call the police, but you wish you could reach out to someone you trust. Or you're at a political protest and you're being harassed by the cops. Or you've hurt yourself badly but you don't want to go to the hospital because you're tripping balls. Or you're young, transgender, homeless, undocumented, a sex worker, a person of color, disabled, queer…and you're in trouble. And you need a friend. Right. Now.
 
-Everyone needs help sometimes. We know that **911 isn't the best or safest phone call to make** in all or even most emergency situations. This is where Buoy comes in.
+Everyone needs help sometimes. **911 isn't the best or safest phone call to make** in all or even most emergency situations. This is where Buoy comes in.
 
 <img src="https://ps.w.org/buoy/assets/screenshot-6.png?rev=1294476" alt="Screenshot of Buoy detecting location and sending alert." align="right">
 
-Buoy is a new software tool designed for people in need of help. In a crisis situation, [Buoy users can augment (or replace) a 911 call with a Buoy Alert](Buoy-as-an-alternative-to-police-and-EMS), instantly notifying their personally-selected network of friends, allies, and advocates of their location and situation. Most importantly, a shared Incident Map allows these trusted *responders to coordinate with each other in real-time* to best assist the victim.
+Buoy is a new software tool designed for people in crisis. In almost any emergency, [Buoy users can augment or replace a 911 call with a Buoy Alert](Buoy-as-an-alternative-to-police-and-EMS), instantly notifying their personally-selected network of friends, allies, and advocates of their location and situation. Most importantly, a shared Incident Map allows these trusted *responders to coordinate with each other in real-time* to best assist the victim.
 
 Buoy can be used for [many emergency and non-emergency situations](Buoy-Use-Cases). It is a privacy-respecting, secure tool that can be used by groups and organizations of any size ranging from national organizations like the National Coalition Against Domestic Violence (NCADV) to local community groups, all without any cost. Buoy is free software and is fully customizable.
 
@@ -80,9 +80,15 @@ Buoy is built by the Better Angels collective, who believe that in situations wh
 
 We’ve made a lot of progress on Buoy through sheer dedication alone, but we want to take it further. $25,000 will allow us to pay our primary developer, who has been working full-time on Buoy for free for the past three months, as well as paying for graphic design, covering Indiegogo’s platform fees, and funding outreach efforts such as personally visiting regional domestic violence shelters, addiction recovery centers, etc. to help them integrate Buoy into their existing client support processes.
 
+TK - Add other stuff to this related to the roadmap?
+
 # Challenges
 
-TK-unfinsihed
+TK-unfinished
+
+> ⚠ I don't think we need this section.
+
+
 
 # Other ways to help!
 
