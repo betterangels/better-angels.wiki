@@ -4,7 +4,7 @@
 
 <img src="http://i.imgur.com/cADD79P.png" alt="Buoy: Tell your friends where you are and what you need." alight="right" />
 
-Buoy is a tool designed to quickly connect people violence with trusted friends, family members, advocates, and other allies in times of need.
+Buoy is a tool designed to quickly connect people with trusted friends, family members, advocates, and other allies in times of need.
 
 Built by [the Better Angels collective](About-Better-Angels), Development for Buoy originally began at the September 2015 [Tech for Justice](http://techforjustice.org) and [NM Legal Aid](https://www.newmexicolegalaid.org/) event to develop technology-based justice tools around the issue of domestic violence.
 
