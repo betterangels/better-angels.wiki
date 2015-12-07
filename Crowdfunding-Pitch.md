@@ -78,7 +78,7 @@ Buoy is built by the Better Angels collective, who believe that in situations wh
 
 # Budget
 
-TK-unfinished
+We’ve made a lot of progress on Buoy through sheer dedication alone, but we want to take it further. $25,000 will allow us to pay our primary developer, who has been working full-time on Buoy for free for the past three months, as well as paying for graphic design, covering Indiegogo’s platform fees, and funding outreach efforts such as personally visiting regional domestic violence shelters, addiction recovery centers, etc. to help them integrate Buoy into their existing client support processes.
 
 # Challenges
 
