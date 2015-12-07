@@ -80,7 +80,14 @@ Buoy is built by the Better Angels collective, who believe that in situations wh
 
 We’ve made a lot of progress on Buoy through sheer dedication alone, but we want to take it further. $25,000 will allow us to pay our primary developer, who has been working full-time on Buoy for free for the past three months, as well as paying for graphic design, covering Indiegogo’s platform fees, and funding outreach efforts such as personally visiting regional domestic violence shelters, addiction recovery centers, etc. to help them integrate Buoy into their existing client support processes.
 
-TK - Add other stuff to this related to the roadmap?
+If we surpass our fundraising goal, we will add increasingly advanced features to Buoy, such as:
+
+* Integration with existing, popular messaging services like Facebook Messenger, WhatsApp, and Twitter DMs.
+* The ability to use and manage multiple accounts on many different community Buoys from a single interface.
+* An optional "beacon" mode where sending an alert will also strobe your camera flash to make it easier for responders to find you in the dark.
+* The ability to automatically open/close, or turn on/off Internet-of-Things enabled locks, doors, and webcams to ensure you have a safe "panic route" in case of emergency within a predefined area, such as your home or office.
+
+These ideas and many more are already on our project roadmap, but we need your help to make sure we have the time and resources to create them as software we can release for free, forever. And if you have an idea of your own that we haven't dreamed up yet, you can [add it to our roadmap yourself](https://github.com/meitar/better-angels/issues/new). :)
 
 # Other ways to help!
 
