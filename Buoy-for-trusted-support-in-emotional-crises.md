@@ -21,7 +21,7 @@ Carol presses the top-right button, with the chat icon in it, where she can mess
 
 ![Screenshot of Buoy "custom alert" dialog](https://ps.w.org/buoy/assets/screenshot-4.png?rev=1294476)
 
-She types in a message,
+She types in a message asking for help:
 
 >i'm really feeling down right now thinking a lot about killing myself. can anyone talk with me?
 
@@ -29,6 +29,16 @@ and presses Send. The alert is sent:
 
 ![Screenshot of Buoy sending an alert.](https://ps.w.org/buoy/assets/screenshot-6.png?rev=1294476)
 
+Buoy displays the chat room created for Carol and her friends, but right now Carol is the only person in the chat room, so it displays the safety information window: 
 
+![Screenshot of Buoy incident chat.](https://ps.w.org/buoy/assets/screenshot-8.png?rev=1294476)
 
+Her phone is showing her hotlines she could also call to find someone, anyone to talk with, but she wants to talk with her friends who know her problems, who understand, and who care about her. It's hard to find someone who will support and stick by you. She hopes one of her friends will come through tonight. 
 
+And someone does. Carol's good friend Bob receives the alert and responds:
+
+>Hey Carol, I'm here. How's it going now?
+
+![Screenshot of Buoy incident chat with two participants.](https://ps.w.org/buoy/assets/screenshot-11.png?rev=1294476)
+
+Carol begins chatting with Bob and tells him how she is feeling. He listens, and soon, their friend Alice joins in. Chatting helps, but Carol is still having flashes of suicidal ideation. She feels like she needs someone she trusts in the same room with her. 
