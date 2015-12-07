@@ -59,13 +59,13 @@ Some of our goals for the next version include:
 * [The ability to stream audio and video](https://github.com/meitar/better-angels/issues/57) of an incident to responders and a Buoy server for safekeeping.
 * And [many more enhancements](https://github.com/meitar/better-angels/labels/enhancement)!
 
-> ⚠ Not sure how to do this part, need help. Maybe something like describing feature sets in terms of programming hours, or break down between funds for programming (translation: food and coffee) and outreach (translation: gas money and car maintenance).
+> :question: Not sure how to do this part, need help. Maybe something like describing feature sets in terms of programming hours, or break down between funds for programming (translation: food and coffee) and outreach (translation: gas money and car maintenance).
 
 # Team
 
 Buoy is built by the Better Angels collective, who believe that in situations where traditional emergency services are not available, reliable, trustworthy, or sufficient, communities can come together to aid each other in times of need. In the spirit of *software development as direct action*, we design, develop, and deploy [free software](https://www.gnu.org/philosophy/free-sw.html) intended to **have the maximum social impact, using the minimum lines of code, as quickly as possible.**
 
-> ⚠ Should we include specific names and roles of people? Something like the way the Guardian project does it? See http://guardianproject.info/home/team
+> :question: Should we include specific names and roles of people? Something like the way the Guardian project does it? See http://guardianproject.info/home/team
 
 * team member 1
 * team member 2
