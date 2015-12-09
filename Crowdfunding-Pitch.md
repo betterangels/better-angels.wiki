@@ -36,40 +36,51 @@ A pitch for our crowdfunding campaign(s). As this is currently a work-in-progres
 
 # Story
 
-You're walking down the street and notice someone following you…maybe? Maybe they're just going the same direction you are? But it's still making you nervous. You don't want to call 911, but **you want your friends to know where you are and what you need.** Imagine you're in a relationship with a partner who gets angry when he drinks. You're worried about how things are going tonight. You don't want to call the police, but you wish you could reach out to someone you trust. Or you're at a political protest and you're being harassed by the cops. Or you've hurt yourself badly but you don't want to go to the hospital because you're tripping balls. Or you're young, transgender, homeless, undocumented, a sex worker, a person of color, disabled, queer…and you're in trouble. And you need a friend. Right. Now.
+You're walking home and notice someone following you…maybe? Maybe they're just going the same direction? But it's still making you nervous. You don't want to call 911, but **you want your friends to know where you are and what you need.**
+
+Imagine you're in a relationship with a partner who gets angry when he drinks. You're worried about how things are going tonight. You don't want to call the police, but you wish you could reach out to someone you trust. Or you're going to political protest and may get harassed by cops. Or you've hurt yourself badly but don't want to go to the hospital because you're tripping balls. Or you're young, transgender, homeless, undocumented, a sex worker, a person of color, disabled, queer…and in trouble. And you need a friend. Right. Now.
 
 Everyone needs help sometimes. **911 isn't the best or safest phone call to make** in all or even most emergency situations. This is where Buoy comes in.
 
 <img src="https://ps.w.org/buoy/assets/screenshot-6.png?rev=1294476" alt="Screenshot of Buoy detecting location and sending alert." align="right">
 
-Buoy is a new software tool designed for people in crisis. In almost any emergency, [Buoy users can augment or replace a 911 call with a Buoy Alert](Buoy-as-an-alternative-to-police-and-EMS), instantly notifying their personally-selected network of friends, allies, and advocates of their location and situation. Most importantly, a shared Incident Map allows these trusted *responders to coordinate with each other in real-time* to best assist the victim.
+Buoy is a new software tool designed for people in crisis. In almost any emergency, [Buoy users can augment or replace a 911 call with a Buoy Alert](Buoy-as-an-alternative-to-police-and-EMS), instantly notifying their personally-selected network of friends, allies, and advocates of their location and situation. Most importantly, *a shared Incident Map allows these trusted responders to coordinate with each other in real-time* to best assist the victim.
 
-Buoy can be used for [many emergency and non-emergency situations](Buoy-Use-Cases). It is a privacy-respecting, secure tool that can be used by groups and organizations of any size ranging from national organizations like the National Coalition Against Domestic Violence (NCADV) to local community groups, all without any cost. Buoy is free software and is fully customizable.
+Buoy can be used for [many emergency and non-emergency situations](Buoy-Use-Cases). It is a privacy-respecting, secure tool that can be used by groups and organizations of any size ranging from national organizations like the [National Coalition Against Domestic Violence (NCADV)](http://ncadv.org/) to local community groups, all without any cost. Buoy is free software and is fully customizable.
 
 The first version of Buoy won 1<sup>st</sup> place at the the Fall 2015 [Tech For Justice](http://techforjustice.org/)-sponsored competition in Albuquerque, New Mexico and is currently being tested for implementation in several community settings, including [domestic violence shelters](https://drive.google.com/file/d/0B7YmNHuRadHbT05KNVBBVlk2N3c/view), [addiction recovery support groups](Buoy-for-addiction-recovery-support), and [volunteer medical response collectives](Buoy-for-first-responders) in several US States.
 
-We need your help to make Buoy better, so it can go from "1.0" to "2.0" and can be used by even more people. We’re asking folks to pitch in and make that happen. Will you help?
+We need your help to make Buoy better, so it can go from "1.0" to "2.0" and can be used by even more people. We’re asking folks to pitch in and make that happen. **Will you help?**
 
 # Project roadmap
 
-Some of our goals for the next version include:
+We've built version 1 of Buoy from the ground up without a single dime, and proven that a community-driven crisis response tool can empower communities in need. But now we want to take it to the next level. Some of our goals for the next version include:
 
 * [A txt-based interface](https://github.com/meitar/better-angels/issues/54) so people who don't have smartphones can also use it.
-* [A fully translated interface](https://transifex.com/cyberbusking/better-angels/) so Buoy can be used by people who speak Spanish, Hindi, German, Dutch, and many other languages.
+* [A fully translated interface](https://transifex.com/cyberbusking/better-angels/) so Buoy can be used by people who speak Spanish, Hindi and many other languages.
 * [The ability to stream audio and video](https://github.com/meitar/better-angels/issues/57) of an incident to responders and a Buoy server for safekeeping.
 * And [many more enhancements](https://github.com/meitar/better-angels/labels/enhancement)!
 
 > :question: Not sure how to do this part, need help. Maybe something like describing feature sets in terms of programming hours, or break down between funds for programming (translation: food and coffee) and outreach (translation: gas money and car maintenance).
 
-# Team
+# Project team
 
 Buoy is built by the Better Angels collective, who believe that in situations where traditional emergency services are not available, reliable, trustworthy, or sufficient, communities can come together to aid each other in times of need. In the spirit of *software development as direct action*, we design, develop, and deploy [free software](https://www.gnu.org/philosophy/free-sw.html) intended to **have the maximum social impact, using the minimum lines of code, as quickly as possible.**
 
-> :question: Should we include specific names and roles of people? Something like the way the Guardian project does it? See http://guardianproject.info/home/team
+> :question: I think it might be a good move to mention who we are, as individuals, and come up with some formalized "role" for what we do. Obviously, this is fungible, but I think this gives our campaign more legitimacy. Here's a shot at an introduction. Edit at will.
 
-* team member 1
-* team member 2
-* …and you!
+Over the last several years, we’ve been slowly building up our team of core contributors to Better Angels projects. Below you’ll find photos of our core team, and a bit about who we are and what we do for the project. We’d also like to recognize the many contributions of patches, bug reports, feedback and ideas we received from members of our larger community.
+
+* Rebecca Crane: Founder, user experience lead
+ * GPG/PGP key info: [0x9D34BA4A7E0021BA](https://pgp.mit.edu/pks/lookup?op=get&search=0x9D34BA4A7E0021BA)
+* Maymay: Principal software architect, lead web services developer
+ * GPG/PGP key info: [0x0900E4EB4DB88B59](https://pgp.mit.edu/pks/lookup?search=0x0900E4EB4DB88B59&op=index)
+* Hannah Hubbard: Director of operations, communications lead
+ * GPG/PGP key info: [0x0D53F06FBDDAD196](http://www.techforjustice.org/wp-content/uploads/2015/11/Hannah_pub.asc)
+* Nitish Narula: Creative technologist, storymaker developer
+ * GPG/PGP key info: [0xCF0158F96BC66E44](https://pgp.mit.edu/pks/lookup?search=0xCF0158F96BC66E44&op=index)
+* Melissa Mullinax: Evangelist, alpha user extraordinaire
+* …TK-anyone else?
 
 # Stretch Goals
 
