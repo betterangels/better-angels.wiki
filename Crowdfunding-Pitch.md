@@ -92,7 +92,10 @@ Over the last several years, we’ve been slowly building up our team of core co
  * Creative technologist, storymaker developer
  * GPG/PGP key info: [0xCF0158F96BC66E44](https://pgp.mit.edu/pks/lookup?search=0xCF0158F96BC66E44&op=index)
 
-* Melissa Mullinax: Evangelist, alpha user extraordinaire
+* Christy Leos
+ * Beta test program coordinator
+* Melissa Mullinax
+ * Evangelist, alpha user extraordinaire
 
 * …TK-anyone else?
 
