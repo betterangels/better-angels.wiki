@@ -71,15 +71,28 @@ Buoy is built by the Better Angels collective, who believe that in situations wh
 
 Over the last several years, we’ve been slowly building up our team of core contributors to Better Angels projects. Below you’ll find photos of our core team, and a bit about who we are and what we do for the project. We’d also like to recognize the many contributions of patches, bug reports, feedback and ideas we received from members of our larger community.
 
-* Rebecca Crane: Founder, user experience lead
+<img src="https://pbs.twimg.com/profile_images/568877567629750272/hcLjmnQs.jpeg" width="80" align="left" />
+* Rebecca Crane
+ * Founder, user experience lead
  * GPG/PGP key info: [0x9D34BA4A7E0021BA](https://pgp.mit.edu/pks/lookup?op=get&search=0x9D34BA4A7E0021BA)
-* Maymay: Principal software architect, lead web services developer
+
+<img src="https://en.gravatar.com/userimage/4612377/7a24b00ef19e1adc0d725ce096d2c560.jpeg" align="left" />
+* Maymay
+ * Principal software architect, lead web services developer
  * GPG/PGP key info: [0x0900E4EB4DB88B59](https://pgp.mit.edu/pks/lookup?search=0x0900E4EB4DB88B59&op=index)
-* Hannah Hubbard: Director of operations, communications lead
+
+<img src="https://pbs.twimg.com/profile_images/647658812158054400/bjBoSfQU.jpg" width="80" align="left" />
+* Hannah Hubbard
+ * Director of operations, communications lead
  * GPG/PGP key info: [0x0D53F06FBDDAD196](http://www.techforjustice.org/wp-content/uploads/2015/11/Hannah_pub.asc)
-* Nitish Narula: Creative technologist, storymaker developer
+
+<img src="https://avatars3.githubusercontent.com/u/10969049?v=3&s=80" align="left" />
+* Nitish Narula
+ * Creative technologist, storymaker developer
  * GPG/PGP key info: [0xCF0158F96BC66E44](https://pgp.mit.edu/pks/lookup?search=0xCF0158F96BC66E44&op=index)
+
 * Melissa Mullinax: Evangelist, alpha user extraordinaire
+
 * …TK-anyone else?
 
 # Stretch Goals
