@@ -27,7 +27,8 @@ A pitch for our crowdfunding campaign(s). As this is currently a work-in-progres
  * More stuff we want Buoy to be capable of doing
 1. Additional details:
  1. The team
- 1. Stretch goals
+ 1. Budget
+  * Stretch goals
  1. etc…?
 1. Other ways to help
  1. Donate elsewhere
@@ -95,23 +96,18 @@ Over the last several years, we’ve been slowly building up our team of core co
 
 * …TK-anyone else?
 
-# Stretch Goals
-
-1. Native shell app? (Money pays for developer time, or time for our developer to learn Android)
-2. TK - 
-
 # Budget
 
-We’ve made a lot of progress on Buoy through sheer dedication alone, but we want to take it further. $25,000 will allow us to pay our primary developer, who has been working full-time on Buoy for free for the past three months, as well as paying for graphic design, covering Indiegogo’s platform fees, and funding outreach efforts such as personally visiting regional domestic violence shelters, addiction recovery centers, etc. to help them integrate Buoy into their existing client support processes.
+We’ve made a lot of progress on Buoy through sheer dedication alone, but we want to take it further. $25,000 will allow us to pay our primary developer, who has been working full-time on Buoy for free for the past three months, as well as paying for graphic design, hiring translators, covering IndieGoGo’s platform fees, and funding outreach efforts such as personally visiting regional domestic violence shelters, addiction recovery centers, etcetera to help them integrate Buoy into their existing client support processes.
 
 If we surpass our fundraising goal, we will add increasingly advanced features to Buoy, such as:
 
-* Integration with existing, popular messaging services like Facebook Messenger, WhatsApp, and Twitter DMs.
+* Integration with more existing, popular messaging services like Facebook Messenger, WhatsApp, and Twitter DMs.
 * The ability to use and manage multiple accounts on many different community Buoys from a single interface.
-* An optional "beacon" mode where sending an alert will also strobe your camera flash to make it easier for responders to find you in the dark.
+* An "beacon" mode where sending an alert will also strobe your camera flash to make it easier for responders to find you in the dark.
 * The ability to automatically open/close, or turn on/off Internet-of-Things enabled locks, doors, and webcams to ensure you have a safe "panic route" in case of emergency within a predefined area, such as your home or office.
 
-These ideas and many more are already on our project roadmap, but we need your help to make sure we have the time and resources to create them as software we can release for free, forever. And if you have an idea of your own that we haven't dreamed up yet, you can [add it to our roadmap yourself](https://github.com/meitar/better-angels/issues/new). :)
+These ideas and many more are already on our project roadmap, but we need your help to make sure we can see these through and keep Buoy free, for everyone, forever. And if you have an idea of your own that we haven't dreamed up yet, you can [add it to our roadmap yourself](https://github.com/meitar/better-angels/issues/new). :)
 
 # Other ways to help!
 
@@ -141,64 +137,4 @@ Ideas for "perks"/"rewards" sorted by increasing "value."
 (This is a space meant for brainstorming. Think of this as the editor's cutting room floor.)
 
 # Scratchpad
-
-Considerations for the above pitch:
-
-* Should we mention somewhere that the crowdfunding service skims some portion of the donations off the top? (GoFundMe: 7.9%. Fundly: 7.9%.)
-* ^ Yes, I believe it's common for crowdfunding campaigns to include a line-item in their budget for the fees charged by the site.
-
-* Text moved from above:
-
-Buoy is a community-based emergency response system that quickly connects users with trusted friends, family members, advocates, and other allies in times of crisis. 
-
-## Who should use Buoy? Should it only be used in emergencies?
-
-Although Buoy is designed to be useful in even the most physically high-risk situations such as domestic or dating violence abuses, kidnapping, home invasion, and other frightening scenarios, you can use Buoy however you want. We particularly encourage you to use Buoy when you feel like your situation may not rise to the level of calling 9-1-1 or when you feel like the presence of police officers will not improve the situation.
-
-For instance:
-
-* If you feel you are being followed as you walk home on campus, use Buoy. Your friends will be able to watch your location on their screens and quietly chat with you as you walk home, ensuring you reach your destination safely.
-* If you or someone you are with feels suicidal, or is having a “bad trip,” and you don’t want cops showing up to your house but need assistance, use Buoy. Responders will be notified of your physical location and will be able to coordinate a response action with you and with each-other in real time without ever notifying the authorities of the situation.
-* If you are with a group at an outing such as a hike or a large amusement park and get separated from your group, use Buoy. Each group member will be able to see one another’s current location on a map, can easily coordinate where to meet up, and can even access turn-by-turn directions to one another’s locations with one tap of a finger.
-
-
-
-
-In other words, these are all demographics who could benefit by having “someone to call” in the event of an emergency for whom “the police” is obviously a counterproductive answer, because [when police are involved they are more likely to escalate the situation than de-escalate it](http://www.truth-out.org/news/item/32782-community-groups-work-to-provide-emergency-medical-alternatives-separate-from-police).
-
-That said, even if these descriptions don’t fit who you are, you can still use Buoy and if you do, we hope you find it useful.
-
-## How we're different from Celly/Mobilecomms/Your-favorite-project-here.
-
-* We're building a tool, not a service. That means the users are always in control—of everything.
-* We're 100% free. Always. Forever. Buoy is free software, in *every* sense of the words.
-* We're decentralized. The People are many. In the grandest tradition of the Internet, the Buoy project enables a "multi-headed hydra," the same principle that made sites like Wikileaks and collectives like Anonymous so impactful and impossible to stop.
-
-
-
-AND/OR OTHER EXAMPLES
-
-Infrastructural problems:
-
-* rural areas
-* lack of funding
-* parts of town where response times are notoriously slow
-
-Police brutality, obstructionism, unhelpfulness (maybe recent case where protesters were shot and police prevented others from calling an ambulance).
-
-Or maybe your problem simply doesn't warrant police intervention. Examples
-
-* feeling suicidal
-* stranded on the side of the road
-* someone is downstairs making noise in your house but it might be the cat.
-
-Populations of people who might not feel comfortable calling 911 in a crisis (list examples).
-
-* Undocumented immigrant and homeless populations.
-* Domestic violence victims and survivors.
-* Social justice and social change activists/political dissidents.
-* Freed prisoners.
-* Frequent targets of assault and street harassment (trans/queer people, women).
-* People suffering from a medical or mental health emergency.
-* Especially all the intersections of the above (homeless feminine queer youth of color, for instance).
 
