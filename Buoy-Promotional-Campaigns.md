@@ -20,7 +20,7 @@ One key audience for this campaign is INSTITUTIONAL SUPPORT PROVIDERS e.g. group
 
 "Buoy: Build Your Team" focuses on the interpersonal capacities of the tool. It highlights primarily what happens _before_ a user sends a Crisis Alert. 
 
-This campaign is built around [[Team Member Archetypes]]. These describe competent, trained lay people who are commonly relied upon by members of their community in a crisis (e.g. the First Aid Specialist, the Shelter Advocate, the Computer Expert, the Handyman, the Blackbelt.) They illustrate the process of creating a Team in advance of a crisis.
+This campaign is built around [[Personas]]. These describe archetypal Team Members -- competent, trained lay people who are commonly relied upon by members of their community in a crisis (e.g. the First Aid Specialist, the Shelter Advocate, the Computer Expert, the Handyman, the Blackbelt.) They illustrate the process of creating a Team in advance of a crisis.
 
 Key images include screenshots of the My Team invitation system and of the chosen Team Members themselves.
 
