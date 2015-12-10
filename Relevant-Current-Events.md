@@ -1,0 +1,8 @@
+Use this page to link to current events that illustrate a need for, or potential benefit from, the existence of Buoy. 
+
+These could include situations in which real peoples' interactions with state-based support services had a negative (unexpected, undesired, excessive, tragic, etc.) outcome. Real world scenarios in which a better outcome might've been possible if the person in crisis had access to a tool like Buoy.
+
+These could also include situations in which communities come together to support each other successfully in crisis without the help of the state. (Recent natural disasters? What might Hurricane Katrina or Hurricane Sandy have been like if people had had a tool like Buoy?)
+
+See also: [[Buoy Promotional Campaigns]] - ["Buoy: Call a Friend, Not the Cops"](https://github.com/meitar/better-angels/wiki/Buoy-Promotional-Campaigns#buoy-call-a-friend-not-the-cops)
+
