@@ -40,10 +40,6 @@ NARRATOR: homeless,
 
 NARRATOR: undocumented,
 
-[CUT TO ANOTHER FACE]
-
-NARRATOR: undocumented,
-
 [CUT]
 
 NARRATOR: a sex worker,
