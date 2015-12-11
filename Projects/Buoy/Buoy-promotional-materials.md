@@ -1,5 +1,7 @@
 > [Wiki](Home) ▸ [[Projects]] ▸ [[Buoy]] ▸ **Buoy promotional materials**
 
+Promo materials for Buoy are items useful for one or more larger [[Buoy Promotional Campaigns]].
+
 A simple listing of some promotional and explainer materials for Buoy:
 
 * [Buoy one-sheet explainer for domestic violence shelters](https://docs.google.com/document/d/1_XSIg2o23jTACJ1LlnXBVBamq4EBdOa7l-ux4qEVw20/edit)
