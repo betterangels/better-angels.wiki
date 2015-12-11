@@ -1,14 +1,14 @@
 > [Wiki](Home) ▸ [[Projects]] ▸ [[Buoy]] ▸ [[Buoy promotional materials]] ▸ **Buoy Promotional Campaigns**
 
-[[Buoy Promotional Campaigns]] are efforts to inform and educate the public about what Buoy is and how it works. Different promotional campaigns may focus on different audiences or different aspects of the tool. Of course, many of these campaigns will overlap with and reference aspects of other campaigns.
+Buoy Promotional Campaigns are efforts to inform and educate the public about what Buoy is and how it works. Different promotional campaigns may focus on different audiences or different aspects of the tool. Of course, many of these campaigns will overlap with and reference aspects of other campaigns.
 
 # Buoy: Tell Your Friends Where You Are and What You Need
 
-"Buoy: Tell Your Friends Where You Are and What You Need" focuses on the technological capacities of the tool. It highlights primarily on what happens _after_ a user sends a Crisis Alert. 
+"Buoy: Tell Your Friends Where You Are and What You Need" focuses on the technological capacities of the tool. It highlights primarily on what happens _after_ a user sends a Crisis Alert.
 
 This campaign is built around [[Buoy Use Cases]]. These describe scenarios in which someone might use Buoy to reach out for help. They illustrate the way that a given user's existing team is able to help them in a scenario.
 
-Key images include screenshots of the Sending Alert screen and the Incident Map. 
+Key images include screenshots of the Sending Alert screen and the Incident Map.
 
 The intended feel is stress, a sense of being under threat, followed by relief at having Buoy to turn to.
 
@@ -18,13 +18,13 @@ One key audience for this campaign is INSTITUTIONAL SUPPORT PROVIDERS e.g. group
 
 # Buoy: Build Your Team
 
-"Buoy: Build Your Team" focuses on the interpersonal capacities of the tool. It highlights primarily what happens _before_ a user sends a Crisis Alert. 
+"Buoy: Build Your Team" focuses on the interpersonal capacities of the tool. It highlights primarily what happens _before_ a user sends a Crisis Alert.
 
-This campaign is built around [Personas](https://github.com/meitar/better-angels/wiki/Personas). These describe archetypal Team Members -- competent, trained lay people who are commonly relied upon by members of their community in a crisis (e.g. the First Aid Specialist, the Shelter Advocate, the Computer Expert, the Handyman, the Blackbelt.) They illustrate the process of creating a Team in advance of a crisis.
+This campaign is built around [[Personas]]. These describe archetypal Team Members -- competent, trained lay people who are commonly relied upon by members of their community in a crisis (e.g. the First Aid Specialist, the Shelter Advocate, the Computer Expert, the Handyman, the Blackbelt.) They illustrate the process of creating a Team in advance of a crisis.
 
 Key images include screenshots of the My Team invitation system and of the chosen Team Members themselves.
 
-The intended feel is fun, pleasure and confidence in the awareness that all the resources one needs for support already exist in their own community. 
+The intended feel is fun, pleasure and confidence in the awareness that all the resources one needs for support already exist in their own community.
 
 Video idea: A user appears to be selecting members for their raiding party in an RPG, looking at a list of characters with associated stats and abilities, but they are actually selecting members for their Buoy team. There are some shots of other users receiving invitation alerts on their phone and accepting them, but it still appears that they may be accepting invitations to play a game. The reveal occurs when the original user is caught in a crisis situation and sends a Crisis Alert -- the user's team members suddenly appear in real life.
 
@@ -42,4 +42,4 @@ The intended feel is disgust with the existing available services, and a sense o
 
 Video idea: TK - May be useful to brainstorm ways this campaign could be more quickly responsive to recent news items, so maybe some delivery mechanism other than a video?
 
-One key audience for this campaign is POLITICAL ALLIES, e.g. people who already share the Better Angels' abolitionist sensibilities, and are looking for ways to take concrete actions in that direction. 
+One key audience for this campaign is POLITICAL ALLIES, e.g. people who already share the Better Angels' abolitionist sensibilities, and are looking for ways to take concrete actions in that direction.

@@ -1,6 +1,8 @@
 > [Wiki](Home) ▸ **Crowdfunding Pitch**
 
-A pitch for our crowdfunding campaign(s). As this is currently a work-in-progress, this page may contain information or suggestions from several different simultaneous campaigns. For a listing of active campaigns right now, see [[Crowdsourcing campaigns]].
+A pitch for our crowdfunding campaign(s). As this is currently a work-in-progress, this page may contain information or suggestions from several different simultaneous campaigns.
+
+> :information_source: See also: [[Buoy Promotional Campaigns]]
 
 # Vitals
 
