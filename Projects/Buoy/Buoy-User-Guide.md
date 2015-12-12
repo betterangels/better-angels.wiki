@@ -12,6 +12,8 @@ Buoy can be installed as an app on your smartphone, tablet, or other mobile devi
 
 If you have an Apple iPhone or other iOS (like an iPad), you can install Buoy as an app so it behaves more like other apps on your phone.
 
-[![Watch "Installing Buoy on your iPhone or iPad"](https://i.imgur.com/lSjShoj.png)](https://drive.google.com/file/d/0B7YmNHuRadHbeGtqb3M4bkxyZjQ/view?usp=sharing)
+Click the image below to watch a video showing how to install Buoy on your iOS device:
+
+[<img alt="Watch &quot;Installing Buoy on your iPhone or iPad&quot;" src="https://i.imgur.com/lSjShoj.png" height="450" />](https://drive.google.com/file/d/0B7YmNHuRadHbeGtqb3M4bkxyZjQ/view?usp=sharing)
 
 > :construction: TK-TODO: This video should have a voiceover or something.
