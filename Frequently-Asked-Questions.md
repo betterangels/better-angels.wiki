@@ -39,7 +39,12 @@ Because relatively non-technical people with extremely limited financial resourc
 
 ### Won't scaling be a problem using WordPress?
 
-Maybe, but remember that Buoy is intended to be a (somewhat) *decentralized* and *community-run* system. We believe Buoy will be more effective for the people who need it if a single Buoy instance does not need to support millions of users, but rather only several hundred or thousands at most. This is because, in a group of a million people, there are in fact many distinct "communities." Buoy's design philosophy is to more closely match real-world communities, which are understandably limited in size. We have no intention or desire to create a globalized (and globalizing) tool like Facebook, Twitter, or Google. Their architectures do not accurately reflect most people's social realities or needs.
+Maybe, but let's remember two important things:
+
+* First, remember that Buoy is intended to be a (somewhat) *decentralized* and *community-run* system. We believe Buoy will be more effective for the people who need it if a single Buoy instance does not need to support millions of users, but rather only several hundred or thousands at most. This is because, in a group of a million people, there are in fact many distinct "communities." Buoy's design philosophy is to more closely match real-world communities, which are understandably limited in size. We have no intention or desire to create a globalized (and globalizing) tool like Facebook, Twitter, or Google. Their architectures do not accurately reflect most people's social realities or needs.
+* And second, remember that WordPress itself currently powers approximately 25% of all websites on the Internet, including extremely large ones. Moreover, [WordPress is evolving in ways that embrace an API geared for performance](http://bethesignal.org/blog/2015/02/27/new-era-wordpress-hhvm-rest-react/).
+
+In short, we believe WordPress's strict dedication to free software matches our philosophy, and its forward-thinking development roadmap gives us the right tools we need to meet our own development goals.
 
 # Privacy concerns
 
