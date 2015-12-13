@@ -1,4 +1,6 @@
-Use this page to link to current events that illustrate a need for, or potential benefit from, the existence of Buoy. 
+Use this page to link to current events that illustrate a need for, or potential benefit from, the existence of Buoy.
+
+* http://motherboard.vice.com/read/the-fbi-says-hackers-are-targeting-emergency-services
 
 These could include situations in which real peoples' interactions with state-based support services had a negative (unexpected, undesired, excessive, tragic, etc.) outcome. Real world scenarios in which a better outcome might've been possible if the person in crisis had access to a tool like Buoy.
 
