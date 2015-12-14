@@ -47,9 +47,15 @@ Buoy works with specific website software called [WordPress](https://wordpress.o
 
 To install Buoy in your website (and become "a buoy on the Internet"), follow [these steps](http://www.wpbeginner.com/beginners-guide/step-by-step-guide-to-install-a-wordpress-plugin-for-beginners/), and type in "Buoy" for the plugin name.
 
-# Providing safety information to your community
+# Configuring your Buoy
 
-After Buoy is installed (see [Installing Buoy on your WordPres-powered website](#installing-buoy-on-your-wordpress-powered-website)), the first thing you will want to do is to customize the "Safety information" information users will see when they activate an alert. This setting allows you to inform people in your community about nearby services, relevant hotlines, or other resources that may be useful in a crisis. Exactly what you choose to put here will be up to you and may depend on a number of factors. For example:
+After Buoy is installed (see [Installing Buoy on your WordPres-powered website](#installing-buoy-on-your-wordpress-powered-website)), the first thing you will want to do is configure Buoy so its behavior complies with your organization's policies or your community's expectations.
+
+Configuring Buoy is handled on the plugin's options page, accessible from the "Settings" menu in your WordPress Dashboard.
+
+## Providing safety information to your community
+
+When a user activates an alert on your Buoy, the first thing they'll see is the "Safety information" that you compose from Buoy's options screen. This setting allows you to inform people in your community about nearby services, relevant hotlines, or other resources that may be useful in a crisis. Exactly what you choose to put here will be up to you and may depend on a number of factors. For example:
 
 * What kind of crisis situation do you expect most people who use your Buoy will be in?
 * What resources for this kind of crisis exist in your region?
@@ -67,9 +73,23 @@ To change the "Safety Information" in Buoy, do this:
 
 You can double-check that your edits have been saved by accessing the "Safety information" under the "My Team" group in the left-hand menu bar.
 
-## How to write useful "Safety information"
+### How to write useful "Safety information"
 
 The "Safety information" post is shown to every user who activates an alert on your Buoy, so it's important that what you write here is short and immediately helpful. Here are some suggestions for making sure your safety information post is useful to people in crisis:
 
 * Whenever you mention web addresses of organizations, make sure they are clickable links.
 * You can and should also [turn phone numbers into clickable links](http://www.wpbeginner.com/wp-tutorials/how-to-add-clickable-phone-numbers-for-smartphones-in-wordpress/).
+
+## Configuring data retention policies
+
+You are able to configure Buoy to keep (or discard) users' information in a variety of ways. When Buoy is deployed by a small social group who use it solely for peer support, it may make sense to shorten Buoy's default retention policies so that the information about users' last known location, alert details, and uploaded media are treated as ephemeral communication and kept around only as long as is necessary to respond to a crisis. However, a social services organization may have different obligations or objectives that require them to retain some or all data about a crisis situation for a certain length of time.
+
+### Alert time to live
+
+The **Alert time to live** setting tells Buoy how long to keep alert data before removing it. The default is set to `2 days`, which means that alert information (an alerter's crisis message, team members' last known locations, etc.) are automatically deleted approximately 48 hours after the alert was activated.
+
+> :warning: Buoy's automatic task scheduler depends on the WP-Cron system, which can only guarantee that a task is executed *after* a certain time, not exactly *at* a certain time. This is why, on low-traffic sites, you may notice that a task (such as clearing old alert data) doesn't happen exactly when you set it to.
+
+### Delete attached incident media when deleting old alerts
+
+If this option is enabled, any media that was associated with a crisis alert will also be deleted when the [alert time to live](#alert-time-to-live) has expired.
