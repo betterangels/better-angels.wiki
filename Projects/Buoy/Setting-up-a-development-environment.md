@@ -55,7 +55,7 @@ Finally, [use a GitHub Pull Request](https://help.github.com/articles/using-pull
 Buoy has partial [unit test](https://en.wikipedia.org/wiki/Unit_testing) coverage under [PHPUnit](https://phpunit.de/). The tests are stored in the `tests` directory of the Buoy plugin. To run the tests:
 
 1. Log in to your development server with `vagrant ssh`
-1. Change into the Buoy plugin directory with `cd /srv/www/wordpress-default/wp-content/plugins/better-angels`
+1. Change into the Buoy plugin directory with `cd /srv/www/wordpress-default/wp-content/plugins/buoy`
 1. Run the tests with `phpunit`
 
 Once you've completed [setting up your development environment](#your-first-buoy-dev-install), you may have an idea of what code you want to edit. If not, look through [Buoy's current issue queue](https://github.com/meitar/better-angels/issues) and pick one of the issues to work on. Each change (pull request) to Buoy should ideally be paired with a unit test to ensure that the new code works and does not introduce problems to existing code.
@@ -63,3 +63,15 @@ Once you've completed [setting up your development environment](#your-first-buoy
 # Emails and txt messages in your development environment
 
 Your development environment is a portable, self-contained WordPress and Buoy installation that is isolated from the rest of the Internet. Emails or SMS (txt) messages you send from code in your development environment are captured by a local instance of [MailCatcher](http://mailcatcher.me) that comes pre-configured with VVV. To view outbound messages sent from your development environment, visit http://local.wordpress.dev:1080/ in your Web browser.
+
+# Generating documentation
+
+Buoy's source code is fully commented using [phpDocumentor](http://phpdoc.org/)-compatible [docblocks](http://phpdoc.org/docs/latest/guides/docblocks.html). To generate the API documentation for Buoy:
+
+1. Log in to your development server with `vagrant ssh`
+1. Install `phpdoc` if you have not already done so:
+ 1. Become root with `sudo su -`, then:
+ 1. `pear channel-discover pear.phpdoc.org`
+ 1. `pear install phpdoc/phpDocumentor`
+1. Change into the Buoy plugin directory with `cd /srv/www/wordpress-default/wp-content/plugins/buoy`
+1. Generate the documentation with `phpdoc`
