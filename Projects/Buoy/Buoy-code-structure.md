@@ -6,6 +6,17 @@ The code for the Buoy plugin for WordPress follows some basic organization princ
 
 Each major component of Buoy is defined in its own class. Each class has its own file named with `class-` and the lowercased dash-separated class name.
 
+There are at least four major components:
+
+* Buoy User
+* Buoy Team
+* Buoy Alert
+* Buoy Notification
+
+Each of these inherit from a base "Buoy Plugin" (`WP_Buoy_Plugin`, for the WordPress plugin) class.
+
+TK-TODO: add a snapshot of the class hierarchy from the generated api docs
+
 # Methods
 
 The methods within each class follow a general naming convention:
