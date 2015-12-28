@@ -7,4 +7,4 @@
 # Buoy
 
 * [[Buoy]] ▸ [[Setting up a development environment]]
-* [[Buoy]] ▸ [[Code structure]]
+* [[Buoy]] ▸ [[Buoy code structure]]
