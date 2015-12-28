@@ -3,8 +3,8 @@
 # General
 
 * [[Repository structure]]
-* [[Code structure]]
 
 # Buoy
 
 * [[Buoy]] ▸ [[Setting up a development environment]]
+* [[Buoy]] ▸ [[Code structure]]
