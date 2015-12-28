@@ -3,6 +3,7 @@
 # General
 
 * [[Repository structure]]
+* [[Code structure]]
 
 # Buoy
 
