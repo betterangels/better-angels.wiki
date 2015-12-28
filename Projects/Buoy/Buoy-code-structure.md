@@ -12,3 +12,4 @@ The methods within each class follow a general naming convention:
 
 * `register*`: these functions use the [WordPress Plugin API](https://codex.wordpress.org/Plugin_API/) to hook into the various parts of the underlying WordPress framework.
 * `render*`: these functions output HTML and are used to render various parts of the interface, and generally include a file from the plugin's `pages/` subdirectory.
+* `handle*`: these functions respond to various [`wp_ajax_*`](https://developer.wordpress.org/reference/hooks/wp_ajax__requestaction/) or [WP-API](http://v2.wp-api.org/) requests from a Buoy front-end client.
