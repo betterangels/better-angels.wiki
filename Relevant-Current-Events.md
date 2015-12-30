@@ -5,6 +5,7 @@ Use this page to link to current events that illustrate a need for, or potential
 These could include situations in which real peoples' interactions with state-based support services had a negative (unexpected, undesired, excessive, tragic, etc.) outcome. Real world scenarios in which a better outcome might've been possible if the person in crisis had access to a tool like Buoy.
 
 * http://www.activistpost.com/2015/12/mom-calls-911-for-mental-help-with-her-son-cops-show-up-taser-him-to-death-while-hes-restrained.html
+* http://www.cbsnews.com/news/chicago-police-kill-quintonio-legrier-bettie-jones-families-outraged/
 
 These could also include situations in which communities come together to support each other successfully in crisis without the help of the state. (Recent natural disasters? What might Hurricane Katrina or Hurricane Sandy have been like if people had had a tool like Buoy?)
 
