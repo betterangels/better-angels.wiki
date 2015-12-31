@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Projects]] ▸ [[Buoy]] ▸ **Buoy as an alternative to police and EMS**
+> [Wiki](Home) ▸ [[Projects]] ▸ [[Buoy]] ▸ [[Buoy Use Cases]] ▸ **Buoy as an alternative to police and EMS**
 
 Consider:
 

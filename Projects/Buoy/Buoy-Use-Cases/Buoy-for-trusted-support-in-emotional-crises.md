@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Projects]] ▸ [[Buoy]] ▸ **Buoy for trusted support in emotional crises**
+> [Wiki](Home) ▸ [[Projects]] ▸ [[Buoy]] ▸ [[Buoy Use Cases]] ▸ **Buoy for trusted support in emotional crises**
 
 If you are in an emotional crisis and need a lifeline, Buoy can assist you in finding people you know and trust to talk through your crisis. Buoy helps you quickly reach out to your personal network to chat with friends, or so they can come and sit with you until you feel better. 
 
