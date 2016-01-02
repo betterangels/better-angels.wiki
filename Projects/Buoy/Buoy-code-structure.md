@@ -15,7 +15,7 @@ There are at least four major components:
 
 Each of these inherit from a base "Buoy Plugin" (`WP_Buoy_Plugin`, for the WordPress plugin) class.
 
-TK-TODO: add a snapshot of the class hierarchy from the generated api docs
+![Class inheritance diagram for Buoy for WordPress plugin.](https://i.imgur.com/hTPZy3k.png)
 
 # Methods
 
