@@ -80,7 +80,7 @@ The "Safety information" post is shown to every user who activates an alert on y
 * Whenever you mention web addresses of organizations, make sure they are clickable links.
 * You can and should also [turn phone numbers into clickable links](http://www.wpbeginner.com/wp-tutorials/how-to-add-clickable-phone-numbers-for-smartphones-in-wordpress/).
 
-## Configuring data retention policies
+## Data retention policies
 
 You are able to configure Buoy to keep (or discard) users' information in a variety of ways. When Buoy is deployed by a small social group who use it solely for peer support, it may make sense to shorten Buoy's default retention policies so that the information about users' last known location, alert details, and uploaded media are treated as ephemeral communication and kept around only as long as is necessary to respond to a crisis. However, a social services organization may have different obligations or objectives that require them to retain some or all data about a crisis situation for a certain length of time.
 
@@ -93,3 +93,11 @@ The **Alert time to live** setting tells Buoy how long to keep alert data before
 ### Delete attached incident media when deleting old alerts
 
 If this option is enabled, any media that was associated with a crisis alert will also be deleted when the [alert time to live](#alert-time-to-live) has expired.
+
+## Chat system options
+
+One of Buoy's core features is a shared, private chat room where responders can coordinate to prepare the most appropriate action. By default, Buoy provides its own rudimentary chat system out-of-the-box but, as a Buoy administrator, you can also choose to use an alternate chat room provider.
+
+Currently, Buoy supports the following chat room providers in addition to its own built-in chat:
+
+* [Tlk.io](https://tlk.io/)
