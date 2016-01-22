@@ -21,3 +21,9 @@ We recommend using [CameraV](https://guardianproject.info/apps/camerav/) for gat
 # Advice for Buoy administrators
 
 ## Protect against eavesdropping by using a free HTTPS/TLS certificate from LetsEncrypt.org
+
+## Protect against leaks from email notifications
+
+TK-TODO
+
+Use the [WP PGP Encrypted Emails](https://wordpress.org/plugins/wp-pgp-encrypted-emails/) plugin.
