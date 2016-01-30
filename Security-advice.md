@@ -22,6 +22,16 @@ We recommend using [CameraV](https://guardianproject.info/apps/camerav/) for gat
 
 ## Protect against eavesdropping by using a free HTTPS/TLS certificate from LetsEncrypt.org
 
+Adding a TLS (sometimes called an "SSL") certificate to your website is a good way to make it more difficult for attackers to snoop on the site's transactions. What adding a TLS certificate does is change the way your website and a user's web browser communicates from HTTP (the regular, insecure hypertext transfer protocol) to HTTPS (the private, **s**ecure hypertext transfer protocol). We encourage Buoy admins to *always* enforce secure (HTTPS) connections and to automatically redirect any insecure (HTTP) connections over to the secure channel for all users, all the time.
+
+This security technology ([TLS, which stands for "Transport Layer Security"](https://en.wikipedia.org/wiki/Transport_Layer_Security)) is the same technology used by banks and other e-commerce sites to, for example, protect credit card information and other sensitive details from being observed during an online sale. Although you have to take extra steps to make sure your site and its users are protected in this way, the good news is that for most popular hosting setups, it *is completely free of charge* if you obtain your certificate from the [LetsEncrypt certificate authority](https://letsencrypt.org/).
+
+Setting up your site for private Web browsing is *usually* a matter of pressing a few buttons on the management interface provided by your Web hosting company. The following is a non-exhaustive list of Web hosting companies where you can enable TLS with a LetsEncrypt certificate for free with a few clicks, and links to their instructions of how to do so:
+
+* [DreamHost](http://wiki.dreamhost.com/Let's_Encrypt)
+
+For a complete list of Web hosting companies that allow you to use a free LetsEncrypt certificate, see [LetsEncrypt's Web Hosting Supporting LE wiki page](https://github.com/letsencrypt/letsencrypt/wiki/Web-Hosting-Supporting-LE#web-hosting-providers-with-lets-encrypt-support).
+
 ## Protect against leaks from email notifications
 
 TK-TODO
