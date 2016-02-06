@@ -12,6 +12,7 @@ These could include situations in which real peoples' interactions with state-ba
 * http://www.postandcourier.com/article/20150511/PC16/150519878
 * http://www.nydailynews.com/news/national/woman-asperger-shot-dead-police-article-1.2520902
 * https://en.wikipedia.org/wiki/Shooting_of_Meagan_Hockaday
+* http://www.cleveland.com/metro/index.ssf/2015/01/tanisha_anderson_was_restraine.html
 
 These could also include situations in which communities come together to support each other successfully in crisis without the help of the state. (Recent natural disasters? What might Hurricane Katrina or Hurricane Sandy have been like if people had had a tool like Buoy?)
 
