@@ -4,6 +4,8 @@ Better Angels' Buoy is written as a [WordPress](https://wordpress.org/) plugin. 
 
 The easiest way to get started contributing code is to use the [Varying Vagrant Vagrants](https://github.com/Varying-Vagrant-Vagrants/VVV) ("VVV") project to make a local WordPress development environment. Then [fork Buoy project on GitHub](https://github.com/meitar/better-angels/fork) and `git clone` your fork into your VVV's `wordpress-default/wp-content/plugins/` directory. The following instructions describe that process in more detail:
 
+> :warning: The instructions on this page will set up your Buoy to use GitHub as your plugin's origin, *not* the WordPress plugin repository. However, while Buoy is *also* available from the WordPress plugin repository, it uses a different name for the plugin folder. The GitHub version uses `better-angels` while the WordPress plugin repository uses `buoy`. If a command in the following guide does not work for you, try the other name for the plugin folder.
+
 # Your first Buoy dev install
 
 1. Start with any local operating system, such as Mac OS X, Linux, or Windows.
@@ -55,7 +57,7 @@ Finally, [use a GitHub Pull Request](https://help.github.com/articles/using-pull
 Buoy has partial [unit test](https://en.wikipedia.org/wiki/Unit_testing) coverage under [PHPUnit](https://phpunit.de/). The tests are stored in the `tests` directory of the Buoy plugin. To run the tests:
 
 1. Log in to your development server with `vagrant ssh`
-1. Change into the Buoy plugin directory with `cd /srv/www/wordpress-default/wp-content/plugins/buoy`
+1. Change into the Buoy plugin directory with `cd /srv/www/wordpress-default/wp-content/plugins/better-angels`
 1. Run the tests with `phpunit`
 
 Once you've completed [setting up your development environment](#your-first-buoy-dev-install), you may have an idea of what code you want to edit. If not, look through [Buoy's current issue queue](https://github.com/meitar/better-angels/issues) and pick one of the issues to work on. Each change (pull request) to Buoy should ideally be paired with a unit test to ensure that the new code works and does not introduce problems to existing code.
@@ -73,7 +75,7 @@ Buoy's source code is fully commented using [phpDocumentor](http://phpdoc.org/)-
  1. Become root with `sudo su -`, then:
  1. `pear channel-discover pear.phpdoc.org`
  1. `pear install phpdoc/phpDocumentor`
-1. Change into the Buoy plugin directory with `cd /srv/www/wordpress-default/wp-content/plugins/buoy`
+1. Change into the Buoy plugin directory with `cd /srv/www/wordpress-default/wp-content/plugins/better-angels`
 1. Generate the documentation with `phpdoc`
 
-If you set up your environment as described above, developer documentation should now be available to at http://local.wordpress.dev/wp-content/plugins/buoy/docs/
+If you set up your environment as described above, developer documentation should now be available to at http://local.wordpress.dev/wp-content/plugins/better-angels/docs/
