@@ -54,11 +54,23 @@ Finally, [use a GitHub Pull Request](https://help.github.com/articles/using-pull
 
 # Running tests
 
-Buoy has partial [unit test](https://en.wikipedia.org/wiki/Unit_testing) coverage under [PHPUnit](https://phpunit.de/). The tests are stored in the `tests` directory of the Buoy plugin. To run the tests:
+Buoy has partial [unit test](https://en.wikipedia.org/wiki/Unit_testing) coverage under [PHPUnit](https://phpunit.de/) and [Jasmine](https://jasmine.github.io/). The PHP tests are stored in the `tests` directory of the Buoy plugin and is ready to run out-of-the-box if you have followed the above Vagrant development environment setup. The JavaScript (Jasmine) tests are stored in its `spec` directory, and depend on [Node.js](https://nodejs.org/), [Bower](), and [Karma](https://karma-runner.github.io/) (aka. Testacular) to run.
 
-1. Log in to your development server with `vagrant ssh`
-1. Change into the Buoy plugin directory with `cd /srv/www/wordpress-default/wp-content/plugins/better-angels`
-1. Run the tests with `phpunit`
+To run the tests:
+
+* PHPUnit:
+ 1. Log in to your development server with `vagrant ssh`
+ 1. Change into the Buoy plugin directory with `cd /srv/www/wordpress-default/wp-content/plugins/better-angels`
+ 1. Run the tests with `phpunit`
+* Jasmine:
+ 1. If you have not yet done so, install Node.js and its Bower and Karma packages on your host (not your Vagrant virtual machine). ([Read this good beginner's guide if you are unfamiliar with Node.js's package manager, `npm`](http://www.sitepoint.com/beginners-guide-node-package-manager/).):
+   * [Download and install Node.js](http://nodejs.org/download/) with the appropriate installer for your operating system.
+   * Install Bower with `npm install -g bower` (note that you may need to use `sudo` to install packages globally).
+ 1. Change into the Buoy plugin directory with `cd vagrant-local/wordpress-default/wp-content/plugins/better-angels`
+ 1. Install the plugin's JavaScript dependencies with `bower install`
+ 1. Install the plugin's Node.js test runner dependencies with `npm install`
+ 1. Install the Karma test runner with `npm install -g karma-cli` (note that you may need to use `sudo` to install packages globally).
+ 1. Run the tests with `karma start my.conf.js --single-run`
 
 Once you've completed [setting up your development environment](#your-first-buoy-dev-install), you may have an idea of what code you want to edit. If not, look through [Buoy's current issue queue](https://github.com/meitar/better-angels/issues) and pick one of the issues to work on. Each change (pull request) to Buoy should ideally be paired with a unit test to ensure that the new code works and does not introduce problems to existing code.
 
