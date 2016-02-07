@@ -63,9 +63,8 @@ To run the tests:
  1. Change into the Buoy plugin directory with `cd /srv/www/wordpress-default/wp-content/plugins/better-angels`
  1. Run the tests with `phpunit`
 * Jasmine:
- 1. If you have not yet done so, install Node.js and its Bower package on your host (not your Vagrant virtual machine). ([Read this good beginner's guide if you are unfamiliar with Node.js's package manager, `npm`](http://www.sitepoint.com/beginners-guide-node-package-manager/).) You will install Karma in a following step.
-   * [Download and install Node.js](http://nodejs.org/download/) with the appropriate installer for your operating system.
-   * Install Bower with `npm install -g bower` (note that you may need to use `sudo` to install packages globally).
+ 1. [Download and install Node.js](http://nodejs.org/download/) with the appropriate installer for your operating system. (Read this good [beginner's guide](http://www.sitepoint.com/beginners-guide-node-package-manager/) if you are unfamiliar with Node.js's package manager, `npm`.)
+ 1. Install Bower with `npm install -g bower` (note that you may need to use `sudo` to install packages globally).
  1. Change into the Buoy plugin directory with `cd vagrant-local/wordpress-default/wp-content/plugins/better-angels`
  1. Install the plugin's JavaScript dependencies with `bower install`
  1. Install the plugin's Node.js test runner dependencies with `npm install`
