@@ -11,8 +11,7 @@ The easiest way to get started contributing code is to use the [Varying Vagrant 
 1. Start with any local operating system, such as Mac OS X, Linux, or Windows.
 1. Install [`git`](https://git-scm.com/downloads).
  * To check if `git` is already installed, use `git --version` to check the version.
-1. Install [VirtualBox 4.3.x](https://www.virtualbox.org/wiki/Downloads).
- * **Note:** Do *not* use VirtualBox 5.x, as VVV is not yet confirmed to be compatible. (If you already have VirtualBox 5.x, feel free to give it a try and [report back](https://github.com/Varying-Vagrant-Vagrants/VVV/issues/new) about whether everything works or not.)
+1. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads).
  * To check if VirtualBox is already installed, use `VBoxManage --version` to check the version.
 1. Install [Vagrant](https://www.vagrantup.com/downloads.html). 
  * `vagrant` will now be available as a command in your terminal, try it out.
