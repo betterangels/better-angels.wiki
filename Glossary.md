@@ -1,6 +1,4 @@
-#Buoy Glossary#
-
-Welcome to the Buoy glossary. Below you will find definitions of terms used in the Buoy issue tracker, Buoy Wiki and Buoy descriptive materials. 
+**Welcome to the Buoy glossary.** Below you will find definitions of terms used in the Buoy issue tracker, Buoy Wiki and Buoy descriptive materials. 
 
 ##Buoy User Roles##
 
