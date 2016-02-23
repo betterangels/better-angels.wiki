@@ -36,7 +36,7 @@ This model is radically different from the mass social media model of apps today
 > 
 > That's where Buoy gets its name. Rather than put just one buoy on the vast ocean of the Internet, it makes more sense to put as many buoys as possible in as many places on the ocean as possible. To do otherwise would just be silly.
 
-* In a cenralized model, one big company controls the tool. (Think Facebook.) In order to talk to your friends, you first have to talk to the company (Facebook) and ask them to relay your message to your friend. This happens so fast and automatically that you may not know it is happening, but it is. And this architecture means that you are only able to reach your friends if the people at the company choose to allow you the privilege of doing so.
+* In a centralized model, one big company controls the tool. (Think Facebook.) In order to talk to your friends, you first have to talk to the company (Facebook) and ask them to relay your message to your friend. This happens so fast and automatically that you may not know it is happening, but it is. And this architecture means that you are only able to reach your friends if the people at the company choose to allow you the privilege of doing so.
 * In the decentralized model Buoy uses, rather than providing a single, large intermediary through which all information flows, you can choose from one of many intermediaries based on whatever criteria you like. You can also *become* one of these intermediaries yourself, which is by definition infeasible for most people in other models.
 
 This guide is for the people who choose to manage a given Buoy; we call them Buoy administrators.
