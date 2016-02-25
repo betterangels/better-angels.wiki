@@ -72,10 +72,10 @@ Alerts are created by pressing a single button on a specific page. This page is 
 
 # STEP 7: Send a test alert to your team
 
-In a moment of crisis, it’s important to be able to tell your friends where you and what you need. Now that you have saved the Buoy alert activation screen in a bookmark, it should be easy to get to. If you’re using a mobile phone, you can set this bookmark to be a home-screen icon so it’s as easy to open as any other app. Now you want to test the system to make sure it works for as intended.
+In a moment of crisis, it’s important to be able to tell your friends where you are and what you need. Now that you have saved the Buoy alert activation screen in a bookmark, it should be easy to get to. If you’re using a mobile phone, you can set this bookmark to be a home-screen icon so it’s as easy to open as any other app. Now you want to test the system to make sure it works for as intended.
 
 1. Click on the bookmark you saved from step 5. This will open the Buoy alert activation screen.
-2. Click the top red button with the chat bubble icon on it (the smaller of the two red buttons). A dialog box with a large text box for you to supply a message to your team will appear.
+2. Click the top right red button with the chat bubble icon on it. A dialog box with a large text box for you to supply a message to your team will appear.
 3. Type “Testing, not a real alert, but please respond so we know this thing works” or some similarly meaningful content in the box and press the “Send” button.
 4. If you receive a pop-up “Would you like to share your location with this site?” in your browser, choose “Always allow”. This ensures that, in a real emergency, you will not be prompted to approve location requests from your software.
 5. Your alert will be created and sent, and you will be redirected to another page providing “Safety Information” and additional resources. You can read this, or close the Safety Information pop-up at any time.
@@ -85,7 +85,7 @@ In a moment of crisis, it’s important to be able to tell your friends where yo
 
 From the perspective of someone in crisis, the chat room is the final destination of the Buoy flow. They can await responders arriving at their physical location and/or chat with them en route inside the chat room to provide additional information about their situation. As responders respond to the alert, they will be added to the chat room, too, so that they can also coordinate with the person in crisis and/or with each other about how best to respond.
 
-To see how the responder's experience looks, take the following steps. DO THIS:
+To see how the responder's experience looks like, take the following steps. DO THIS:
 
 1. Check the email inbox (or mobile phone) of the responder’s account (the account you created in step 3). You should find an email sent by Buoy on behalf of the alerting user. The subject of the email should be whatever you typed in Step 6.3, and it will contain a link.
 2. Copy (do not click) the link from the email and paste it into a new browser or a private-browsing mode window of your current browser window. (This is done to simulate a second user arriving at the site with their own, separate device.)
@@ -102,3 +102,4 @@ In a “real” emergency, it is possibly more likely to press the "immediate al
 Buoy offers additional features intended to further enhance the privacy and safety of its users. These features are described in detail in the following additional walkthroughs:
 
 * [[Fake team members]]
+* [[Sharing Media]] coming soon
