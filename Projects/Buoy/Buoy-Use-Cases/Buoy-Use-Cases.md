@@ -11,3 +11,4 @@ Buoy can be used in a number of potential [scenarios](http://www.usabilitybok.or
 * [[Buoy as a group locator mapping app]] - Find your friends in a large park.
 * [[Buoy as a call for citizen-powered backup]] - Use Buoy when you've been pulled over by cops or are being threatened by aggressive strangers.
 * [[Buoy for trusted support in emotional crises]] - Use Buoy to contact your personal support network.
+* [[Buoy as a documentation tool for legal observers]] - Use Buoy as a legal observer at a protest or action to document the event.
