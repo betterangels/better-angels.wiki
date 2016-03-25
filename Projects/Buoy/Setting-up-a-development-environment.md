@@ -88,7 +88,7 @@ Buoy's source code is fully commented using [phpDocumentor](http://phpdoc.org/)-
 1. Change into the Buoy plugin directory with `cd /srv/www/wordpress-default/wp-content/plugins/better-angels`
 1. Generate the documentation with `phpdoc`
 
-If you set up your environment as described above, developer documentation should now be available to at http://local.wordpress.dev/wp-content/plugins/better-angels/docs/
+If you set up your environment as described above, developer documentation should now be available to you at http://local.wordpress.dev/wp-content/plugins/better-angels/docs/
 
 # Multisite
 
@@ -97,9 +97,9 @@ Buoy can be run as a "Network Active" plugin across a [WordPress Multisite netwo
 1. Complete the "[Your first Buoy dev install](#your-first-buoy-dev-install)" procedure described above.
 1. Clone the `vvv-multisite` repository into your `vagrant-local/www` directory:
  * `cd vagrant-local/www && git clone https://github.com/Varying-Vagrant-Vagrants/vvv-multisite.git`
-1. Re-provision your VVV install with `vagrant halt && vagrant up --provision`
+1. Re-provision your VVV install with `vagrant reload --provision`
 1. Log into your development server with `vagrant ssh`
 1. Change into the webserver's root directory with `cd /srv/www`
 1. Create a symbolic link between the Buoy plugin's directory that you already created and the two WordPress Multisite installations:
- * Link the domain-based network install: `ln -s /srv/www/wordpress-default/wp-content/plugins/buoy /srv/www/wpmu-subdomain/wp-content/plugins/buoy`
- * Link the path-based network install: `ln -s /srv/www/wordpress-default/wp-content/plugins/buoy /srv/www/wpmu-subdirectory/wp-content/plugins/buoy`
+ * Link the domain-based network install: `ln -s /srv/www/wordpress-default/wp-content/plugins/better-angels /srv/www/wpmu-subdomain/wp-content/plugins/better-angels`
+ * Link the path-based network install: `ln -s /srv/www/wordpress-default/wp-content/plugins/better-angels /srv/www/wpmu-subdirectory/wp-content/plugins/better-angels`
