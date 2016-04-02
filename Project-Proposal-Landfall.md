@@ -1,8 +1,8 @@
 > [Wiki](Home) ▸ [[Project Proposals]] ▸ **Landfall**
 
-# Status
+# :x: Obsolete
 
-> :x: This project proposal is **obsolete** in favor of integrating Buoy into the [Activist Network Platform](http://glocal.coop/activist-network-platform/).
+This project proposal is **obsolete** and is superseded by integrating Buoy into the [Activist Network Platform](http://glocal.coop/activist-network-platform/).
 
 # Description
 
