@@ -99,7 +99,6 @@ Buoy can be run as a "Network Active" plugin across a [WordPress Multisite netwo
  * `cd vagrant-local/www && git clone https://github.com/Varying-Vagrant-Vagrants/vvv-multisite.git`
 1. Re-provision your VVV install with `vagrant reload --provision`
 1. Log into your development server with `vagrant ssh`
-1. Change into the webserver's root directory with `cd /srv/www`
-1. Create a symbolic link between the Buoy plugin's directory that you already created and the two WordPress Multisite installations:
+1. Create a symbolic link between the Buoy plugin's directory that you already created and the new WordPress Multisite installations:
  * Link the domain-based network install: `ln -s /srv/www/wordpress-default/wp-content/plugins/buoy /srv/www/wpmu-subdomain/wp-content/plugins/buoy`
  * Link the path-based network install: `ln -s /srv/www/wordpress-default/wp-content/plugins/buoy /srv/www/wpmu-subdirectory/wp-content/plugins/buoy`
