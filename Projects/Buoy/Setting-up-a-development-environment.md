@@ -2,7 +2,7 @@
 
 Better Angels' Buoy is written as a [WordPress](https://wordpress.org/) plugin. This guide assumes you have at least some experience [writing WordPress plugins](https://developer.wordpress.org/plugins/) and are comfortable using the command line. It will explain the process of setting up a local installation of WordPress so that you can commit code to the Buoy plugin.
 
-The easiest way to get started contributing code is to use the [Varying Vagrant Vagrants](https://github.com/Varying-Vagrant-Vagrants/VVV) ("VVV") project to make a local WordPress development environment. Then [fork Buoy project on GitHub](https://github.com/meitar/better-angels/fork) and `git clone` your fork into your VVV's `wordpress-default/wp-content/plugins/` directory. The following instructions describe that process in more detail:
+The easiest way to get started contributing code is to use the [Varying Vagrant Vagrants](https://github.com/Varying-Vagrant-Vagrants/VVV) ("VVV") project to make a local WordPress development environment. Then [fork Buoy project on GitHub](https://github.com/betterangels/buoy/fork) and `git clone` your fork into your VVV's `wordpress-default/wp-content/plugins/` directory. The following instructions describe that process in more detail:
 
 > :warning: The instructions on this page will set up your Buoy to use GitHub as your plugin's origin, *not* the WordPress plugin repository. However, while Buoy is *also* available from the WordPress plugin repository, it uses a different name for the plugin folder. The GitHub version uses `better-angels` while the WordPress plugin repository uses `buoy`. If a command in the following guide does not work for you, try the other name for the plugin folder.
 
@@ -38,7 +38,7 @@ The easiest way to get started contributing code is to use the [Varying Vagrant 
     * [http://build.wordpress-develop.dev/](http://build.wordpress-develop.dev/) for the version of those development files built with Grunt
     * [http://vvv.dev/](http://vvv.dev/) for a default dashboard containing several useful tools
 1. [Create a GitHub account](https://github.com/join) if you do not already have one.
-1. [Fork the Better Angels' Buoy project on GitHub](https://github.com/meitar/better-angels/fork) to make a copy of the project in your own GitHub account.
+1. [Fork the Better Angels' Buoy project on GitHub](https://github.com/betterangels/buoy/fork) to make a copy of the project in your own GitHub account.
 1. In a command prompt, change into the default WordPress's plugins directory with `cd www/wordpress-default/wp-content/plugins`
 1. Clone the Betters Angels' Buoy project into the WordPress plugins directory:
  * `git clone git@github.com:YOUR_GITHUB_USER_NAME/better-angels.git` (replacing `YOUR_GITHUB_USER_NAME` with your GitHub account name)
@@ -70,7 +70,7 @@ To run the tests:
  1. Install the Karma test runner with `npm install -g karma-cli` (note that you may need to use `sudo` to install packages globally).
  1. Run the tests with `karma start my.conf.js --single-run`
 
-Once you've completed [setting up your development environment](#your-first-buoy-dev-install), you may have an idea of what code you want to edit. If not, look through [Buoy's current issue queue](https://github.com/meitar/better-angels/issues) and pick one of the issues to work on. Each change (pull request) to Buoy should ideally be paired with a unit test to ensure that the new code works and does not introduce problems to existing code.
+Once you've completed [setting up your development environment](#your-first-buoy-dev-install), you may have an idea of what code you want to edit. If not, look through [Buoy's current issue queue](https://github.com/betterangels/buoy/issues) and pick one of the issues to work on. Each change (pull request) to Buoy should ideally be paired with a unit test to ensure that the new code works and does not introduce problems to existing code.
 
 # Emails and txt messages in your development environment
 
