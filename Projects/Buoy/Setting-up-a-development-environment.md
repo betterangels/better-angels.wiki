@@ -88,6 +88,8 @@ Buoy's source code is fully commented using [phpDocumentor](http://phpdoc.org/)-
 
 If you set up your environment as described above, developer documentation should now be available to you at http://local.wordpress.dev/wp-content/plugins/buoy/docs/
 
+We also maintain a mirror of the developer documentation at https://betterangels.github.io/buoy/docs/
+
 # Multisite
 
 Buoy can be run as a "Network Active" plugin across a [WordPress Multisite network](https://codex.wordpress.org/Create_A_Network) of sites. This gives each site in the network its own Buoy. This section explains how to set up a Multisite development environment using [VVV's multisite configuration](https://github.com/Varying-Vagrant-Vagrants/vvv-multisite/).
