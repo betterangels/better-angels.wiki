@@ -56,8 +56,12 @@ Bad example:
 
 ```php
 <?php
-class HelloWorld {
+class HelloWorld
+{
   public function __construct()
+  {
+    print "Hello world!";
+  }
 }
 new HelloWorld ();
 ```
