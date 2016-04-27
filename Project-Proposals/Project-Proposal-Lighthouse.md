@@ -8,9 +8,9 @@ Lighthouse is intended to help people who do not have a Buoy find and pick one t
 
 For some similar projects, see [Tor Atlas](https://atlas.torproject.org/) and [The-Federation.info](https://the-federation.info/).
 
-# Stats gathered
+# Stats to gather
 
-Lighthouse Some off-the-cuff suggestions:
+Some off-the-cuff suggestions, not a final list:
 
 * Where is this Buoy? City/State/Country level info?
 * How long has this Buoy been up? (Uptime/reliability, etc., though this isn't necessarily something Buoy needs to send Lighthouse, explicitly)
@@ -20,3 +20,9 @@ Lighthouse Some off-the-cuff suggestions:
 * What version of the Buoy software does this Buoy actually run?
 * What optional features does this Buoy have enabled? (E.g., are "safe calls" enabled?)
 * What social networks can this Buoy talk to? I.e., can you get an alert via Twitter DM if you use this Buoy?
+
+We should consider privacy implications before actually gathering any of this information.
+
+# Buoy's role
+
+If a Buoy is installed on a WordPress website that does not allow open registration, then it will default to *not* sending Lighthouse any telemetry.
