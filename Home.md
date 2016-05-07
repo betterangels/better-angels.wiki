@@ -1,4 +1,4 @@
-> [Wiki](Home)
+> **You are here:** [[Wiki|Home]]
 
 # Welcome to the Better Angels wiki!
 
