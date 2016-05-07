@@ -11,6 +11,9 @@
 
 ## Hacker Highschool track
 
+The Hacker Highschool track largely follows the [Hacker Highschool curriculum developed by ISECOM](http://hackerhighschool.org/). Each lesson in the curriculum is covered over the course of one month, with biweekly live video conferences. Participants are encouraged to read the course material on their own time, and
+then join the live video chat to participate by watching or performing the lesson's exercises.
+
 * [Lesson 1: Becoming a Hacker](https://www.facebook.com/events/1007528102670979/)
 
 ## Untitled track
