@@ -24,6 +24,12 @@ Buoy is a community-driven emergency dispatch and response technology. It is des
 
 [Learn more about Buoy](https://betterangels.github.io/buoy/)
 
+## Hogwarts for Hackers
+
+Hogwarts for Hackers is the name for several series of free, live video training sessions and skills sharing workshops. The sessions are loosely organized under a few different "tracks" and events are publicized over social media. Event participants visit a well-known address to get information about the specific for the session, which is usually a Jitsi Meet video conference.
+
+[[Learn more about Hogwarts for Hackers|Hogwarts for Hackers]]
+
 ## Lighthouse
 
 Lighthouse will be an automatically-updated central directory of Buoy-enabled websites that offers new users a quick way to find a Buoy community site they can join.
