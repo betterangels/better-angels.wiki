@@ -34,17 +34,15 @@ Hogwarts for Hackers is the name for several series of free, live video training
 
 Lighthouse will be an automatically-updated central directory of Buoy-enabled websites that offers new users a quick way to find a Buoy community site they can join.
 
-[Lighthouse is currently a Project Proposal](Project-Proposal-Lighthouse).
+[[Lighthouse is currently a Project Proposal|Project Proposal Lighthouse]].
 
 ## Lifeboat
 
 Lifeboat will be a Buoy user account manager and multiplexer that makes it easy for a single user to maintain multiple Buoy user accounts across many different Buoy-enabled websites at once, from their Android or iOS device.
 
-[Lifeboat is currently a Project Proposal](Project-Proposal-Lifeboat).
+[[Lifeboat is currently a Project Proposal|Project Proposal Lifeboat]].
 
 # Contributing
-
-* [How can I help?](How-to-help)
 
 ## About this wiki website
 
