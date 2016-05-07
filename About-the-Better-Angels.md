@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[About]] ▸ **About Better Angels**
+> [[Wiki|Home]] ▸ **About the Better Angels**
 
 # About Us
 
@@ -10,7 +10,7 @@ The Better Angels are a team of volunteer artists, writers, programmers, designe
 
 Although we don’t all share the exact same politics, we’ve come together as one group because we all agree that more has to be done to support communities of people whom the current system fails, regardless of whether that failure is deliberate or not. In the spirit of [software development as direct action](https://unquietpirate.wordpress.com/2015/07/25/maximum-social-impact-minimum-lines-of-code-software-development-as-direct-action%e2%80%a8/), we set out to design and implement [free software](https://www.gnu.org/philosophy/free-sw.en.html "What is free software?") that has the maximum social impact with the minimum lines of code, as quickly as possible.
 
-We believe that in situations where traditional emergency services are not available, reliable, trustworthy, or sufficient, communities can come together to aid each other in times of need. To this end, our flagship project is [[Buoy]], a community-based crisis response system, designed to connect people in crisis with trusted friends, family, and other nearby allies who can help.
+We believe that in situations where traditional emergency services are not available, reliable, trustworthy, or sufficient, communities can come together to aid each other in times of need. To this end, our flagship project is [Buoy](https://betterangels.github.io/buoy/), a community-based crisis response system, designed to connect people in crisis with trusted friends, family, and other nearby allies who can help.
 
 > :bulb: Learn more about how we work, a process we call **Direct Action Software Development**, by watching [this short video](http://www.youtube.com/watch?v=4JtIiCfGvco):
 > 
