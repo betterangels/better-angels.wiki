@@ -26,7 +26,7 @@ Buoy is a community-driven emergency dispatch and response technology. It is des
 
 ## Hogwarts for Hackers
 
-Hogwarts for Hackers is the name for several series of free, live video training sessions and skills sharing workshops. The sessions are loosely organized under a few different "tracks" and events are publicized over social media. Event participants visit a well-known address to get information about the specific for the session, which is usually a Jitsi Meet video conference.
+Hogwarts for Hackers is the name for several **series of free, live video training sessions and skills sharing workshops.** The sessions are loosely organized under a few different "tracks" and events are publicized over social media. Event participants visit a well-known address to get information about the specific for the session, which is usually a Jitsi Meet video conference.
 
 [[Learn more about Hogwarts for Hackers|Hogwarts for Hackers]].
 
