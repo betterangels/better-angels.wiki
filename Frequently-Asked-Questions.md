@@ -1,1 +1,1 @@
-See [/betterangels/buoy/wiki/Frequently-Asked-Questions](/betterangels/buoy/wiki/Frequently-Asked-Questions).
+For questions about Buoy, our project to make a cop-free alternative to 911, see [betterangels/buoy/wiki/Frequently-Asked-Questions](/betterangels/buoy/wiki/Frequently-Asked-Questions).
