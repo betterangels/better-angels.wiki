@@ -2,9 +2,7 @@
 
 **Hogwarts for Hackers** is the name for several series of free, live video training sessions and skills sharing workshops. The sessions are loosely organized under a few different "tracks" and events are publicized over social media. Event participants visit a well-known address to get information about the specifics for the session, which is usually the address of a Jitsi Meet video conference.
 
-# Events
-
-## Project contributor track
+# Project contributor track
 
 1. [Collaborative Git Workflow Fundamentals](https://www.facebook.com/events/930471347066608/)
       > Learn the basics of using git, a decentralized version control system (DVCS), to collaborate on projects where you need to share files with other people.
@@ -82,7 +80,7 @@
    > The Better Angels is an anarchist collective creating liberatory software. Our first project is Buoy, a cop-free alternative to 9-1-1. We are 100% volunteer driven and rely solely on donations. Support our work: https://www.generosity.com/community-fundraising/buoy-empowering-community-based-crisis-response
 
 
-## Hacker Highschool track
+# Hacker Highschool track
 
 The Hacker Highschool track largely follows the [Hacker Highschool curriculum developed by ISECOM](http://hackerhighschool.org/). Each lesson in the curriculum is covered over the course of one month, with biweekly live video conferences. Participants are encouraged to read the course material on their own time, and
 then join the live video chat to participate by watching or performing the lesson's exercises.
@@ -118,7 +116,11 @@ then join the live video chat to participate by watching or performing the lesso
    > 
    > The Better Angels is an anarchist collective creating liberatory software. Our first project is Buoy, a cop-free alternative to 9-1-1. We are 100% volunteer driven and rely solely on donations. Support our work: https://www.generosity.com/community-fundraising/buoy-empowering-community-based-crisis-response
 
-## Untitled track
+# Investigative & data journalism track
+
+1. Fighting Big Brother with LittleSis.org (proposal)
+
+# Untitled track
 
 1. [LEOexit code-along No. 1](https://www.facebook.com/events/239031513138411/)
 
