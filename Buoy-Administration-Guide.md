@@ -1,1 +1,0 @@
-See [/betterangels/buoy/wiki/Buoy-administration-guide](/betterangels/buoy/wiki/Buoy-administration-guide)
