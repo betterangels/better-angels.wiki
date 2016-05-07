@@ -1,1 +1,0 @@
-See [/betterangels/buoy/wiki/Glossary](/betterangels/buoy/wiki/Glossary).
