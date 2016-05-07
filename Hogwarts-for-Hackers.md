@@ -2,6 +2,12 @@
 
 **Hogwarts for Hackers** is the name for several series of free, live video training sessions and skills sharing workshops. The sessions are loosely organized under a few different "tracks" and events are publicized over social media. Event participants visit a well-known address to get information about the specifics for the session, which is usually the address of a Jitsi Meet video conference.
 
+Educational tracks include:
+
+* [Developer and project contributor](#project-contributor-track)
+* [Hacker Highschool](#hacker-highschool-track)
+* [Investigate and data journalism](#investigative-data-journalism-track)
+
 # Project contributor track
 
 1. [Collaborative Git Workflow Fundamentals](https://www.facebook.com/events/930471347066608/)
