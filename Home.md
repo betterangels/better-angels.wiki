@@ -22,13 +22,13 @@ Learn more about how we work, a process we call Direct Action Software Developme
 
 Buoy is a community-driven emergency dispatch and response technology. It is designed to connect people in crisis with trusted friends, family, and other nearby allies who can help. We believe that **in situations where traditional emergency services are not available, reliable, trustworthy, or sufficient, communities can come together to aid each other** in times of need.
 
-[Learn more about Buoy](https://betterangels.github.io/buoy/)
+[Learn more about Buoy](https://betterangels.github.io/buoy/).
 
 ## Hogwarts for Hackers
 
 Hogwarts for Hackers is the name for several series of free, live video training sessions and skills sharing workshops. The sessions are loosely organized under a few different "tracks" and events are publicized over social media. Event participants visit a well-known address to get information about the specific for the session, which is usually a Jitsi Meet video conference.
 
-[[Learn more about Hogwarts for Hackers|Hogwarts for Hackers]]
+[[Learn more about Hogwarts for Hackers|Hogwarts for Hackers]].
 
 ## Lighthouse
 
