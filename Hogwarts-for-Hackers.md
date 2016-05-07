@@ -88,6 +88,7 @@ The Hacker Highschool track largely follows the [Hacker Highschool curriculum de
 then join the live video chat to participate by watching or performing the lesson's exercises.
 
 1. [Lesson 1: Becoming a Hacker](https://www.facebook.com/events/1007528102670979/)
+
    > Become a hacker! Learn to do more than just shoulder-surfing or using script kiddie tools. Nurture your creativity, resourcefulness, and motivation in an endless cycle of discovery, curiosity, and exploration!
    > 
    > The Better Angels collective is hosting a free, live video training session about the fundamentals of hacking, and the tools we use to discover information relating to computer, network, and even physical security. The video class will offer live instruction to guide you through hands-on exercises in finding, installing, and using real hacking and penetration testing tools. This free class is open to the public and ASSUMES NO PRIOR BACKGROUND. Complete n00bs are welcomed & encouraged to join.
@@ -120,6 +121,7 @@ then join the live video chat to participate by watching or performing the lesso
 ## Untitled track
 
 1. [LEOexit code-along No. 1](https://www.facebook.com/events/239031513138411/)
+
    > Ever wonder how a web project goes from concept to completion? Watch the Better Angels as they livestream every part of their new bite-sized project, code-named LEOexit. From drafting and coding, to infrastructure setup, all the way through publication, dive into each part of the process live, for free. Learn how you, too, can create a beautiful, impactful website using entirely free software and without paying even one cent to anyone, for anything.
    > 
    > Go to https://gitter.im/betterangels/buoy and watch for a link to the video conference.
