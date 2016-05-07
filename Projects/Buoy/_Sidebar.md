@@ -1,4 +1,4 @@
-* **[[Buoy User Guide]]**
-* **[[Buoy Administration Guide]]**
-* **[[Buoy Use Cases]]**
-* **[[Buoy promotional materials]]**
+# [[Projects]]
+
+* [Buoy](https://github.com/betterangels/buoy/wiki)
+* [[Hogwarts for Hackers and Reporters|Hogwarts for Hackers]]
