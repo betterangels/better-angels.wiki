@@ -1,1 +1,0 @@
-See [/betterangels/buoy/wiki/Setting-up-a-development-environment](/betterangels/buoy/wiki/Setting-up-a-development-environment).
