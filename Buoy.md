@@ -1,4 +1,8 @@
-> [Wiki](Home) ▸ [[About]] ▸ **About Buoy**
+> [[Wiki|Home]] ▸ [[Projects]] ▸ **Buoy**
+
+---
+
+> ℹ️ This page is **stale**. Visit the [Buoy Wiki](https://github.com/betterangels/buoy/wiki/) for up to date information.
 
 # What is Buoy?
 
