@@ -1,4 +1,4 @@
-# [[About the Better Angels|About]]
+# [[About the Better Angels]]
 
 # [[Projects]]
 
