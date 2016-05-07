@@ -1,6 +1,4 @@
-* **[[About]]**
-* **[[Buoy]]**
-* **[[Project Proposals]]**
-* **[[Developer Documentation]]**
-* **[[Frequently Asked Questions]]**
-* **[[Relevant Current Events]]**
+# [[Projects]]
+
+* [Buoy](https://github.com/betterangels/buoy/wiki)
+* [[Hogwarts for Hackers and Reporters|Hogwarts for Hackers]]
