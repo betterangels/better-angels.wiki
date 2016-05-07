@@ -6,7 +6,7 @@ Educational tracks include:
 
 * [Developer and project contributor](#project-contributor-track)
 * [Hacker Highschool](#hacker-highschool-track)
-* [Investigate and data journalism](#investigative-data-journalism-track)
+* [Investigate and data journalism](#investigative-and-data-journalism-track)
 
 # Project contributor track
 
@@ -122,7 +122,7 @@ then join the live video chat to participate by watching or performing the lesso
    > 
    > The Better Angels is an anarchist collective creating liberatory software. Our first project is Buoy, a cop-free alternative to 9-1-1. We are 100% volunteer driven and rely solely on donations. Support our work: https://www.generosity.com/community-fundraising/buoy-empowering-community-based-crisis-response
 
-# Investigative & data journalism track
+# Investigative and data journalism track
 
 1. Fighting Big Brother with LittleSis.org (proposal)
 
