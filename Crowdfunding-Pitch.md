@@ -2,7 +2,7 @@
 
 A pitch for our crowdfunding campaign(s). As this is currently a work-in-progress, this page may contain information or suggestions from several different simultaneous campaigns.
 
-> :information_source: See also: [[Buoy Promotional Campaigns]]
+> :information_source: See also: [Buoy Promotional Campaigns](https://github.com/betterangels/buoy/wiki/Promotional-campaigns)
 
 # Vitals
 
