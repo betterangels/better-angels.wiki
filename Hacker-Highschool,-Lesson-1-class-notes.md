@@ -58,6 +58,6 @@ Exercise 1.9:
 
 Exercises:
 
-1.10 Search the Internet for three online magazines on the subject of hacking. How did you find these magazines?
-old or defunct magazines are okay!
-1.11  Are all three magazines specifically about computer hacking? What else do they offer that might be helpful in other fields or other businesses?
+* 1.10 Search the Internet for three online magazines on the subject of hacking. How did you find these magazines?
+    * old or defunct magazines are okay!
+* 1.11  Are all three magazines specifically about computer hacking? What else do they offer that might be helpful in other fields or other businesses?
