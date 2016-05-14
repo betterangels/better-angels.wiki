@@ -128,7 +128,7 @@ then join the live video chat to participate in the group discussion, Q&A, and b
    > 
    > Go to https://gitter.im/betterangels/buoy and watch for a link to the video conference.
    > 
-   > Join to REVIEW/REFRESH/CATCH-UP with Lesson 1!
+   > Join us to REVIEW/REFRESH/CATCH-UP with Lesson 1!
    > 
    > If you missed the first class session, don't worry! The structure of our Hacker Highschool track is very informal, and all the material is freely available. The video classes are guided discussions and Q&A sessions.
    > 
