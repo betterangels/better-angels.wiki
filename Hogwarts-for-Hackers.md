@@ -6,7 +6,7 @@ Educational tracks include:
 
 * [Developer and project contributor](#project-contributor-track)
 * [Hacker Highschool](#hacker-highschool-track)
-* [Investigate and data journalism](#investigative-and-data-journalism-track)
+* [Investigative and data journalism](#investigative-and-data-journalism-track)
 
 # Project contributor track
 
