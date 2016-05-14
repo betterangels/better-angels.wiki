@@ -39,8 +39,8 @@ Exercises:
 Some terms we'll hear:
 
 * Document grinding also known as OSINT (open source intelligence)
-* open in this context doesn't mean "free and libre open source software," open in this context means "publicly available sources"
-* A cool tool for OSINT analysis is Maltego, do a search and look for some screen shots of it!
+    * open in this context doesn't mean "free and libre open source software," open in this context means "publicly available sources"
+    * A cool tool for OSINT analysis is Maltego, do a search and look for some screen shots of it!
 * DoXing
 * network surveying
 
