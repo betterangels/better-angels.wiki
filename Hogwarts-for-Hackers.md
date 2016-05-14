@@ -85,7 +85,6 @@ Educational tracks include:
    > 
    > The Better Angels is an anarchist collective creating liberatory software. Our first project is Buoy, a cop-free alternative to 9-1-1. We are 100% volunteer driven and rely solely on donations. Support our work: https://www.generosity.com/community-fundraising/buoy-empowering-community-based-crisis-response
 
-
 # Hacker Highschool track
 
 The Hacker Highschool track largely follows the [Hacker Highschool curriculum developed by ISECOM](http://hackerhighschool.org/). Each lesson in the curriculum is covered over the course of one month, with biweekly live video conferences. Participants are encouraged to read the course material on their own time, and
@@ -119,6 +118,48 @@ then join the live video chat to participate by watching or performing the lesso
    > 
    > To prepare for the class, please skim "Hacker Highschool Lesson 1: Being a Hacker" from ISECOM:
    > http://www.hackerhighschool.org/lessons/HHS_en1_Being_a_Hacker.v2.pdf
+   > 
+   > The Better Angels is an anarchist collective creating liberatory software. Our first project is Buoy, a cop-free alternative to 9-1-1. We are 100% volunteer driven and rely solely on donations. Support our work: https://www.generosity.com/community-fundraising/buoy-empowering-community-based-crisis-response
+
+2. [Review for Hacker Higherschool, Lesson 1](https://www.facebook.com/events/1737148883235124/)
+   > This will be a review/refresh/catch-up/Q&A session for Hacker Highschool, Lesson 1: "HACK EVERYTHING. HARM NONE."
+   > 
+   > The Better Angels collective is hosting a free, live video training session about the fundamentals of hacking, and the tools we use to discover information relating to computer, network, and even physical security. The video class will offer live instruction to guide you through hands-on exercises in finding, installing, and using real hacking and penetration testing tools. This free class is open to the public and ASSUMES NO PRIOR BACKGROUND. Complete n00bs are welcomed & encouraged to join.
+   > 
+   > Go to https://gitter.im/betterangels/buoy and watch for a link to the video conference.
+   > 
+   > Join to REVIEW/REFRESH/CATCH-UP with Lesson 1!
+   > 
+   > If you missed the first class session, don't worry! The structure of our Hacker Highschool track is very informal, and all the material is freely available. The video classes are guided discussions and Q&A sessions.
+   > 
+   > Be sure to read through the Lesson 1 PDF as much as you can before the video class starts: http://www.hackerhighschool.org/lessons/HHS_en1_Being_a_Hacker.v2.pdf
+   > 
+   > Optionally, you can also review our previous class notes: https://github.com/betterangels/better-angels/wiki/Hacker-Highschool,-Lesson-1-class-notes#2016-05-14
+   > 
+   > During the video class, we will briefly review:
+   > 
+   > * The joy of hacking
+   > * Benefits of becoming a hacker
+   > * Hacking terms and jargon (attack surfaces, exposures, exploits, OPSEC, and more)
+   > * Handles, nicks, and nyms
+   > * How to Hack: Understanding Trusts and Accesses
+   > * The OSSTMM "Four Point Process"
+   > * What to Hack: COMMSEC, PHYSEC, SPECSEC
+   > * Basics of Open Source Intelligence (OSINT)
+   > * How to find and learn from hacking resources
+   > 
+   > Then we will complete Lesson 1 by covering:
+   > 
+   > * Search engines
+   > * Advanced search engine operations
+   > * Document grinding cached/archived websites
+   > * OSINT through Newsgroups and Mailing List
+   > * Finding info in wiki history
+   > * Sleuthing via Social Media
+   > * Peer-to-peer (P2P) network basics
+   > 
+   > To prepare for the class, please read "Hacker Highschool Lesson 1: Being a Hacker" from ISECOM:
+http://www.hackerhighschool.org/lessons/HHS_en1_Being_a_Hacker.v2.pdf
    > 
    > The Better Angels is an anarchist collective creating liberatory software. Our first project is Buoy, a cop-free alternative to 9-1-1. We are 100% volunteer driven and rely solely on donations. Support our work: https://www.generosity.com/community-fundraising/buoy-empowering-community-based-crisis-response
 
