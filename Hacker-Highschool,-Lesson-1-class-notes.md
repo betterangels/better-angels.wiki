@@ -8,7 +8,7 @@ OSSTMM is just one categorization/methodology/way of thinking about these concep
 
 * OSSTMM <- "open source" community's research manual http://www.isecom.org/research/
 * CEH - Certified Ethical Hacker
-* ODNO - <-- DOJ government shit
+* ODNO - "Offensive and Defensive Network Operations" <-- DOJ government shit
 
 Exercise 1.1: "Choose a handle for yourself."
 
