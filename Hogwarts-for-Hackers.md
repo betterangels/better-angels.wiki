@@ -165,7 +165,48 @@ http://www.hackerhighschool.org/lessons/HHS_en1_Being_a_Hacker.v2.pdf
 
 # Investigative and data journalism track
 
-1. Fighting Big Brother with LittleSis.org (proposal)
+1. [Fighting Big Brother with LittleSis.org](https://www.facebook.com/events/598426500316915/)
+
+   > LittleSis.org is a free database detailing the connections between powerful people and organizations. It is meant to support journalists, watchdogs, and grassroots activists, empowering us to see past shallow news headlines and tired debates. Expose corruption in government, businesses, and even in "non-profits!"
+   > 
+   > The Better Angels collective is hosting a free, live video training session about how we use the free investigative and data journalism tools provided by LittleSis.org to collect, store, and analyze information about the corrupt 1% and their henchpeople. The video class will offer live instruction to guide you through hands-on exercises in researching news stories, profiling individuals and institutions, and mapping connections between powerful people and special interest groups. This free class is open to the public.
+   > 
+   > Go to https://gitter.im/betterangels/buoy and watch for a link to the video conference.
+   > 
+   > LittleSis.org brings transparency to influential social networks by tracking the key relationships of politicians, business leaders, lobbyists, financiers, and their affiliated institutions. Using LittleSis, we can answer questions such as:
+   > 
+   > * Who do the wealthiest Americans donate their money to?
+   > * Where did White House officials work before they were appointed?
+   > * Which lobbyists are married to politicians, and who do they lobby for?
+   > * and many more.
+   > 
+   > All of this information is public, but scattered. We bring it together in one place. Our data derives from government filings, news articles, and other reputable sources. Some data sets are updated automatically; the rest is filled in by our user community.
+   > 
+   > In this training session, we will cover:
+   > 
+   > * Making a LittleSis account (pseudonymously if needed)
+   > * Browsing LittleSis profiles of institutions and individuals
+   > * How to "follow the money" using LittleSis's database of government/corporate/individual relationships
+   > * Searching the LittleSis database
+   > * Adding new people and organizations to the LittleSis database
+   > * Adding new relationships between entitites in the LittleSis database
+   > * Using advanced Google search techniques to find hard-to-find references and sources
+   > * Citing public data in LittleSis
+   > * Using the LittleSis.org Oligrapher to map the American "Democracy's" oligarchy
+   > 
+   > If we have time, we will also cover:
+   > 
+   > * Collaborating with fellow analysts in LittleSis Research Groups
+   > * Using LittleSis Notes to send and receive analyst information
+   > * Advanced techniques for categorizing entities in lists
+   > * Pulling machine-readable data out of the LittleSis database using the LittleSis API (Application Programming Interface)
+   > * How to use additional security protections with LittleSis (HTTPS Everywhere, Tor Browser, etc.)
+   > 
+   > To prepare for the class, please skim the LittleSis.org About page: https://littlesis.org/about
+   > 
+   > LittleSis.org is a project of the Public Accountability Initiative (PAI). This free class offered by the Better Angels Collective is not officially affiliated in any way with LittleSis.org, its developers, or the PAI.
+   > 
+   > The Better Angels is an anarchist collective creating liberatory software. Our first project is Buoy, a cop-free alternative to 9-1-1. We are 100% volunteer driven and rely solely on donations. Support our work: https://www.generosity.com/community-fundraising/buoy-empowering-community-based-crisis-response
 
 # Untitled track
 
