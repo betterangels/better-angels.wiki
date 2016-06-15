@@ -37,8 +37,9 @@ Educational tracks include:
    > https://help.github.com/articles/set-up-git/
    > 
    > If we have time, we will also discuss various *different* workflows, such as those described at these additional guides:
-   > https://guides.github.com/introduction/flow/
-   > https://www.atlassian.com/git/tutorials/comparing-workflows/
+   > 
+   > * https://guides.github.com/introduction/flow/
+   > * https://www.atlassian.com/git/tutorials/comparing-workflows/
    > 
    > The Better Angels is an anarchist collective creating liberatory software. Our first project is Buoy, a cop-free alternative to 9-1-1. We are 100% volunteer driven and rely solely on donations. Support our work: https://www.generosity.com/community-fundraising/buoy-empowering-community-based-crisis-response
 
