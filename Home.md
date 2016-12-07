@@ -8,7 +8,7 @@
 
 The Better Angels is **a loose-knit collective of collaborators spanning numerous issue areas**. Although we don’t all share the exact same politics, we’ve come together as one group because we all agree that more has to be done to **support communities of people whom the current system fails**, regardless of whether that failure is deliberate or not. Code we write is the **realization of "[software development as direct action](https://unquietpirate.wordpress.com/2015/07/25/maximum-social-impact-minimum-lines-of-code-software-development-as-direct-action%e2%80%a8/)"**, which aims to design and implement [free software](https://www.gnu.org/philosophy/free-sw.en.html "What is free software?") that has the maximum social impact with the minimum lines of code, as quickly as possible. Learn more about Direct Action Software Development by watching [this short video](http://www.youtube.com/watch?v=4JtIiCfGvco).
 
-Only some of our efforts are software development projects. Here are a few good starting points for folks who want to learn more about us and our work, or who want to collaborate and get in touch with us:
+Only some of our efforts are software development projects. Here are a few good **starting points for folks who want to learn more** about us and our work, or who want to collaborate and get in touch with us:
 
 * [The Basics](#the-basics)
 * [Our Projects](#our-projects)
