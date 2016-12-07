@@ -2,7 +2,7 @@
 
 * Tagline: Computer security training for people who don't want to have to care about computer security.
 * Description: You’re not alone if you’re feeling wary these days. Now more than ever, learning how to stay safe at home and online is on many people’s minds. But how do you start this process? With so many tools and suggestions from “experts,” how do you know which tool to use, when, and in what situation? We'll demystify the jargon, clarify trade-offs between different security practices and tools, and fill in the gaps left by online guides. Part of a wider goal of putting tech to work for ourselves, rather than leaving it to corporations or the government, we’ll also cover a spectrum of concerns and clear a path for you to continue your own security education. While not required, please do bring your smartphone and laptop to get the most out of this workshop. This session is intended for beginners but more experienced participants are also welcomed and encouraged to attend and contribute.
-* See also: [Persona-baed commsec training matrix](https://github.com/AnarchoTechNYC/meta/wiki/Persona-based-commsec-training-matrix)
+* See also: [Persona-based commsec training matrix](https://github.com/AnarchoTechNYC/meta/wiki/Persona-based-commsec-training-matrix)
 
 # How to facilitate "Practical Digital Security" workshops
 
