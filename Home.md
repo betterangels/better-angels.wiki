@@ -26,6 +26,8 @@ Here are a few good starting points for folks who want to learn more about us an
 
 * [Buoy](https://github.com/betterangels/buoy/#readme) - an [emergency communication system (ECS)](https://en.wikipedia.org/wiki/Emergency_Communication_System) designed from the ground-up as a community-based, independent alternative to State-run emergency response and crisis management systems (i.e., government [EMIS/CMIS tools](https://en.wikipedia.org/wiki/Emergency_Management_Information_System)). [Learn more about Buoy](https://betterangels.github.io/buoy/).
 
+See [[a full list of Better Angels projects|Projects]].
+
 # Contact the Collective
 
 * Drop in to [our chat room](https://gitter.im/betterangels/better-angels). This is a great place to go for general help, to ask questions, or just to say hi.
