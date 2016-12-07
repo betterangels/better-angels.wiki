@@ -7,6 +7,25 @@
 
 The following outline is a brief guide you can follow to help ensure a successful workshop:
 
+## Goals
+
+The general motivation behind this workshop/format is to meet the following challenge: "how do we teach threat modeling, without ever saying the word 'threat model' or using any other jargon, to people who don't want to have to care about digital/computer security, but know that they need to care anyway?"
+
+To that end, here are some things that are *not* your goal:
+
+* Your goal is *not* to get participants to install specific tools.
+* Your goal is *not* to get participants to download and follow an already-created guide.
+* Your goal is *not* to help participants find and use "the secure products" rather than "the insecure products."
+* Your goal is *not* to be "the expert" on a particular subject.
+
+So, what are your goals? As a facilitator, your goals are to:
+
+* Engender feelings of confidence in participants that they, too, can explore the "advanced" features of their devices.
+* Show, don't tell, participants how to think about security "as a process," rather than a checkbox to hit.
+* Offer threat-model-appropriate guidance to individuals seeking resources, do not simply give answers but rather give references/links/citations to *other existing resources*.
+
+## Walkthrough
+
 1. Ask the audience to describe, briefly, their reasons for coming to the workshop.
   * What are you concerned about?
   * How do you feel about that?
