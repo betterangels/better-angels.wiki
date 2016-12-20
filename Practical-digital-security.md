@@ -42,3 +42,9 @@ So, what are your goals? As a facilitator, your goals are to:
   * "personalization" or "recommendation" settings
   * auto-connection/convenience features (auto-login, "sign in with Facebook," and so on)
 1. Start delineating the rows and columns of the [persona matrix](https://github.com/AnarchoTechNYC/meta/wiki/Persona-based-commsec-training-matrix) you've created and discuss where a given feature might actually be appropriate based on what kind of threats that particular feature defends against, and for whom.
+
+## Workshop promotion
+
+!(Practical digital security preview image)[https://s3.amazonaws.com/misc.positiondev.com/practicaldigital-preview.png]
+
+You can edit [this flyer (GIMP xcf format) (3.7 MB)](https://s3.amazonaws.com/misc.positiondev.com/practicaldigital.xcf) if you would like a "shareable" image to promote the event.
