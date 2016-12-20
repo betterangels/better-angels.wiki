@@ -45,6 +45,6 @@ So, what are your goals? As a facilitator, your goals are to:
 
 ## Workshop promotion
 
-!(Practical digital security preview image)[https://s3.amazonaws.com/misc.positiondev.com/practicaldigital-preview.png]
+![Practical digital security preview image](https://s3.amazonaws.com/misc.positiondev.com/practicaldigital-preview.png)
 
 You can edit [this flyer (GIMP xcf format) (3.7 MB)](https://s3.amazonaws.com/misc.positiondev.com/practicaldigital.xcf) if you would like a "shareable" image to promote the event.
