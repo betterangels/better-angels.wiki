@@ -1,3 +1,7 @@
+# Conceptual Guide to Git
+
+* Git for Computer Scientists: http://eagain.net/articles/git-for-computer-scientists/
+
 # Git Guides
 
 * Good Git tutorial: https://www.sbf5.com/~cduan/technical/git/
