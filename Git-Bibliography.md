@@ -1,6 +1,7 @@
 # Conceptual Guide to Git
 
 * Git for Computer Scientists: http://eagain.net/articles/git-for-computer-scientists/
+* [Git from the Bottom Up](https://github.com/jwiegley/git-from-the-bottom-up)
 
 # Git Guides
 
