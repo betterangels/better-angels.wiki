@@ -16,6 +16,9 @@
 
 # Mathematical Theory of VCS (version control software)
 
+* [Accessible introduction to the categorical theory of patches](https://bosker.wordpress.com/2014/06/19/revisiting-on-editing-text/)  ([original, incorrect version](https://bosker.wordpress.com/2012/05/10/on-editing-text/))
+* [Less accessible introduction that makes a mistake according to the previous](https://arxiv.org/pdf/1311.3903.pdf) (the other stuff by the first author, Samuel Mimram, on arXiv also looks great))
+
+Some less useful sources:
 * [Mathematical description of VCS](https://www.andres-loeh.de/fase2007.pdf)
 * [Two of the same authors a few years later](http://www.staff.science.uu.nl/~swier004/Publications/versionControl.pdf) -- has really terrible abuse of notation -- Discussion section makes me feel unsettled that version control systems are so _ad hoc_
-* [Categorical Theory of Patches](https://arxiv.org/pdf/1311.3903.pdf) (the other stuff by the first author, Samuel Mimram, on arXiv looks great too)
