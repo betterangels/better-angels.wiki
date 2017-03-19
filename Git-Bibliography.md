@@ -17,5 +17,5 @@
 # Mathematical Theory of VCS (version control software)
 
 * [Mathematical description of VCS](https://www.andres-loeh.de/fase2007.pdf)
-* [Two of the same authors a few years later] -- has really terrible abuse of notation(http://www.staff.science.uu.nl/~swier004/Publications/versionControl.pdf) -- Discussion section makes me feel unsettled that version control systems are so _ad hoc_
+* [Two of the same authors a few years later](http://www.staff.science.uu.nl/~swier004/Publications/versionControl.pdf) -- has really terrible abuse of notation -- Discussion section makes me feel unsettled that version control systems are so _ad hoc_
 * [Categorical Theory of Patches](https://arxiv.org/pdf/1311.3903.pdf) (the other stuff by the first author, Samuel Mimram, on arXiv looks great too)
