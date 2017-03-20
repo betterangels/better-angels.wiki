@@ -18,8 +18,12 @@
 # Mathematical Theory of VCS (version control software)
 
 * [Accessible introduction to the categorical theory of patches](https://bosker.wordpress.com/2014/06/19/revisiting-on-editing-text/)  (the [original, incorrect version](https://bosker.wordpress.com/2012/05/10/on-editing-text/) was cited in the following bullet)
-* [Less accessible introduction](https://arxiv.org/pdf/1311.3903.pdf) -- makes a mistake according to the previous bullet (the other stuff by the first author, Samuel Mimram, on arXiv also looks great)
+* [A Categorical Theory of Patches, by Mimram and Di Guisto](https://arxiv.org/pdf/1311.3903.pdf) -- less accessible introduction -- makes a mistake according to the previous bullet (the other stuff by the first author, Samuel Mimram, on arXiv also looks great)
 
 Some less useful sources:
 * [Mathematical description of VCS](https://www.andres-loeh.de/fase2007.pdf)
 * [Two of the same authors a few years later](http://www.staff.science.uu.nl/~swier004/Publications/versionControl.pdf) -- has really terrible abuse of notation -- Discussion section makes me feel unsettled that version control systems are so _ad hoc_
+
+Alternatives to git:
+* [Darcs](http://darcs.net/) -- The leading alternative, I think
+* [Pijul](https://pijul.org/) -- Claims to Implement Mimram and Di Guisto's result
