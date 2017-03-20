@@ -18,7 +18,8 @@
 # Mathematical Theory of VCS (version control software)
 
 * [Accessible introduction to the categorical theory of patches](https://bosker.wordpress.com/2014/06/19/revisiting-on-editing-text/)  (the [original, incorrect version](https://bosker.wordpress.com/2012/05/10/on-editing-text/) was cited in the following bullet)
-* [A Categorical Theory of Patches, by Mimram and Di Guisto](https://arxiv.org/pdf/1311.3903.pdf) -- less accessible introduction -- makes a mistake according to the previous bullet (the other stuff by the first author, Samuel Mimram, on arXiv also looks great)
+* [A Categorical Theory of Patches, by Mimram and Di Guisto](https://arxiv.org/pdf/1311.3903.pdf) -- less accessible introduction -- final conclusion (Thereom 20) is incorrect according to the previous bullet, I'm still not sure what I think about it
+* [Homotopical Patch Theory](https://www.cs.cmu.edu/~rwh/papers/htpt/jfp.pdf) -- more recent paper citing Mimram and Di Guisto, how I know about Pijul
 
 Some less useful sources:
 * [Mathematical description of VCS](https://www.andres-loeh.de/fase2007.pdf)
