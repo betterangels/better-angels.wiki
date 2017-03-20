@@ -4,6 +4,7 @@
 
 # Git Guides
 
+* [A Hacker's Guide to Git](https://wildlyinaccurate.com/a-hackers-guide-to-git/)
 * [Good git tutorial](https://www.sbf5.com/~cduan/technical/git/)
 * [Git from the Bottom Up](https://jwiegley.github.io/git-from-the-bottom-up/) -- git through git internals
 * [Git Internals - Low-level commands](https://git-scm.com/book/en/v2/Git-Internals-Plumbing-and-Porcelain) <--meygerjos is reading this one right now
