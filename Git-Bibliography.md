@@ -29,6 +29,7 @@ Some less useful sources:
 * [Mathematical description of VCS](https://www.andres-loeh.de/fase2007.pdf)
 * [Two of the same authors a few years later](http://www.staff.science.uu.nl/~swier004/Publications/versionControl.pdf) -- has really terrible abuse of notation -- Discussion section makes me feel unsettled that version control systems are so _ad hoc_
 
-Alternatives to git:
+# Alternatives to git
+
 * [Darcs](http://darcs.net/) -- The leading alternative, I think
 * [Pijul](https://pijul.org/) -- Claims to Implement Mimram and Di Guisto's result
