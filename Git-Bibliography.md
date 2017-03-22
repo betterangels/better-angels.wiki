@@ -1,6 +1,7 @@
 # Conceptual Introduction to Git
 
 * [Git for Computer Scientists](http://eagain.net/articles/git-for-computer-scientists/)
+* [Git Fundamentals in 30 Minutes or Less](https://maymay.net/blog/wp-content/uploads/2008/11/git-fundamentals-in-30-minutes-or-less.pdf)
 
 # Git Guides
 
@@ -8,6 +9,8 @@
 * [Good git tutorial](https://www.sbf5.com/~cduan/technical/git/)
 * [Git from the Bottom Up](https://jwiegley.github.io/git-from-the-bottom-up/) -- git through git internals
 * [Git Internals - Low-level commands](https://git-scm.com/book/en/v2/Git-Internals-Plumbing-and-Porcelain) <--meygerjos is reading this one right now
+* [Think Like a Git](http://think-like-a-git.net/) -- aimed at "advanced beginners":  people who can use git but don't understand exactly what their doing yet
+* [Git for ages 4 and up](https://www.youtube.com/watch?v=3m7BgIvC-uQ) -- I haven't watched this yet so Idk if it's good, _Think Like a Git_ links to it
 
 # Stackoverflow Questions
 
