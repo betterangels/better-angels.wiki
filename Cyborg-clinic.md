@@ -5,8 +5,10 @@
 
 > 🚧 TK-TODO
 
-# Goals
+* * *
 
-# Skills
+# Scratchpad
 
-# Timeline
+* [TimeWellSpent.io](https://timewellspent.io/)
+* [DarkPatterns.org](https://darkpatterns.org/)
+* [The Attention Merchants by Tim Wu](https://mobile.nytimes.com/2016/11/13/books/review/tim-wu-attention-merchants.html)
