@@ -10,5 +10,6 @@
 # Scratchpad
 
 * [TimeWellSpent.io](https://timewellspent.io/)
+    * [PBS NewsHour "Your phone is trying to control your life"](https://www.youtube.com/watch?v=MacJ4p0vITM)
 * [DarkPatterns.org](https://darkpatterns.org/)
 * [The Attention Merchants by Tim Wu](https://mobile.nytimes.com/2016/11/13/books/review/tim-wu-attention-merchants.html)
