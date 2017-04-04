@@ -32,9 +32,12 @@ So, what are your goals? As a facilitator, your goals are to:
     * How do you feel about that?  
 
     As they describe this, start writing down themes/patterns/motifs that emerge from the group on a whiteboard, in the form of "user stories," such as:
+
         * "as a company employee, I get the feeling like I can't be myself at work if I'm chatting to my friends"
         * "as an artist, I don't know what my legal rights are to the artwork I post on social media"
-        * "as a woman, I'm afraid that my psycho ex can find out where I live now" and so on. Also highlight "attackers" (corporations, psycho ex) and "defenders" (individuals, employees) in these stories; write attackers in a different marker color across the top of the board (these will become columns), while the defenders one atop the other down the left-hand side of the whiteboard (these will become rows).
+        * "as a woman, I'm afraid that my psycho ex can find out where I live now"
+
+    and so on. Also highlight "attackers" (corporations, psycho ex) and "defenders" (individuals, employees) in these stories; write attackers in a different marker color across the top of the board (these will become columns), while the defenders one atop the other down the left-hand side of the whiteboard (these will become rows).
 1. Ask the group to perform a small exercise: navigate the interface of your phone, laptop, or an app's "Settings" or "Preferences" screens looking for a feature/option/setting that they didn't already know existed or don't currently understand what it does. Make sure they either remember this or shout it out and collect these in a new list.
 1. Pick a few of these settings, then start talking, in general and brief terms, about what that setting might do. During this short monologue, also write down motifs of these settings as you notice them, such as:
     * "personalization" or "recommendation" settings
