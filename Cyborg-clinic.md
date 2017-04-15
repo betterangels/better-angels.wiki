@@ -25,3 +25,6 @@
         * Where is the activity feed?
     * Use the "Restricted" friend list to make sure certain people can only get the Public info
 * The *principle* here is that *YOU* are initiating things, you are actively seeking out information, things are not coming towards you, asking you to interact with them.
+* On home screen: move things over one or more screens and only keep "tool apps" or "in-and-out apps," apps that you can complete a task in one minute or less and then *leave* the app, remaining on the home screen.
+* Use the "Search" feature instead of swiping to an app icon, again, to be the initiator without being distracted by glossy app icons with notification badges.
+* 
