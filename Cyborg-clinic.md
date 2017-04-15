@@ -15,3 +15,13 @@
     * [PBS NewsHour "Your phone is trying to control your life"](https://www.youtube.com/watch?v=MacJ4p0vITM)
 * [DarkPatterns.org](https://darkpatterns.org/)
 * [The Attention Merchants by Tim Wu](https://mobile.nytimes.com/2016/11/13/books/review/tim-wu-attention-merchants.html)
+
+# Tips/advice/things that came up
+
+* "Infinate scrolling into the apocalypse"
+* Facebook:
+    * Unfollow people because then you can go to their wall
+    * "I want to know if this specific person Liked my thing; I'm obsessed with tracking whether particular people interacted with me" -> Check *their* activity feed, not *your own* notifications for their actions -> Gets you out of your own filter bubble
+        * Where is the activity feed?
+    * Use the "Restricted" friend list to make sure certain people can only get the Public info
+* The *principle* here is that *YOU* are initiating things, you are actively seeking out information, things are not coming towards you, asking you to interact with them.
