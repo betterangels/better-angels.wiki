@@ -1,6 +1,7 @@
 > [[Wiki|Home]] ▸ [[Projects]] ▸ **Cyborg clinic**
 
 * Tagline: De-stress without "disconnecting" by practicing "techno-physical therapy" to more healthily integrate your physical and digital lives.
+* Short description: You know that feeling like, "I really need to look at my phone right now"? That's actually not a total fluke, but the result of carefully designed programs structured to give you impulsive anxiety. Stop yourself from phone-scrolling into the apocalypse! Come learn how to better interact with/incorporate your tech into a healthier mode of living.
 * Description: In a way, we are all cyborgs now. Whether we're just using email to correspond with penpals or constantly have our smartphones only a swipe away, we're interfacing with technology in ways no generation has done before. Many of these interfaces are unfamiliar, changing frequently, and are purposefully built for business goals that don't always have our best interests at heart. Moreover, we face increasing pressure from friends, bosses, and institutions to adopt electronic systems such as apps and online service accounts or other tools that constantly demand our attention by buzzing and ringing at us all day, and sometimes even at night. Join us at Cyborg clinic to learn and practice how we can live better by reducing stress, distraction, interruption, and other obstacles to a well-balanced physical and digital life.
 
 ![Victorian lady attempts to use a laptop.](https://github.com/betterangels/better-angels/raw/master/cyborg-clinic/cyborg-clinic-01.jpg)
