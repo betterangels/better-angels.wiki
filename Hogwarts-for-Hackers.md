@@ -1,5 +1,7 @@
 > [[Wiki|Home]] ▸ [[Projects]] ▸ **Hogwarts for Hackers**
 
+> ⚠️ **This material is outdated and considered stale. Instead, we strongly encourage you to visit and learn from [Tech Learning Collective](https://techlearningcollective.com/).**
+
 **Hogwarts for Hackers** is the name for several series of free, live video training sessions and skills sharing workshops. The sessions are loosely organized under a few different "tracks" and events are publicized over social media. Event participants visit a well-known address to get information about the specifics for the session, which is usually the address of a Jitsi Meet video conference.
 
 Educational tracks include:
